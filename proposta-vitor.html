@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Proposta — Escola Bright Minds | Infoproduct Design</title>
+<meta name="description" content="Proposta comercial de Social Media Fixo para a Escola Bright Minds: transformar audiência em leads com estratégia, produção e alinhamento semanal." />
+<meta name="robots" content="noindex" />
+<meta property="og:title" content="Proposta — Escola Bright Minds | Infoproduct Design" />
+<meta property="og:description" content="Social Media Fixo: estratégia, editor de vídeo, designer, calls semanais e análise mensal de métricas." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=v17-16d13e1" />
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '913102285202939');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+/* ===== PROPOSAL PAGE ===== */
+.prop-hero { padding: 150px 0 0; position: relative; }
+.prop-hero .container { position: relative; z-index: 1; }
+.prop-hero .hero-gradient { width: 52%; opacity: .55; }
+.prop-kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; color: var(--muted);
+  padding: 7px 14px 7px 10px;
+  border: 1px solid var(--card-line);
+  border-radius: 999px;
+  background: rgba(255,255,255,.03);
+}
+.prop-title {
+  font-size: clamp(42px, 6vw, 84px);
+  margin-top: 26px;
+  max-width: 980px;
+}
+.prop-sub { margin-top: 22px; max-width: 640px; font-size: 19px; }
+.sec-lead { margin-top: 22px; }
+.prop-meta {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, max-content)) 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid var(--card-line);
+  border-bottom: 1px solid var(--card-line);
+}
+.prop-meta .meta-label { display: block; font-size: 12px; color: var(--muted-dark); margin-bottom: 6px; }
+.prop-meta .meta-value { font-size: 16px; font-weight: 600; }
+.prop-meta .meta-links { justify-self: end; display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* generic glass block (same recipe as the site cards) */
+.glass {
+  background: linear-gradient(165deg, rgba(130,255,31,.04) 0%, rgba(20,26,14,.55) 50%, rgba(13,16,10,.62) 100%);
+  -webkit-backdrop-filter: blur(13px);
+  backdrop-filter: blur(13px);
+  border: 1px solid rgba(130,255,31,.12);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.04),
+    inset 0 -30px 50px -30px rgba(130,255,31,.1),
+    0 12px 36px rgba(0,0,0,.4);
+  transition: border-color .3s, transform .3s var(--ease), box-shadow .3s;
+}
+.glass:hover {
+  border-color: rgba(130,255,31,.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    inset 0 -30px 50px -30px rgba(130,255,31,.18),
+    0 16px 44px rgba(0,0,0,.45),
+    0 0 32px rgba(130,255,31,.07);
+}
+
+/* ===== CONTEXT ===== */
+.context-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.context-card { padding: 34px 32px; }
+.context-card h3 {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 20px; font-weight: 600; margin-bottom: 18px;
+}
+.context-card h3 .tag-icon {
+  display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 10px;
+  font-size: 16px; flex-shrink: 0;
+}
+.tag-icon.ok { background: var(--accent); color: var(--ink); }
+.tag-icon.gap { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--card-line); }
+.context-card ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.context-card li {
+  position: relative; padding-left: 22px;
+  color: var(--muted); font-size: 15px; line-height: 1.5;
+}
+.context-card li::before {
+  content: ""; position: absolute; left: 0; top: 10px;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 10px var(--accent);
+}
+.context-card.gap-card li::before { background: var(--muted-dark); box-shadow: none; }
+.context-card li strong { color: var(--text); }
+
+/* ===== OBJECTIVE ===== */
+.objective {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 60px;
+  align-items: center;
+}
+.objective-text {
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.35;
+  letter-spacing: -.015em;
+  font-weight: 400;
+}
+.objective-text em { font-style: normal; color: var(--accent); font-weight: 600; }
+.objective-pillars { display: flex; flex-direction: column; gap: 12px; }
+.pillar {
+  display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start;
+  padding: 20px 22px;
+}
+.pillar-num { font-size: 22px; font-weight: 600; color: var(--accent); }
+.pillar strong { display: block; font-size: 16px; margin-bottom: 4px; }
+.pillar span { font-size: 14px; color: var(--muted); }
+
+/* ===== PROCESS TIMELINE ===== */
+.timeline {
+  margin-top: 64px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0 48px;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 220px; margin-left: 24px;
+  top: 10px; bottom: 10px;
+  width: 1px;
+  background: linear-gradient(180deg, var(--accent) 0%, rgba(130,255,31,.35) 50%, rgba(255,255,255,.08) 100%);
+}
+.tl-note {
+  font-size: 13px; color: var(--muted-dark);
+  text-align: right;
+  padding-top: 6px;
+  line-height: 1.45;
+}
+.tl-note b { color: var(--muted); font-weight: 600; display: block; }
+.tl-note .tl-arrow { display: inline-block; margin-left: 6px; color: var(--accent); }
+.tl-step {
+  position: relative;
+  padding: 0 0 46px 46px;
+}
+.tl-step::before {
+  content: "";
+  position: absolute;
+  left: -0.5px; top: 10px;
+  width: 11px; height: 11px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px rgba(130,255,31,.14), 0 0 16px var(--accent);
+}
+.tl-step:last-child { padding-bottom: 0; }
+.tl-step h3 { font-size: 22px; font-weight: 600; margin-bottom: 8px; letter-spacing: -.01em; }
+.tl-step p { color: var(--muted); font-size: 15.5px; max-width: 640px; }
+.tl-step ul { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.tl-step li {
+  position: relative; padding-left: 18px;
+  color: var(--muted); font-size: 14.5px;
+}
+.tl-step li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
+.tl-step li strong { color: var(--text); }
+
+/* ===== FORMAT ===== */
+.format-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.format-card { padding: 30px 26px; }
+.format-card .process-icon { margin-bottom: 20px; }
+.format-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+.format-card p { color: var(--muted); font-size: 14.5px; }
+.format-note {
+  margin-top: 20px;
+  padding: 22px 26px;
+  border-radius: 18px;
+  border: 1px dashed rgba(130,255,31,.3);
+  background: rgba(130,255,31,.04);
+  color: var(--muted);
+  font-size: 15px;
+  display: flex; gap: 14px; align-items: flex-start;
+}
+.format-note .dot { margin-top: 8px; }
+.format-note strong { color: var(--text); }
+
+/* ===== SCOPE ===== */
+.scope-head {
+  margin-top: 48px;
+  padding: 26px 30px;
+  display: flex; justify-content: space-between; align-items: center; gap: 20px;
+  flex-wrap: wrap;
+}
+.scope-head strong { font-size: 20px; }
+.scope-head span { color: var(--muted); font-size: 14px; }
+.scope-list { margin-top: 10px; }
+.scope-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 30px;
+  padding: 26px 0;
+  border-top: 1px solid var(--card-line);
+  align-items: start;
+}
+.scope-row:last-child { border-bottom: 1px solid var(--card-line); }
+.scope-num { font-size: 26px; color: var(--accent); font-weight: 600; }
+.scope-text { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.scope-text h3 { font-size: 20px; font-weight: 600; }
+.scope-text p { color: var(--muted); font-size: 14px; }
+
+/* ===== INVESTMENT ===== */
+.invest {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 20px;
+}
+.invest-card { padding: 40px 38px; position: relative; overflow: hidden; }
+.invest-card .glow {
+  position: absolute; right: -120px; top: -120px;
+  width: 340px; height: 340px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(130,255,31,.22), transparent 68%);
+  filter: blur(20px); pointer-events: none;
+}
+.invest-label { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 9px; }
+.invest-price {
+  margin-top: 22px;
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1;
+}
+.invest-price small { font-size: .38em; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-left: 6px; }
+.invest-desc { margin-top: 18px; color: var(--muted); font-size: 15px; max-width: 460px; }
+.invest-includes {
+  margin-top: 28px;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.invest-includes span {
+  font-size: 13px; padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--card-line);
+  background: rgba(255,255,255,.03);
+}
+.pay-card { padding: 40px 38px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+.pay-card h3 { font-size: 20px; font-weight: 600; }
+.pay-rows { display: flex; flex-direction: column; }
+.pay-row {
+  display: flex; justify-content: space-between; gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--card-line);
+  font-size: 15px;
+}
+.pay-row:last-child { border-bottom: 1px solid var(--card-line); }
+.pay-row span { color: var(--muted); }
+.pay-row b { text-align: right; }
+.pay-foot { color: var(--muted-dark); font-size: 13px; }
+
+/* ===== CLOSING ===== */
+.closing {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0 110px;
+  text-align: center;
+}
+.closing > .container { position: relative; z-index: 1; }
+.closing-title {
+  font-size: clamp(44px, 7vw, 104px);
+  line-height: 1;
+  letter-spacing: -.03em;
+  max-width: 980px;
+  margin: 18px auto 0;
+}
+.closing-sub { margin-top: 26px; color: var(--muted); font-size: 18px; max-width: 560px; margin-left: auto; margin-right: auto; }
+.closing-brand {
+  margin-top: 48px;
+  display: inline-flex; align-items: center; gap: 20px;
+  text-align: left;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 980px) {
+  .prop-hero { padding-top: 110px; }
+  .prop-hero .hero-gradient { display: none; }
+  .prop-meta { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .prop-meta .meta-links { justify-self: start; grid-column: 1 / -1; }
+  .context-grid, .objective, .invest { grid-template-columns: 1fr; }
+  .objective { gap: 32px; }
+  .format-grid { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: 1fr; gap: 0; }
+  .timeline::before { left: 5px; margin-left: 0; }
+  .tl-note { text-align: left; padding: 0 0 10px 34px; }
+  .tl-note .tl-arrow { display: none; }
+  .tl-step { padding-left: 34px; padding-bottom: 38px; }
+  .tl-step::before { left: 5px; }
+  .scope-row { grid-template-columns: 60px 1fr; gap: 18px; }
+  .scope-text { grid-template-columns: 1fr; gap: 10px; }
+  .closing { padding: 90px 0 80px; }
+}
+@media (max-width: 560px) {
+  .context-card, .invest-card, .pay-card { padding: 28px 22px; }
+  .scope-head { padding: 22px; }
+  .prop-meta { grid-template-columns: 1fr; gap: 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <nav class="nav">
+      <a href="#processo">Processo</a>
+      <a href="#escopo">Escopo</a>
+      <a href="#investimento">Investimento</a>
+    </nav>
+    <a href="#investimento" class="btn btn-light">Ver investimento</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="prop-hero">
+  <div class="hero-gradient" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+    <span class="aurora aurora-4"></span>
+  </div>
+  <div class="container">
+    <p class="prop-kicker" data-anim><span class="dot"></span> Proposta comercial &middot; Social Media Fixo</p>
+    <h1 class="display prop-title">
+      <span class="line" data-anim><span>Escola Bright Minds:</span></span>
+      <span class="line" data-anim><span>transformar audiência</span></span>
+      <span class="line" data-anim><span><em>em leads.</em></span></span>
+    </h1>
+    <p class="lead prop-sub" data-anim style="--d:300ms">Um time completo de social media, vídeo e design operando o Instagram da escola com estratégia, alinhamento semanal com o fundador e metas de conversão, não só de alcance.</p>
+    <div class="prop-meta" data-anim style="--d:420ms">
+      <div><span class="meta-label">Cliente</span><span class="meta-value">Escola Bright Minds</span></div>
+      <div><span class="meta-label">Preparado para</span><span class="meta-value">Vitor</span></div>
+      <div><span class="meta-label">Serviço</span><span class="meta-value">Social Media Fixo</span></div>
+      <div><span class="meta-label">Por</span><span class="meta-value">Infoproduct Design</span></div>
+      <div class="meta-links">
+        <a href="https://www.instagram.com/escolabrightminds/" target="_blank" rel="noopener" class="btn btn-ghost">@escolabrightminds &nearr;</a>
+        <a href="https://escolabrightminds.com.br/" target="_blank" rel="noopener" class="btn btn-ghost">Site &nearr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTEXT -->
+<section class="section" id="contexto">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {01} — Contexto</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>O perfil já tem audiência.</span></span>
+      <span class="line" data-anim><span>O que falta é <em>estratégia.</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">A Bright Minds é uma escola "afterschool" para crianças e jovens, com um time de professores ensinando política, retórica, empreendedorismo e economia. A operação está sendo profissionalizada, e as redes sociais são o próximo passo.</p>
+
+    <div class="context-grid">
+      <article class="glass context-card" data-anim>
+        <h3><span class="tag-icon ok" aria-hidden="true">✓</span> O que já funciona</h3>
+        <ul>
+          <li><strong>Audiência real.</strong> Os posts do fundador geram alcance e engajamento. O tema é forte e a conversa já existe.</li>
+          <li><strong>Muito conteúdo gravado.</strong> Existe um acervo pronto pra ser transformado em cortes e formatos virais.</li>
+          <li><strong>Um público que responde.</strong> É um nicho onde é "fácil" gerar debate. Isso é combustível pra narrativa, desde que tenha direção.</li>
+          <li><strong>Um fundador com presença.</strong> Ele tem voz, posicionamento e energia pra conteúdo longo, podcasts e entrevistas.</li>
+        </ul>
+      </article>
+      <article class="glass context-card gap-card" data-anim>
+        <h3><span class="tag-icon gap" aria-hidden="true">!</span> O que está travando</h3>
+        <ul>
+          <li><strong>Audiência que não vira lead.</strong> O conteúdo gera público, mas não existe funil nem isca pra capturar quem chega.</li>
+          <li><strong>Sem estratégia por trás.</strong> Os posts saem no impulso, sem campanha, narrativa ou calendário definidos.</li>
+          <li><strong>Tom militante, não institucional.</strong> Hoje quem faz é o próprio fundador, e o perfil não comunica como uma escola profissional.</li>
+          <li><strong>Agenda do fundador presa no operacional.</strong> Tempo gasto editando e postando é tempo que não vira conteúdo de profundidade.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVE -->
+<section class="section" id="objetivo" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {02} — Objetivo</p>
+    <div class="objective">
+      <p class="objective-text" data-anim>Transformar o Instagram da Escola Bright Minds em um <em>canal profissional de geração de leads</em>: conteúdo educativo, provocador e consistente, planejado semana a semana com o fundador, produzido por um time completo e conectado a um funil que a gente consegue medir.</p>
+      <div class="objective-pillars">
+        <div class="glass pillar" data-anim style="--d:100ms">
+          <span class="pillar-num">01</span>
+          <div><strong>Audiência com direção</strong><span>Campanhas e narrativas alinhadas por semana e por mês. Cada post tem um porquê.</span></div>
+        </div>
+        <div class="glass pillar" data-anim style="--d:200ms">
+          <span class="pillar-num">02</span>
+          <div><strong>Iscas pra entrar no funil</strong><span>Materiais de captura produzidos por nós, alinhados com a estratégia, pra converter quem já chega.</span></div>
+        </div>
+        <div class="glass pillar" data-anim style="--d:300ms">
+          <span class="pillar-num">03</span>
+          <div><strong>Fundador livre pra criar</strong><span>A operação sai da mão dele. Sobra tempo pra conteúdo longo, podcasts e entrevistas.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="processo">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {03} — Como funciona o trabalho</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>Estrutura de produção</span></span>
+      <span class="line" data-anim><span><em>de conteúdo.</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">O processo é um ciclo contínuo: alinhar, produzir, publicar, medir. Toda semana a gente fecha o que vai ao ar na semana seguinte.</p>
+
+    <div class="timeline">
+      <div class="tl-note" data-anim><b>Aqui acontecem as reuniões</b> toda semana, com o expert <span class="tl-arrow">→</span></div>
+      <div class="tl-step" data-anim>
+        <h3>Alinhamento semanal com o expert</h3>
+        <p>Reunião fixa toda semana com o fundador pra definir os conteúdos da semana seguinte: ideias, timing dos posts, formatos e o que está acontecendo no debate público que vale entrar.</p>
+      </div>
+
+      <div class="tl-note" data-anim><b>Campanha do mês</b> definida junto com o estrategista <span class="tl-arrow">→</span></div>
+      <div class="tl-step" data-anim>
+        <h3>Campanhas e narrativas</h3>
+        <p>Em vez de posts soltos, trabalhamos com campanhas e narrativas alinhadas por semana e por mês. Os conteúdos nascem em cima dessas linhas, variando entre reels e estáticos.</p>
+        <ul>
+          <li><strong>Narrativa do mês:</strong> um tema central que guia a comunicação.</li>
+          <li><strong>Pautas da semana:</strong> desdobramentos ligados à narrativa e ao que está em alta.</li>
+          <li><strong>Iscas de captura:</strong> alinhadas com o estrategista, produzidas por nós, pra levar a audiência pro funil.</li>
+        </ul>
+      </div>
+
+      <div class="tl-note" data-anim><b>Primeiras entregas</b> já na primeira semana <span class="tl-arrow">→</span></div>
+      <div class="tl-step" data-anim>
+        <h3>Produção: social media, vídeo e design</h3>
+        <p>O fixo já inclui editor de vídeo e designer dentro do time. Roteiros, orientação de gravação, cortes do acervo gravado, artes e legendas saem daqui.</p>
+        <ul>
+          <li><strong>Cortes do conteúdo gravado</strong> em formatos pensados pra viralizar.</li>
+          <li><strong>Reels estáticos ou narrados</strong> quando o fundador não conseguir gravar, sem depender da imagem dele.</li>
+          <li><strong>Artes e carrosséis</strong> na identidade da escola, com acabamento profissional.</li>
+        </ul>
+      </div>
+
+      <div class="tl-note" data-anim><b>Rastreio</b> com UTMs em todos os links <span class="tl-arrow">→</span></div>
+      <div class="tl-step" data-anim>
+        <h3>Publicação, UTMs e análise mensal</h3>
+        <p>Agendamento e publicação dos conteúdos, com todos os links rastreados por UTM pra saber exatamente o que vem do social. No fim do mês, análise das métricas: o que funcionou, o que ajustar e qual a narrativa do próximo ciclo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMAT -->
+<section class="section" id="formato" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {04} — Formato e frequência</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>Não vendemos quantidade.</span></span>
+      <span class="line" data-anim><span>Fazemos <em>o que é melhor pro perfil.</em></span></span>
+    </h2>
+
+    <div class="format-grid">
+      <article class="glass format-card" data-anim>
+        <span class="process-icon" aria-hidden="true">✳</span>
+        <h3>Frequência ideal</h3>
+        <p>Pra todo expert, o ideal é 1 post por dia ou mais. Mas o ritmo acompanha o que o fundador consegue sustentar. A consistência vale mais do que o volume.</p>
+      </article>
+      <article class="glass format-card" data-anim>
+        <span class="process-icon" aria-hidden="true">✳</span>
+        <h3>Reels e estáticos</h3>
+        <p>Variação entre vídeo e arte estática, sempre em cima da narrativa da semana. Quando não dá pra gravar, entram reels estáticos ou narrados, sem a imagem dele.</p>
+      </article>
+      <article class="glass format-card" data-anim>
+        <span class="process-icon" aria-hidden="true">✳</span>
+        <h3>Conteúdo longo vira curto</h3>
+        <p>Com a agenda livre, o fundador grava conteúdo longo e participa de podcasts. A gente transforma isso em cortes. Trazendo retorno, esse formato é ouro.</p>
+      </article>
+    </div>
+    <div class="format-note" data-anim>
+      <span class="dot"></span>
+      <p><strong>Como a gente lê esse público:</strong> é um nicho onde polemizar é fácil e a audiência responde rápido. O que define o resultado é como o público recebe cada formato. Por isso medimos, adaptamos e dobramos a aposta no que converte, não só no que engaja.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section class="section" id="escopo">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {05} — Serviços solicitados</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>Social Media Fixo <em>completo.</em></span></span>
+    </h2>
+
+    <div class="glass scope-head" data-anim>
+      <strong>Tudo o que está no plano, em um único fixo mensal</strong>
+      <span>Time dedicado: social media, editor de vídeo e designer</span>
+    </div>
+
+    <div class="scope-list">
+      <div class="scope-row" data-anim style="--d:0ms">
+        <span class="scope-num">/01</span>
+        <div class="scope-text">
+          <h3>Estratégia de conteúdo</h3>
+          <p>Pesquisa de mercado, linha editorial, narrativas mensais, calendário de pautas e relatório de métricas. É o que transforma audiência em funil.</p>
+        </div>
+      </div>
+      <div class="scope-row" data-anim style="--d:90ms">
+        <span class="scope-num">/02</span>
+        <div class="scope-text">
+          <h3>Social media</h3>
+          <p>Roteiros, legendas, agendamento, publicação e acompanhamento diário do perfil. Comunicação profissional, no tom de uma escola, sem perder a provocação.</p>
+        </div>
+      </div>
+      <div class="scope-row" data-anim style="--d:180ms">
+        <span class="scope-num">/03</span>
+        <div class="scope-text">
+          <h3>Editor de vídeo</h3>
+          <p>Edição de reels, cortes do conteúdo gravado e reels narrados ou estáticos. Sem custo adicional por vídeo.</p>
+        </div>
+      </div>
+      <div class="scope-row" data-anim style="--d:270ms">
+        <span class="scope-num">/04</span>
+        <div class="scope-text">
+          <h3>Designer</h3>
+          <p>Produção das artes, carrosséis, capas e materiais de isca na identidade visual da escola.</p>
+        </div>
+      </div>
+      <div class="scope-row" data-anim style="--d:360ms">
+        <span class="scope-num">/05</span>
+        <div class="scope-text">
+          <h3>Calls semanais com o expert</h3>
+          <p>Reunião fixa toda semana com o fundador pra alinhar os conteúdos da semana seguinte, ideias, timing e formatos.</p>
+        </div>
+      </div>
+      <div class="scope-row" data-anim style="--d:450ms">
+        <span class="scope-num">/06</span>
+        <div class="scope-text">
+          <h3>Análise mensal das métricas</h3>
+          <p>Relatório mensal com leitura dos resultados e rastreio por UTM de tudo o que vem do social. Pra saber o que está dando retorno e cobrar com base em número.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="section" id="investimento" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> {06} — Investimento para o projeto</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>Um fixo. <em>Um time inteiro.</em></span></span>
+    </h2>
+
+    <div class="invest">
+      <article class="glass invest-card" data-anim>
+        <span class="glow" aria-hidden="true"></span>
+        <p class="invest-label"><span class="dot"></span> Social Media Fixo completo</p>
+        <p class="invest-price">R$ 4.500<small>/mês</small></p>
+        <p class="invest-desc">Valor mensal fixo, sem cobrança por post, por vídeo ou por arte. O que entra no plano é o que o perfil precisa pra converter.</p>
+        <div class="invest-includes">
+          <span>Social media</span>
+          <span>Editor de vídeo</span>
+          <span>Designer</span>
+          <span>Calls semanais com o expert</span>
+          <span>Análise mensal das métricas</span>
+          <span>Rastreio por UTM</span>
+        </div>
+      </article>
+      <article class="glass pay-card" data-anim style="--d:120ms">
+        <div>
+          <h3>Formas de pagamento</h3>
+          <div class="pay-rows" style="margin-top:18px">
+            <div class="pay-row"><span>Modalidade</span><b>Integral via PIX</b></div>
+            <div class="pay-row"><span>Recorrência</span><b>Mensal</b></div>
+            <div class="pay-row"><span>Início</span><b>Com o pagamento imediato</b></div>
+            <div class="pay-row"><span>Fidelidade</span><b>Sem contrato longo</b></div>
+          </div>
+        </div>
+        <p class="pay-foot">Mês a mês. A continuidade se sustenta pelo resultado, não por contrato.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> Próximo passo</p>
+    <h2 class="display closing-title">
+      <span class="line" data-anim><span>Até a reunião de</span></span>
+      <span class="line" data-anim><span><em>quarta, às 16h.</em></span></span>
+    </h2>
+    <p class="closing-sub" data-anim style="--d:300ms">A gente fecha os detalhes, alinha a primeira narrativa e já começa a produção na semana seguinte.</p>
+    <div class="closing-brand" data-anim style="--d:420ms">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="echo echo-3"></span>
+        <span class="echo echo-2"></span>
+        <span class="echo echo-1"></span>
+        <span class="brand-disc"><img src="assets/icon.svg" alt="" /></span>
+      </div>
+      <div class="brand-text">
+        <strong>Infoproduct Design</strong>
+        <span>Social media, vídeo e design pra infoprodutos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="/" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <div class="copyright">
+      <strong>Proposta confidencial</strong>
+      <span>© Infoproduct Design and Development, 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=v17-16d13e1"></script>
+</body>
+</html>
