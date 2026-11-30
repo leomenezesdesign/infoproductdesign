@@ -86,62 +86,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     0 0 32px rgba(130,255,31,.07);
 }
 
-/* ===== CONTEXT ===== */
-.context-grid {
-  margin-top: 48px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-.context-card { padding: 34px 32px; }
-.context-card h3 {
-  display: flex; align-items: center; gap: 12px;
-  font-size: 20px; font-weight: 600; margin-bottom: 18px;
-}
-.context-card h3 .tag-icon {
-  display: grid; place-items: center;
-  width: 36px; height: 36px; border-radius: 10px;
-  font-size: 16px; flex-shrink: 0;
-}
-.tag-icon.ok { background: var(--accent); color: var(--ink); }
-.tag-icon.gap { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--card-line); }
-.context-card ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-.context-card li {
-  position: relative; padding-left: 22px;
-  color: var(--muted); font-size: 15px; line-height: 1.5;
-}
-.context-card li::before {
-  content: ""; position: absolute; left: 0; top: 10px;
-  width: 8px; height: 8px; border-radius: 50%;
-  background: var(--accent); box-shadow: 0 0 10px var(--accent);
-}
-.context-card.gap-card li::before { background: var(--muted-dark); box-shadow: none; }
-.context-card li strong { color: var(--text); }
-
-/* ===== OBJECTIVE ===== */
-.objective {
-  margin-top: 48px;
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 60px;
-  align-items: center;
-}
-.objective-text {
-  font-size: clamp(22px, 2.4vw, 30px);
-  line-height: 1.35;
-  letter-spacing: -.015em;
-  font-weight: 400;
-}
-.objective-text em { font-style: normal; color: var(--accent); font-weight: 600; }
-.objective-pillars { display: flex; flex-direction: column; gap: 12px; }
-.pillar {
-  display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start;
-  padding: 20px 22px;
-}
-.pillar-num { font-size: 22px; font-weight: 600; color: var(--accent); }
-.pillar strong { display: block; font-size: 16px; margin-bottom: 4px; }
-.pillar span { font-size: 14px; color: var(--muted); }
-
 /* ===== PROCESS TIMELINE ===== */
 .timeline {
   margin-top: 64px;
@@ -375,8 +319,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .prop-hero .hero-gradient { display: none; }
   .prop-meta { grid-template-columns: 1fr 1fr; gap: 24px; }
   .prop-meta .meta-links { justify-self: start; grid-column: 1 / -1; }
-  .context-grid, .objective, .invest { grid-template-columns: 1fr; }
-  .objective { gap: 32px; }
+  .invest { grid-template-columns: 1fr; }
   .format-grid { grid-template-columns: 1fr; }
   .timeline { grid-template-columns: 1fr; gap: 0; }
   .timeline::before { left: 5px; margin-left: 0; }
@@ -390,7 +333,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 }
 @media (max-width: 560px) {
   .cases-grid { grid-template-columns: 1fr; gap: 10px; }
-  .context-card, .invest-card, .pay-card { padding: 28px 22px; }
+  .invest-card, .pay-card { padding: 28px 22px; }
   .scope-head { padding: 22px; }
   .prop-meta { grid-template-columns: 1fr; gap: 18px; }
 }
@@ -530,67 +473,10 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- CONTEXT -->
-<section class="section" id="contexto">
-  <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {01} — Contexto</p>
-    <h2 class="display big-heading">
-      <span class="line" data-anim><span>O perfil já tem audiência.</span></span>
-      <span class="line" data-anim><span>O que falta é <em>estratégia.</em></span></span>
-    </h2>
-    <p class="lead sec-lead" data-anim style="--d:200ms">A Bright Minds é uma escola "afterschool" para crianças e jovens, com um time de professores ensinando política, retórica, empreendedorismo e economia. A operação está sendo profissionalizada, e as redes sociais são o próximo passo.</p>
-
-    <div class="context-grid">
-      <article class="glass context-card" data-anim>
-        <h3><span class="tag-icon ok" aria-hidden="true">✓</span> O que já funciona</h3>
-        <ul>
-          <li><strong>Audiência real.</strong> Os posts do fundador geram alcance e engajamento. O tema é forte e a conversa já existe.</li>
-          <li><strong>Muito conteúdo gravado.</strong> Existe um acervo pronto pra ser transformado em cortes e formatos virais.</li>
-          <li><strong>Um público que responde.</strong> É um nicho onde é "fácil" gerar debate. Isso é combustível pra narrativa, desde que tenha direção.</li>
-          <li><strong>Um fundador com presença.</strong> Ele tem voz, posicionamento e energia pra conteúdo longo, podcasts e entrevistas.</li>
-        </ul>
-      </article>
-      <article class="glass context-card gap-card" data-anim>
-        <h3><span class="tag-icon gap" aria-hidden="true">!</span> O que está travando</h3>
-        <ul>
-          <li><strong>Audiência que não vira lead.</strong> O conteúdo gera público, mas não existe funil nem isca pra capturar quem chega.</li>
-          <li><strong>Sem estratégia por trás.</strong> Os posts saem no impulso, sem campanha, narrativa ou calendário definidos.</li>
-          <li><strong>Tom militante, não institucional.</strong> Hoje quem faz é o próprio fundador, e o perfil não comunica como uma escola profissional.</li>
-          <li><strong>Agenda do fundador presa no operacional.</strong> Tempo gasto editando e postando é tempo que não vira conteúdo de profundidade.</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- OBJECTIVE -->
-<section class="section" id="objetivo" style="padding-top:0">
-  <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {02} — Objetivo</p>
-    <div class="objective">
-      <p class="objective-text" data-anim>Transformar o Instagram da Escola Bright Minds em um <em>canal profissional de geração de leads</em>: conteúdo educativo, provocador e consistente, planejado semana a semana com o fundador, produzido por um time completo e conectado a um funil que a gente consegue medir.</p>
-      <div class="objective-pillars">
-        <div class="glass pillar" data-anim style="--d:100ms">
-          <span class="pillar-num">01</span>
-          <div><strong>Audiência com direção</strong><span>Campanhas e narrativas alinhadas por semana e por mês. Cada post tem um porquê.</span></div>
-        </div>
-        <div class="glass pillar" data-anim style="--d:200ms">
-          <span class="pillar-num">02</span>
-          <div><strong>Iscas pra entrar no funil</strong><span>Materiais de captura produzidos por nós, alinhados com a estratégia, pra converter quem já chega.</span></div>
-        </div>
-        <div class="glass pillar" data-anim style="--d:300ms">
-          <span class="pillar-num">03</span>
-          <div><strong>Fundador livre pra criar</strong><span>A operação sai da mão dele. Sobra tempo pra conteúdo longo, podcasts e entrevistas.</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- PROCESS -->
 <section class="section" id="processo">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {03} — Como funciona o trabalho</p>
+    <p class="section-tag" data-anim><span class="dot"></span> {01} — Como funciona o trabalho</p>
     <h2 class="display big-heading">
       <span class="line" data-anim><span>Estrutura de produção</span></span>
       <span class="line" data-anim><span><em>de conteúdo.</em></span></span>
@@ -638,7 +524,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- FORMAT -->
 <section class="section" id="formato" style="padding-top:0">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {04} — Formato e frequência</p>
+    <p class="section-tag" data-anim><span class="dot"></span> {02} — Formato e frequência</p>
     <h2 class="display big-heading">
       <span class="line" data-anim><span>Não vendemos quantidade.</span></span>
       <span class="line" data-anim><span>Fazemos <em>o que é melhor pro perfil.</em></span></span>
@@ -671,7 +557,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- SCOPE -->
 <section class="section" id="escopo">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {05} — Serviços solicitados</p>
+    <p class="section-tag" data-anim><span class="dot"></span> {03} — Serviços solicitados</p>
     <h2 class="display big-heading">
       <span class="line" data-anim><span>Social Media Fixo <em>completo.</em></span></span>
     </h2>
@@ -731,7 +617,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- INVESTMENT -->
 <section class="section" id="investimento" style="padding-top:0">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> {06} — Investimento para o projeto</p>
+    <p class="section-tag" data-anim><span class="dot"></span> {04} — Investimento para o projeto</p>
     <h2 class="display big-heading">
       <span class="line" data-anim><span>Um fixo. <em>Um time inteiro.</em></span></span>
     </h2>
