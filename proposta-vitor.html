@@ -257,64 +257,27 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .cases-grid {
   margin-top: 48px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
-.case-card {
-  display: flex; align-items: center; gap: 14px;
-  padding: 16px 18px 16px 16px;
-  border-radius: 999px;
-  min-width: 0;
-}
-.case-card:hover { transform: translateY(-3px); }
-.case-avatar {
-  position: relative;
-  flex-shrink: 0;
-  width: 58px; height: 58px;
-  border-radius: 50%;
-  display: grid; place-items: center;
-  background: linear-gradient(160deg, #1f2a14, #0f140a);
-  border: 2px solid rgba(130,255,31,.35);
-  box-shadow: 0 0 0 3px rgba(130,255,31,.08);
-  color: var(--accent);
-  font-size: 16px; font-weight: 600;
+.print-card {
+  display: block;
+  border-radius: 22px;
   overflow: hidden;
+  background: #0d0f14;
+  aspect-ratio: 2.7 / 1;
 }
-.case-avatar::before { content: attr(data-initials); position: absolute; }
-.case-avatar img {
-  position: relative; z-index: 1;
+.print-card:hover { transform: translateY(-3px); }
+.print-card img {
   width: 100%; height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
 }
-.case-info { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
-.case-name {
-  display: flex; align-items: center; gap: 6px;
-  font-size: 14.5px; font-weight: 600; color: var(--text);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.case-handle {
-  font-size: 12px; color: var(--muted);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.case-sub { font-size: 12px; color: var(--muted-dark); margin-top: 2px; }
-.case-sub b { color: var(--accent); }
-.case-arrow {
-  margin-left: auto; flex-shrink: 0;
-  display: grid; place-items: center;
-  width: 30px; height: 30px; border-radius: 50%;
-  border: 1px solid var(--card-line);
-  color: var(--muted); font-size: 13px;
-  transition: border-color .25s, color .25s, background .25s;
-}
-.case-card:hover .case-arrow { border-color: var(--accent); color: var(--ink); background: var(--accent); }
 
 /* ===== RESPONSIVE ===== */
-@media (max-width: 1180px) {
-  .cases-grid { grid-template-columns: repeat(3, 1fr); }
-}
 @media (max-width: 980px) {
-  .cases-grid { grid-template-columns: 1fr 1fr; }
+  .cases-grid { grid-template-columns: 1fr; }
   .prop-hero { padding-top: 110px; }
   .prop-hero .hero-gradient { display: none; }
   .prop-meta { grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -332,7 +295,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .closing { padding: 90px 0 80px; }
 }
 @media (max-width: 560px) {
-  .cases-grid { grid-template-columns: 1fr; gap: 10px; }
+  .cases-grid { gap: 10px; }
+  .print-card { border-radius: 16px; }
   .invest-card, .pay-card { padding: 28px 22px; }
   .scope-head { padding: 22px; }
   .prop-meta { grid-template-columns: 1fr; gap: 18px; }
@@ -397,77 +361,26 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     <p class="lead sec-lead" data-anim style="--d:200ms">Experts, escolas e negócios digitais com audiência real. Mesmo time, mesma estrutura de produção que estamos propondo aqui.</p>
 
     <div class="cases-grid">
-      <a href="https://www.instagram.com/gutogalamba/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:0ms">
-        <span class="case-avatar" data-initials="GG"><img src="assets/clients/gutogalamba.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Guto Galamba <span class="ig-verified" aria-hidden="true"></span></span>
-          <span class="case-handle">@gutogalamba</span>
-          <span class="case-sub"><b>3.6M</b> seguidores</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/guilherme_moscat_oficial/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:0ms" aria-label="Guilherme Moscat, 4,2 mi seguidores no Instagram">
+        <img src="assets/prints/guilherme_moscat_oficial.png" alt="Perfil @guilherme_moscat_oficial no Instagram: 4,2 mi seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/guilherme_moscat_oficial/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:80ms">
-        <span class="case-avatar" data-initials="GM"><img src="assets/clients/guilherme_moscat_oficial.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Guilherme Moscat <span class="ig-verified" aria-hidden="true"></span></span>
-          <span class="case-handle">@guilherme_moscat_oficial</span>
-          <span class="case-sub"><b>3.9M</b> seguidores</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/gutogalamba/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:80ms" aria-label="Guto Galamba, 3,6 mi seguidores no Instagram">
+        <img src="assets/prints/gutogalamba.png" alt="Perfil @gutogalamba no Instagram: 3,6 mi seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/mcbretas/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:160ms">
-        <span class="case-avatar" data-initials="MB"><img src="assets/clients/mcbretas.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">MC Bretas</span>
-          <span class="case-handle">@mcbretas</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/renataiglesias/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:160ms" aria-label="Renata Iglesias, 687 mil seguidores no Instagram">
+        <img src="assets/prints/renataiglesias.png" alt="Perfil @renataiglesias no Instagram: 687 mil seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/realacademyedu/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:240ms">
-        <span class="case-avatar" data-initials="RA"><img src="assets/clients/realacademyedu.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Real Academy</span>
-          <span class="case-handle">@realacademyedu</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/marianecardeall/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:240ms" aria-label="Mariane Cardeal, 449 mil seguidores no Instagram">
+        <img src="assets/prints/marianecardeall.png" alt="Perfil @marianecardeall no Instagram: 449 mil seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/renataiglesias/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:320ms">
-        <span class="case-avatar" data-initials="RI"><img src="assets/clients/renataiglesias.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Renata Iglesias</span>
-          <span class="case-handle">@renataiglesias</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/patyfeltrin_/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:320ms" aria-label="Paty Feltrin, 170 mil seguidores no Instagram">
+        <img src="assets/prints/patyfeltrin_.png" alt="Perfil @patyfeltrin_ no Instagram: 170 mil seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/buscador.automatico/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:400ms">
-        <span class="case-avatar" data-initials="BA"><img src="assets/clients/buscador.automatico.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Buscador Automático</span>
-          <span class="case-handle">@buscador.automatico</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/mcbretas/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:400ms" aria-label="Marcelo Bretas, 127 mil seguidores no Instagram">
+        <img src="assets/prints/mcbretas.png" alt="Perfil @mcbretas no Instagram: 127 mil seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
-      <a href="https://www.instagram.com/patyfeltrin_/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:480ms">
-        <span class="case-avatar" data-initials="PF"><img src="assets/clients/patyfeltrin_.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Paty Feltrin</span>
-          <span class="case-handle">@patyfeltrin_</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a href="https://www.instagram.com/marianecardeall/" target="_blank" rel="noopener" class="glass case-card" data-anim style="--d:560ms">
-        <span class="case-avatar" data-initials="MC"><img src="assets/clients/marianecardeall.png" alt="" loading="lazy" onerror="this.remove()" /></span>
-        <span class="case-info">
-          <span class="case-name">Mariane Cardeal</span>
-          <span class="case-handle">@marianecardeall</span>
-          <span class="case-sub">Ver perfil</span>
-        </span>
-        <span class="case-arrow" aria-hidden="true">↗</span>
+      <a href="https://www.instagram.com/buscador.automatico/" target="_blank" rel="noopener" class="glass print-card" data-anim style="--d:480ms" aria-label="Buscador Automático, 73,2 mil seguidores no Instagram">
+        <img src="assets/prints/buscador.automatico.png" alt="Perfil @buscador.automatico no Instagram: 73,2 mil seguidores" loading="lazy" onerror="this.closest('.print-card').remove()" />
       </a>
     </div>
   </div>
