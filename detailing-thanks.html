@@ -37,6 +37,9 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .ty-grid {
   display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: start;
 }
+.steps-bar { display: flex; gap: 10px; max-width: 420px; margin-bottom: 22px; }
+.steps-bar i { flex: 1; height: 4px; border-radius: 999px; background: rgba(255,255,255,.1); }
+.steps-bar i.on { background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.55); }
 .ty-kicker {
   display: inline-flex; align-items: center; gap: 10px;
   font-size: 12px; color: var(--muted);
@@ -98,7 +101,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   </div>
   <div class="container ty-grid">
     <div>
-      <p class="ty-kicker" data-anim><span class="dot"></span> Step 2 of 2</p>
+      <div class="steps-bar" aria-hidden="true" data-anim><i class="on"></i><i class="on"></i><i></i></div>
+      <p class="ty-kicker" data-anim><span class="dot"></span> Step 2 of 3 &middot; Pick a time</p>
       <h1 class="display ty-title">
         <span class="line" data-anim><span>You're in.</span></span>
         <span class="line" data-anim><span>Now pick <em>a time.</em></span></span>
@@ -170,6 +174,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   var url = 'https://calendly.com/infoproductsdesigns/30min?hide_gdpr_banner=1&background_color=ffffff&text_color=141414&primary_color=4a9e0a';
   var prefill = { name: q.get('name') || '', email: q.get('email') || '', customAnswers: {} };
   if (q.get('phone')) prefill.customAnswers.a1 = q.get('phone');
+  if (q.get('shop')) prefill.customAnswers.a2 = q.get('shop');
   function initCal() {
     if (!window.Calendly) { setTimeout(initCal, 150); return; }
     window.Calendly.initInlineWidget({ url: url, parentElement: document.getElementById('calendly'), prefill: prefill });

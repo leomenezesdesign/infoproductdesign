@@ -93,7 +93,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 
 /* vertical media strip (stands in for the reels row) */
 .strip {
-  margin-top: 60px;
+  margin-top: 64px;
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 14px;
@@ -256,6 +256,24 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .faq-dark .acc-item.open .acc-icon { background: var(--accent); color: var(--ink); }
 .faq-dark .acc-panel p { color: var(--muted); }
 
+
+/* ===== BOOKING CARD ===== */
+.book-card { max-width: 760px; margin: 36px auto 0; padding: 36px 36px 30px; text-align: left; }
+.steps-bar { display: flex; gap: 10px; }
+.steps-bar i { flex: 1; height: 4px; border-radius: 999px; background: rgba(255,255,255,.1); }
+.steps-bar i.on { background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.55); }
+.book-title { margin-top: 24px; font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
+.book-sub { margin-top: 6px; color: var(--muted); font-size: 15px; }
+.book-form { margin-top: 6px; max-width: 100%; gap: 0; }
+.book-form label { display: block; font-size: 13.5px; font-weight: 600; color: var(--text); margin-top: 18px; }
+.book-form label small { font-weight: 400; color: var(--muted); font-size: 13px; }
+.book-form label > input, .book-form label > .phone-field { display: flex; width: 100%; margin-top: 8px; }
+.book-form label > input { background: rgba(255,255,255,.04); }
+.book-form .phone-field { background: rgba(255,255,255,.04); }
+.book-form .btn { margin-top: 24px; align-self: stretch; justify-content: center; gap: 14px; }
+.book-form .cta-sub { margin-top: 14px; text-align: center; }
+.final-grid .book-card { margin: 0; max-width: none; }
+
 /* ===== URGENCY ===== */
 .urgency { position: relative; overflow: hidden; text-align: center; }
 .urgency > .container { position: relative; z-index: 1; }
@@ -269,12 +287,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .ps { margin-top: 26px; padding: 22px 24px; border-radius: 18px; border: 1px solid var(--card-line); background: rgba(255,255,255,.03); color: var(--muted); font-size: 15px; line-height: 1.6; }
 .ps b { color: var(--text); }
 .ps .psl { color: var(--accent); font-weight: 600; }
-.final-form { padding: 34px; }
-.final-form .lead-form { margin-top: 0; max-width: 100%; }
-.final-form .lead-form input, .final-form .phone-field { background: rgba(255,255,255,.04); }
-.final-form .lead-form .btn { align-self: stretch; justify-content: space-between; }
-.final-form .form-title { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
-.final-form .form-sub { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
 .form-err { display: none; margin-top: 10px; color: #ff8078; font-size: 13px; }
 .form-err.show { display: block; }
 
@@ -301,7 +313,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .strip { grid-template-columns: 1fr 1fr; }
   .strip-card:nth-child(3) { display: none; }
   .strip-card:nth-child(1) { transform: translateY(14px); }
-  .offer-main, .offer-side, .call-card, .focus-card, .fit-card, .final-form, .track-panel { padding: 28px 22px; }
+  .offer-main, .offer-side, .call-card, .focus-card, .fit-card, .book-card, .track-panel { padding: 28px 22px; }
   .cmp th, .cmp td { padding: 12px 6px; font-size: 12.5px; }
   .cmp th:first-child, .cmp td:first-child { padding-left: 14px; }
 }
@@ -342,10 +354,26 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     </h1>
     <p class="hero-dfy" data-anim style="--d:420ms">Completely Done-For-You.</p>
     <h2 class="hero-sub" data-anim style="--d:520ms">We run your ads, rebuild your website, create your content and manage your reviews, so your bays stay booked with <strong>high-ticket work</strong> instead of $150 washes.</h2>
-    <div class="hero-cta" data-anim style="--d:640ms">
-      <a href="#form" class="btn btn-accent">Book my free 20-min call <span class="arrow" aria-hidden="true"></span></a>
-      <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
-    </div>
+    <div id="form"></div>
+      <div class="glass book-card" data-anim style="--d:640ms">
+        <div class="steps-bar" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <p class="book-title">Book Your Free Discovery Call</p>
+        <p class="book-sub">20 minutes with the founder. Pick a time on the next step.</p>
+        <form class="lead-form lp-form book-form" novalidate>
+          <label>Full name<input type="text" name="name" placeholder="John Smith" required minlength="2" /></label>
+          <label>Email<input type="email" name="email" placeholder="john@yourshop.com" required /></label>
+          <label>Phone
+            <span class="phone-field">
+              <span class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></span>
+              <input type="tel" name="phone" placeholder="(555) 123-4567" required minlength="8" />
+            </span>
+          </label>
+          <label>Shop name <small>(optional)</small><input type="text" name="shop" placeholder="Elite Detailing Studio" /></label>
+          <button type="submit" class="btn btn-accent">Choose a time <span class="arrow" aria-hidden="true"></span></button>
+          <p class="form-err" role="alert"></p>
+          <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
+        </form>
+      </div>
 
     <div class="strip">
       <div class="strip-card" data-anim style="--d:0ms">
@@ -678,7 +706,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 </section>
 
 <!-- FINAL CTA -->
-<section class="section contact" id="form" style="padding-top:0">
+<section class="section contact" id="book" style="padding-top:0">
   <div class="container">
     <div class="final-grid">
       <div class="final-copy">
@@ -688,23 +716,21 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
         </h2>
         <p class="ps" data-anim style="--d:160ms"><span class="psl">P.S.</span> We're taking only <b>5 Founding Partners</b>, at a locked-in rate and with direct access to the founder, and only one per city. If your shop does <b>$100K+/month</b> and you want a predictable flow of ceramic and PPF jobs, book your call before a competitor in your city does.</p>
       </div>
-      <div class="glass final-form" data-anim style="--d:220ms">
-        <p class="form-title">Book your free 20-min call</p>
-        <p class="form-sub">You'll leave with your city snapshot whether you hire us or not.</p>
-        <form class="lead-form lp-form" novalidate>
-          <input type="text" name="name" placeholder="First Name" aria-label="First Name" required minlength="2" />
-          <input type="email" name="email" placeholder="Email" aria-label="Email" required />
-          <div class="phone-field">
-            <div class="ddi-wrap">
-              <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
-              <select class="ddi" aria-label="Country code"></select>
-            </div>
-            <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
-          </div>
-          <button type="submit" class="btn btn-accent">
-            Check if my city is available
-            <span class="arrow" aria-hidden="true"></span>
-          </button>
+      <div class="glass book-card" data-anim style="--d:220ms">
+        <div class="steps-bar" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <p class="book-title">Book Your Free Discovery Call</p>
+        <p class="book-sub">20 minutes with the founder. Pick a time on the next step.</p>
+        <form class="lead-form lp-form book-form" novalidate>
+          <label>Full name<input type="text" name="name" placeholder="John Smith" required minlength="2" /></label>
+          <label>Email<input type="email" name="email" placeholder="john@yourshop.com" required /></label>
+          <label>Phone
+            <span class="phone-field">
+              <span class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></span>
+              <input type="tel" name="phone" placeholder="(555) 123-4567" required minlength="8" />
+            </span>
+          </label>
+          <label>Shop name <small>(optional)</small><input type="text" name="shop" placeholder="Elite Detailing Studio" /></label>
+          <button type="submit" class="btn btn-accent">Choose a time <span class="arrow" aria-hidden="true"></span></button>
           <p class="form-err" role="alert"></p>
           <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
         </form>
@@ -802,6 +828,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       var name = form.querySelector('[name="name"]').value.trim();
       var email = form.querySelector('[name="email"]').value.trim();
       var phone = form.querySelector('[name="phone"]').value.trim();
+      var shopEl = form.querySelector('[name="shop"]'); var shop = shopEl ? shopEl.value.trim() : '';
       var err = form.querySelector('.form-err');
       var msg = '';
       if (name.length < 2) msg = 'Please enter your first name.';
@@ -810,10 +837,11 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       err.textContent = msg; err.classList.toggle('show', !!msg);
       if (msg) return;
       if (LEAD_ENDPOINT) {
-        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify({ name: name, email: email, phone: phone, source: '/detailing' })); } catch (x) {}
+        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify({ name: name, email: email, phone: phone, shop: shop, source: '/detailing' })); } catch (x) {}
       }
       if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch (x) {} }
       var p = new URLSearchParams({ name: name, email: email, phone: phone });
+      if (shop) p.set('shop', shop);
       var btn = form.querySelector('button[type="submit"]');
       if (btn) { btn.disabled = true; btn.style.opacity = '.8'; }
       setTimeout(function () { window.location.href = '/detailing-thanks?' + p.toString(); }, 300);
