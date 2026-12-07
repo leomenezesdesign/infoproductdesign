@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A predictable flow of ceramic coating and PPF jobs. Done for you.</title>
+<meta name="description" content="Ads, website, content and reviews built only for premium detailers. Founding Partner Program: 5 spots, 1 shop per city. Book a free 20-min call." />
+<meta name="robots" content="noindex" />
+<meta property="og:title" content="A predictable flow of ceramic coating and PPF jobs. Done for you." />
+<meta property="og:description" content="Ads, website, content and reviews built only for premium detailers. Founding Partner Program: 5 spots, 1 shop per city." />
+<meta property="og:image" content="assets/detailing/hero.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=v17-16d13e1" />
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '913102285202939');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+/* ===== DETAILING LP ===== */
+.glass {
+  background: linear-gradient(165deg, rgba(130,255,31,.04) 0%, rgba(20,26,14,.55) 50%, rgba(13,16,10,.62) 100%);
+  -webkit-backdrop-filter: blur(13px);
+  backdrop-filter: blur(13px);
+  border: 1px solid rgba(130,255,31,.12);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.04),
+    inset 0 -30px 50px -30px rgba(130,255,31,.1),
+    0 12px 36px rgba(0,0,0,.4);
+  transition: border-color .3s, transform .3s var(--ease), box-shadow .3s;
+}
+.glass:hover {
+  border-color: rgba(130,255,31,.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    inset 0 -30px 50px -30px rgba(130,255,31,.18),
+    0 16px 44px rgba(0,0,0,.45),
+    0 0 32px rgba(130,255,31,.07);
+}
+.sec-lead { margin-top: 22px; }
+.display.center + .sec-lead { margin-left: auto; margin-right: auto; text-align: center; }
+.pic { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* hero */
+.lp-hero { padding: 128px 0 70px; position: relative; overflow: hidden; }
+.lp-hero .hero-gradient { width: 62%; }
+.lp-hero .container { position: relative; z-index: 1; }
+.lp-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.lp-hero .eyebrow { margin-top: 24px; }
+.lp-hero .hero-title { font-size: clamp(36px, 4.2vw, 56px); }
+.lp-hero .hero-sub { font-size: 16px; max-width: 540px; }
+.lp-hero .lead-form .btn { align-self: stretch; justify-content: space-between; }
+.lp-hero .cta-sub { font-size: 13px; color: var(--muted); }
+.lp-hero .cta-sub b { color: var(--accent); font-weight: 600; }
+.hero-visual {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.1);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), 0 0 60px rgba(130,255,31,.08);
+  aspect-ratio: 16 / 11;
+  background: #0a0a0a;
+}
+.hero-visual::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(13,13,13,.75) 100%);
+  pointer-events: none;
+}
+.hero-chip {
+  position: absolute; left: 22px; bottom: 22px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 16px 10px 12px;
+  border-radius: 999px;
+  background: rgba(18,18,18,.7);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,.12);
+  font-size: 13px; color: var(--text);
+}
+.hero-chip b { color: var(--accent); }
+
+/* trust strip */
+.trust-strip {
+  border-top: 1px solid var(--card-line);
+  border-bottom: 1px solid var(--card-line);
+  padding: 22px 0;
+}
+.trust-strip .container {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 44px;
+  font-size: 13.5px; color: var(--muted);
+}
+.trust-strip span { display: inline-flex; align-items: center; gap: 9px; }
+
+/* pain */
+.pain-grid {
+  margin-top: 48px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.pain-card { padding: 30px 28px; }
+.pain-card .num { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+.pain-card h3 { font-size: 20px; font-weight: 600; margin: 14px 0 10px; }
+.pain-card p { color: var(--muted); font-size: 14.5px; }
+
+/* included */
+.inc-grid {
+  margin-top: 48px;
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px;
+  align-items: stretch;
+}
+.inc-list { display: flex; flex-direction: column; }
+.inc-row {
+  display: grid; grid-template-columns: 56px 1fr; gap: 18px;
+  padding: 22px 0;
+  border-top: 1px solid var(--card-line);
+}
+.inc-row:last-child { border-bottom: 1px solid var(--card-line); }
+.inc-num { font-size: 22px; color: var(--accent); font-weight: 600; }
+.inc-row h3 { font-size: 18px; font-weight: 600; }
+.inc-row p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.inc-media {
+  display: grid; grid-template-rows: 1fr 1fr; gap: 16px;
+}
+.media-card {
+  position: relative; border-radius: 22px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.08);
+  background: #0a0a0a; min-height: 220px;
+}
+.media-card .cap {
+  position: absolute; left: 18px; bottom: 16px; z-index: 2;
+  font-size: 12.5px; color: var(--text);
+  padding: 7px 12px; border-radius: 999px;
+  background: rgba(13,13,13,.72);
+  border: 1px solid rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.media-card::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.6) 100%);
+}
+
+/* steps */
+.steps-grid {
+  margin-top: 48px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+}
+.step-card { padding: 30px 26px; position: relative; }
+.step-num {
+  display: grid; place-items: center;
+  width: 44px; height: 44px; border-radius: 12px;
+  background: var(--accent); color: var(--ink);
+  font-size: 16px; font-weight: 600; margin-bottom: 20px;
+}
+.step-card h3 { font-size: 19px; font-weight: 600; margin-bottom: 10px; }
+.step-card p { color: var(--muted); font-size: 14px; }
+
+/* wide banner */
+.banner {
+  margin-top: 56px;
+  position: relative; border-radius: 26px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.08);
+  aspect-ratio: 2.4 / 1; background: #0a0a0a;
+}
+.banner::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(13,13,13,.97) 0%, rgba(13,13,13,.88) 32%, rgba(13,13,13,.4) 52%, transparent 72%);
+}
+.banner-copy {
+  position: absolute; z-index: 2; left: 48px; top: 50%; transform: translateY(-50%);
+  max-width: 460px;
+}
+.banner-copy h3 { font-size: clamp(24px, 2.6vw, 34px); font-weight: 400; letter-spacing: -.02em; line-height: 1.1; }
+.banner-copy h3 em { font-style: normal; color: var(--accent); font-weight: 600; }
+.banner-copy p { margin-top: 14px; color: var(--muted); font-size: 15px; }
+
+/* why us */
+.why-grid2 {
+  margin-top: 48px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+}
+.call-card { padding: 34px 32px; }
+.call-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 18px; }
+.call-card ul { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.call-card li {
+  position: relative; padding-left: 30px; color: var(--muted); font-size: 15px; line-height: 1.5;
+}
+.call-card li::before {
+  content: "✓"; position: absolute; left: 0; top: 0;
+  width: 20px; height: 20px; border-radius: 6px;
+  background: var(--accent); color: var(--ink);
+  font-size: 12px; font-weight: 600;
+  display: grid; place-items: center;
+}
+.call-card .foot {
+  margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--card-line);
+  font-size: 14.5px; color: var(--text);
+}
+.focus-card { padding: 34px 32px; display: flex; flex-direction: column; justify-content: center; }
+.focus-card .big {
+  font-size: clamp(26px, 2.8vw, 36px); line-height: 1.12; letter-spacing: -.02em; font-weight: 400;
+}
+.focus-card .big em { font-style: normal; color: var(--accent); font-weight: 600; }
+.focus-card p { margin-top: 18px; color: var(--muted); font-size: 15.5px; }
+.no-list { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.no-list span {
+  font-size: 13px; padding: 7px 12px; border-radius: 999px;
+  border: 1px solid var(--card-line); color: var(--muted-dark);
+  text-decoration: line-through;
+}
+.no-list span.yes { color: var(--ink); background: var(--accent); border-color: var(--accent); text-decoration: none; font-weight: 600; }
+
+/* placeholders (copy still to be filled) */
+.ph-grid { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ph-card {
+  border: 1px dashed rgba(130,255,31,.35);
+  border-radius: 22px; padding: 30px 28px;
+  background: rgba(130,255,31,.03);
+}
+.ph-card h3 { font-size: 20px; font-weight: 600; }
+.ph-card .ph-tag {
+  display: inline-block; margin-bottom: 14px;
+  font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-soft);
+  padding: 4px 9px; border-radius: 999px; font-weight: 600;
+}
+.ph-card p { color: var(--muted); font-size: 14.5px; margin-top: 10px; }
+.ph-box {
+  margin-top: 18px; border-radius: 14px;
+  border: 1px dashed rgba(255,255,255,.14);
+  display: grid; place-items: center;
+  color: var(--muted-dark); font-size: 13px; text-align: center; padding: 20px;
+}
+.ph-box.photo { aspect-ratio: 4 / 3; }
+.ph-samples { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 18px; }
+.ph-samples .ph-box { margin-top: 0; aspect-ratio: 4 / 5; font-size: 12px; }
+
+/* comparison */
+.compare { margin-top: 20px; overflow: hidden; }
+.cmp-row {
+  display: grid; grid-template-columns: 180px 1fr; gap: 20px;
+  padding: 22px 28px; border-top: 1px solid var(--card-line);
+  align-items: center;
+}
+.cmp-row:first-child { border-top: 0; }
+.cmp-row strong { font-size: 16px; }
+.cmp-row p { color: var(--muted); font-size: 14.5px; }
+.cmp-row.us { background: rgba(130,255,31,.06); }
+.cmp-row.us strong { color: var(--accent); }
+.cmp-row.us p { color: var(--text); }
+.cmp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.cmp-tags span {
+  font-size: 12px; padding: 5px 10px; border-radius: 999px;
+  border: 1px solid var(--card-line); color: var(--muted);
+}
+.cmp-row.us .cmp-tags span { border-color: rgba(130,255,31,.4); color: var(--text); }
+
+/* offer */
+.offer { position: relative; overflow: hidden; }
+.offer-card {
+  margin-top: 48px;
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: 0;
+  overflow: hidden;
+}
+.offer-main { padding: 44px 42px; position: relative; }
+.offer-main .glow {
+  position: absolute; left: -140px; top: -140px;
+  width: 380px; height: 380px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(130,255,31,.22), transparent 68%);
+  filter: blur(20px); pointer-events: none;
+}
+.offer-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent); color: var(--ink);
+  padding: 7px 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 600;
+}
+.offer-main h3 { margin-top: 20px; font-size: clamp(28px, 3vw, 40px); font-weight: 400; letter-spacing: -.02em; line-height: 1.08; }
+.offer-main h3 em { font-style: normal; font-weight: 600; color: var(--accent); }
+.offer-main > p { margin-top: 16px; color: var(--muted); font-size: 15.5px; max-width: 520px; }
+.offer-list { list-style: none; margin-top: 26px; display: flex; flex-direction: column; gap: 14px; }
+.offer-list li {
+  display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: start;
+  font-size: 15.5px; color: var(--text); line-height: 1.45;
+}
+.offer-list li .ic {
+  width: 26px; height: 26px; border-radius: 8px;
+  background: var(--accent-soft); color: var(--accent);
+  display: grid; place-items: center; font-size: 13px; font-weight: 600;
+}
+.offer-list .ph-inline {
+  display: inline-block; padding: 1px 8px; border-radius: 6px;
+  border: 1px dashed rgba(130,255,31,.5); color: var(--accent); font-weight: 600;
+}
+.offer-list s { color: var(--muted-dark); }
+.offer-ask {
+  margin-top: 26px; padding: 18px 20px; border-radius: 16px;
+  border: 1px solid rgba(130,255,31,.22); background: var(--accent-soft);
+  font-size: 14.5px; color: var(--text);
+}
+.offer-side {
+  padding: 44px 42px;
+  border-left: 1px solid var(--card-line);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+  background: rgba(0,0,0,.25);
+}
+.price-block .label { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 9px; }
+.price-block .price { margin-top: 16px; font-size: clamp(40px, 4.5vw, 64px); font-weight: 600; letter-spacing: -.03em; line-height: 1; }
+.price-block .price small { font-size: .38em; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-left: 6px; }
+.price-block .note { margin-top: 12px; color: var(--muted); font-size: 14px; }
+.price-block .note b { color: var(--text); }
+.spots { display: flex; gap: 8px; margin-top: 18px; }
+.spots i {
+  flex: 1; height: 8px; border-radius: 999px;
+  background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.5);
+}
+.offer-side .btn { justify-content: space-between; width: 100%; }
+.offer-side .cta-sub { text-align: center; }
+
+/* objection + faq */
+.obj-card {
+  margin-top: 48px;
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px;
+  padding: 40px 42px; align-items: center;
+}
+.obj-card .q { font-size: clamp(26px, 3vw, 38px); font-weight: 400; letter-spacing: -.02em; line-height: 1.1; }
+.obj-card .q em { font-style: normal; color: var(--accent); font-weight: 600; }
+.obj-card .a { color: var(--muted); font-size: 16px; line-height: 1.6; }
+.obj-card .a strong { color: var(--text); }
+.faq-dark { margin-top: 40px; }
+.faq-dark .acc-item { background: var(--card); border-color: var(--card-line); }
+.faq-dark .acc-q { color: var(--text); }
+.faq-dark .acc-icon { background: rgba(255,255,255,.06); color: var(--text); }
+.faq-dark .acc-item.open .acc-icon { background: var(--accent); color: var(--ink); }
+.faq-dark .acc-panel p { color: var(--muted); }
+
+/* urgency */
+.urgency { position: relative; overflow: hidden; text-align: center; }
+.urgency > .container { position: relative; z-index: 1; }
+.urgency .big-heading { font-size: clamp(40px, 6vw, 84px); }
+.urgency .lead { margin: 22px auto 0; text-align: center; }
+.urgency .btn { margin-top: 36px; }
+
+/* final */
+.final-grid {
+  margin-top: 40px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+}
+.final-copy .big-heading { font-size: clamp(34px, 4.2vw, 56px); }
+.ps {
+  margin-top: 26px; padding: 22px 24px; border-radius: 18px;
+  border: 1px solid var(--card-line); background: rgba(255,255,255,.03);
+  color: var(--muted); font-size: 15px; line-height: 1.6;
+}
+.ps b { color: var(--text); }
+.ps .psl { color: var(--accent); font-weight: 600; }
+.final-form { padding: 34px; }
+.final-form .lead-form { margin-top: 0; max-width: 100%; }
+.final-form .lead-form input, .final-form .phone-field { background: rgba(255,255,255,.04); }
+.final-form .lead-form .btn { align-self: stretch; justify-content: space-between; }
+.final-form .form-title { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+.final-form .form-sub { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
+.form-err { display: none; margin-top: 10px; color: #ff8078; font-size: 13px; }
+.form-err.show { display: block; }
+
+/* responsive */
+@media (max-width: 1100px) {
+  .steps-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 980px) {
+  .lp-hero { padding: 96px 0 50px; }
+  .lp-hero .hero-gradient { display: none; }
+  .lp-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .lp-hero .eyebrow { justify-content: flex-start; margin-top: 10px; }
+  .lp-hero .hero-title, .lp-hero .hero-sub { text-align: left; }
+  .hero-visual { aspect-ratio: 16 / 10; order: -1; }
+  .pain-grid, .why-grid2, .ph-grid, .final-grid, .inc-grid, .obj-card { grid-template-columns: 1fr; }
+  .inc-media { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
+  .offer-card { grid-template-columns: 1fr; }
+  .offer-side { border-left: 0; border-top: 1px solid var(--card-line); }
+  .banner { aspect-ratio: 16 / 10; }
+  .banner-copy { left: 26px; right: 26px; max-width: none; }
+  .cmp-row { grid-template-columns: 1fr; gap: 8px; }
+  .section { padding: 70px 0; }
+}
+@media (max-width: 560px) {
+  .steps-grid, .inc-media, .ph-samples { grid-template-columns: 1fr; }
+  .ph-samples .ph-box { aspect-ratio: 16 / 9; }
+  .offer-main, .offer-side, .obj-card, .call-card, .focus-card, .final-form { padding: 28px 22px; }
+  .banner-copy { top: auto; bottom: 24px; transform: none; }
+  .banner { aspect-ratio: 4 / 5; }
+  .banner::after { background: linear-gradient(180deg, transparent 20%, rgba(13,13,13,.9) 80%); }
+  .trust-strip .container { gap: 10px 22px; font-size: 12.5px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <nav class="nav">
+      <a href="#included">What's included</a>
+      <a href="#how">How it works</a>
+      <a href="#offer">Founding Partners</a>
+    </nav>
+    <a href="#form" class="btn btn-light">Book a call</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="lp-hero" id="top">
+  <div class="hero-gradient" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+    <span class="aurora aurora-4"></span>
+  </div>
+  <div class="container lp-hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-anim><span class="dot"></span> Premium Detailing Shops ($100K+/month):</p>
+      <h1 class="hero-title">
+        <span class="line" data-anim><span>A predictable flow of ceramic coating and PPF jobs. <em>Completely done-for-you.</em></span></span>
+      </h1>
+      <h2 class="hero-sub" data-anim style="--d:450ms">We run your ads, rebuild your website, create your content and manage your reviews, so your bays stay booked with <strong>high-ticket work</strong> instead of $150 washes.</h2>
+      <form class="lead-form lp-form" data-anim style="--d:620ms" novalidate>
+        <input type="text" name="name" placeholder="First Name" aria-label="First Name" required minlength="2" />
+        <input type="email" name="email" placeholder="Email" aria-label="Email" required />
+        <div class="phone-field">
+          <div class="ddi-wrap">
+            <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
+            <select class="ddi" aria-label="Country code"></select>
+          </div>
+          <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
+        </div>
+        <button type="submit" class="btn btn-accent">
+          Book my free 20-min call
+          <span class="arrow" aria-hidden="true"></span>
+        </button>
+        <p class="form-err" role="alert"></p>
+        <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
+      </form>
+    </div>
+    <div class="hero-visual" data-anim style="--d:380ms">
+      <picture>
+        <source srcset="assets/detailing/hero.webp" type="image/webp" />
+        <img class="pic" src="assets/detailing/hero.jpg" alt="Freshly ceramic coated black sports car in a dark premium detailing studio" fetchpriority="high" />
+      </picture>
+      <span class="hero-chip"><span class="dot"></span> Built only for <b>premium detailers</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip" data-anim>
+  <div class="container">
+    <span><span class="dot"></span> Ceramic coating &amp; PPF leads</span>
+    <span><span class="dot"></span> Ads + website + content + reviews</span>
+    <span><span class="dot"></span> 1 shop per city</span>
+    <span><span class="dot"></span> Month-to-month after 90 days</span>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section class="section" id="pain">
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> The Problem</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>Great work doesn't</span></span>
+      <span class="line" data-anim><span><em>book itself.</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">Most premium shops are the best in their city at the work, and invisible when a BMW owner searches for ceramic coating. The jobs go to whoever shows up first, not whoever does it best.</p>
+    <div class="pain-grid">
+      <article class="glass pain-card" data-anim>
+        <span class="num">01</span>
+        <h3>Your Google profile doesn't show up for "ceramic coating near me"</h3>
+        <p>The highest-intent searches in your city are going to shops with more reviews and a faster website, not better work.</p>
+      </article>
+      <article class="glass pain-card" data-anim style="--d:90ms">
+        <h3 style="margin-top:0"><span class="num" style="display:block;margin-bottom:14px">02</span>Competitors with worse work are running ads and taking the high-ticket jobs</h3>
+        <p>They're paying to be in front of your ideal client every day. You're waiting for referrals.</p>
+      </article>
+      <article class="glass pain-card" data-anim style="--d:180ms">
+        <span class="num">03</span>
+        <h3>Your Instagram looks good, but it doesn't make the phone ring</h3>
+        <p>Pretty reels without an offer, a funnel or a follow-up are content for other detailers, not for buyers.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="section" id="included" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> What's Included</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>One system. Everything your</span></span>
+      <span class="line" data-anim><span>shop needs <em>to stay booked.</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">A complete acquisition system for ceramic coating and PPF, built around your shop, without depending on you to run it.</p>
+    <div class="inc-grid">
+      <div class="inc-list">
+        <div class="inc-row" data-anim style="--d:0ms">
+          <span class="inc-num">/01</span>
+          <div><h3>Paid ads built for high-ticket jobs</h3><p>Meta and Google campaigns targeting owners of the cars you actually want in your bays, with offers for ceramic and PPF, not $99 washes.</p></div>
+        </div>
+        <div class="inc-row" data-anim style="--d:90ms">
+          <span class="inc-num">/02</span>
+          <div><h3>A website that converts the click</h3><p>Fast, premium, mobile-first. Built to turn a search into a quote request or a booked appointment, with tracking on every step.</p></div>
+        </div>
+        <div class="inc-row" data-anim style="--d:180ms">
+          <span class="inc-num">/03</span>
+          <div><h3>Content you can post daily</h3><p>Scripts, captions and edits built from the work you already do, so your profile sells to buyers instead of impressing other detailers.</p></div>
+        </div>
+        <div class="inc-row" data-anim style="--d:270ms">
+          <span class="inc-num">/04</span>
+          <div><h3>Google reviews on autopilot</h3><p>A follow-up system that asks every happy client for a review at the right moment, so your profile climbs for the searches that matter.</p></div>
+        </div>
+        <div class="inc-row" data-anim style="--d:360ms">
+          <span class="inc-num">/05</span>
+          <div><h3>Reporting you can read in 2 minutes</h3><p>Leads, cost per lead and booked jobs, every month. You see exactly what the marketing is doing.</p></div>
+        </div>
+        <div class="inc-row" data-anim style="--d:450ms">
+          <span class="inc-num">/06</span>
+          <div><h3>Strategy calls with the founder</h3><p>No account managers in between. Every strategy decision is made with the person who built the system.</p></div>
+        </div>
+      </div>
+      <div class="inc-media">
+        <div class="media-card" data-anim style="--d:120ms">
+          <picture>
+            <source srcset="assets/detailing/ppf.webp" type="image/webp" />
+            <img class="pic" src="assets/detailing/ppf.jpg" alt="Detailer applying paint protection film to the hood of a dark luxury car" loading="lazy" />
+          </picture>
+          <span class="cap">PPF installs</span>
+        </div>
+        <div class="media-card" data-anim style="--d:220ms">
+          <picture>
+            <source srcset="assets/detailing/ceramic.webp" type="image/webp" />
+            <img class="pic" src="assets/detailing/ceramic.jpg" alt="Ceramic coating being applied to glossy black paint with water beading" loading="lazy" />
+          </picture>
+          <span class="cap">Ceramic coating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> How It Works</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>From first call to booked bays,</span></span>
+      <span class="line" data-anim><span><em>in 4 steps.</em></span></span>
+    </h2>
+    <div class="steps-grid">
+      <article class="glass step-card" data-anim>
+        <span class="step-num">1</span>
+        <h3>Free 20-min call &amp; city snapshot</h3>
+        <p>We show you the search volume, the competitors running ads and where your profile and website are leaking clients. You keep the snapshot either way.</p>
+      </article>
+      <article class="glass step-card" data-anim style="--d:90ms">
+        <span class="step-num">2</span>
+        <h3>We build your system</h3>
+        <p>Website, ad campaigns, content plan and review flow, built around your shop, your prices and the cars you want. Nothing generic.</p>
+      </article>
+      <article class="glass step-card" data-anim style="--d:180ms">
+        <span class="step-num">3</span>
+        <h3>We launch in your city</h3>
+        <p>Ads go live, content starts posting, reviews start coming in. One shop per city, so we're never splitting your market with a competitor.</p>
+      </article>
+      <article class="glass step-card" data-anim style="--d:270ms">
+        <span class="step-num">4</span>
+        <h3>We optimize on data, every month</h3>
+        <p>What's bringing ceramic and PPF jobs gets more budget. What isn't gets cut. You get the report and a strategy call with the founder.</p>
+      </article>
+    </div>
+    <div class="banner" data-anim>
+      <picture>
+        <source srcset="assets/detailing/shop.webp" type="image/webp" />
+        <img class="pic" src="assets/detailing/shop.jpg" alt="Premium auto detailing shop interior with a luxury car under clean lights" loading="lazy" />
+      </picture>
+      <div class="banner-copy">
+        <h3>Your shop already looks like this. <em>Your marketing should too.</em></h3>
+        <p>Premium clients judge your marketing the way they judge your bays. We make both match.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" id="why">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> Why Us</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>We're not the biggest agency.</span></span>
+      <span class="line" data-anim><span>We're the <em>most focused.</em></span></span>
+    </h2>
+    <div class="why-grid2">
+      <article class="glass focus-card" data-anim>
+        <p class="big">We don't work with restaurants, dentists or roofers. <em>Only premium detailers.</em></p>
+        <p>So all of our attention goes to your market: the searches, the offers, the objections and the clients that make a ceramic or PPF job close.</p>
+        <div class="no-list">
+          <span>Restaurants</span><span>Dentists</span><span>Roofers</span><span>Gyms</span><span>Realtors</span><span class="yes">Premium detailers</span>
+        </div>
+      </article>
+      <article class="glass call-card" data-anim style="--d:120ms">
+        <h3>What you get on our first call</h3>
+        <ul>
+          <li>How many people search for ceramic coating and PPF in your city every month</li>
+          <li>Which competitors are running ads, and what they're doing wrong</li>
+          <li>Where your Google profile and website are losing clients today</li>
+        </ul>
+        <p class="foot">You'll leave with that snapshot whether you hire us or not.</p>
+      </article>
+    </div>
+
+    <div class="ph-grid">
+      <article class="ph-card" data-anim>
+        <span class="ph-tag">To fill in</span>
+        <h3>Who's behind this</h3>
+        <p>Insert who you are and your real experience with paid traffic and marketing: years of experience, ad spend managed, niches served. Only what's true.</p>
+        <div class="ph-box photo">Your photo or the team's photo</div>
+      </article>
+      <article class="ph-card" data-anim style="--d:120ms">
+        <span class="ph-tag">To fill in</span>
+        <h3>See the work</h3>
+        <p>Insert a website mockup plus 2 or 3 examples of ads or posts created for detailing. Sample work is fine, as long as it's labeled "sample work".</p>
+        <div class="ph-samples">
+          <div class="ph-box">Website mockup</div>
+          <div class="ph-box">Ad sample</div>
+          <div class="ph-box">Post sample</div>
+        </div>
+      </article>
+    </div>
+
+    <p class="section-tag" data-anim style="margin-top:56px"><span class="dot"></span> Us vs. the alternatives</p>
+    <div class="glass compare" data-anim>
+      <div class="cmp-row">
+        <strong>Freelancer</strong>
+        <div><p>Posts content, but no ads, no website, no strategy.</p>
+          <div class="cmp-tags"><span>Content</span></div>
+        </div>
+      </div>
+      <div class="cmp-row">
+        <strong>Generic agency</strong>
+        <div><p>Runs ads, but doesn't understand detailing or premium clients.</p>
+          <div class="cmp-tags"><span>Ads</span></div>
+        </div>
+      </div>
+      <div class="cmp-row us">
+        <strong>Us</strong>
+        <div><p>Ads + website + content + reviews, built only for premium detailers. 🔥</p>
+          <div class="cmp-tags"><span>Ads</span><span>Website</span><span>Content</span><span>Reviews</span><span>Only premium detailers</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="section offer" id="offer" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> The Offer</p>
+    <h2 class="display big-heading">
+      <span class="line" data-anim><span>Founding Partner Program:</span></span>
+      <span class="line" data-anim><span><em>5 spots only.</em></span></span>
+    </h2>
+    <div class="glass offer-card" data-anim>
+      <div class="offer-main">
+        <span class="glow" aria-hidden="true"></span>
+        <span class="offer-badge">Limited to 5 shops</span>
+        <h3>We're opening this system to a small group of shops first. <em>Founding Partners get:</em></h3>
+        <ul class="offer-list">
+          <li><span class="ic">$</span><span><span class="ph-inline">$X/month</span> locked in for 12 months, instead of <s>$1,500</s></span></li>
+          <li><span class="ic">✓</span><span>Direct access to the founder on every strategy call</span></li>
+          <li><span class="ic">✓</span><span>Priority in their city, so no competitor can join after them</span></li>
+        </ul>
+        <p class="offer-ask">In return, we ask for one thing: <strong>if we deliver, you let us share your results as a case study.</strong></p>
+      </div>
+      <div class="offer-side">
+        <div class="price-block">
+          <p class="label"><span class="dot"></span> Founding Partner rate</p>
+          <p class="price"><span class="ph-inline" style="display:inline-block;padding:0 10px;border:1px dashed rgba(130,255,31,.5);border-radius:10px;color:var(--accent)">$X</span><small>/month</small></p>
+          <p class="note">Locked in for 12 months. Standard rate after the founding spots are filled: <b>$1,500/month</b>.</p>
+          <div class="spots" aria-label="5 founding spots"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="note" style="margin-top:10px"><b>5 spots.</b> 1 shop per city.</p>
+        </div>
+        <div>
+          <a href="#form" class="btn btn-accent">Claim a Founding Partner spot <span class="arrow" aria-hidden="true"></span></a>
+          <p class="cta-sub">Free 20-min call &bull; No commitment on the call</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIONS + FAQ -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> Fair Questions</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>"You don't have</span></span>
+      <span class="line" data-anim><span>case studies yet."</span></span>
+    </h2>
+    <div class="glass obj-card" data-anim>
+      <p class="q">Fair point, and we <em>won't pretend otherwise.</em></p>
+      <p class="a">That's exactly why the Founding Partner Program exists. <strong>You get a better price and the founder's direct attention, and we earn your case study by delivering.</strong> And after 90 days it's month-to-month, so you're never stuck.</p>
+    </div>
+
+    <div class="accordion faq-dark">
+      <div class="acc-item" data-anim>
+        <button class="acc-head" aria-expanded="false">
+          <span class="acc-num">01/</span>
+          <span class="acc-q">Am I locked into a long contract?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel"><p>No. The first 90 days are the build-and-launch phase, so we ask for that window to do the work properly. After that it's month-to-month. Founding Partners keep their locked-in rate for 12 months as long as they stay, but nobody is forced to.</p></div>
+      </div>
+      <div class="acc-item" data-anim>
+        <button class="acc-head" aria-expanded="false">
+          <span class="acc-num">02/</span>
+          <span class="acc-q">Is the ad budget included?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel"><p>No. The monthly fee covers strategy, the website, content, the review system and ad management. Ad spend goes directly to Meta and Google from your own account, so you always own the data and the results.</p></div>
+      </div>
+      <div class="acc-item" data-anim>
+        <button class="acc-head" aria-expanded="false">
+          <span class="acc-num">03/</span>
+          <span class="acc-q">Do I have to be on camera?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel"><p>Not necessarily. The content system works from the footage you already shoot in the shop: before-and-afters, process clips, finished cars. We script, structure and edit it. If you're comfortable on camera, we use it. If not, the work speaks.</p></div>
+      </div>
+      <div class="acc-item" data-anim>
+        <button class="acc-head" aria-expanded="false">
+          <span class="acc-num">04/</span>
+          <span class="acc-q">What if my city is already taken?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel"><p>Then we'll tell you on the call, and we won't take you on. One shop per city is the rule that makes the system work for the shop that got there first. If your city is open, the call is where you secure it.</p></div>
+      </div>
+      <div class="acc-item" data-anim>
+        <button class="acc-head" aria-expanded="false">
+          <span class="acc-num">05/</span>
+          <span class="acc-q">Is this for mobile detailers or smaller shops?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel"><p>This is built for established shops doing $100K+/month that want a predictable flow of ceramic and PPF jobs. If you're earlier than that, the free call and the city snapshot are still yours, but the program probably isn't the right fit yet.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENCY -->
+<section class="section urgency">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> Spots &amp; Cities</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>5 Founding Partner spots.</span></span>
+      <span class="line" data-anim><span><em>1 shop per city.</em></span></span>
+    </h2>
+    <p class="lead" data-anim style="--d:200ms">Once the founding spots are filled, the price goes to $1,500/month. And once your city is taken, it's off the list.</p>
+    <a href="#form" class="btn btn-accent" data-anim style="--d:300ms">Check if your city is still available <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section contact" id="form" style="padding-top:0">
+  <div class="container">
+    <div class="final-grid">
+      <div class="final-copy">
+        <h2 class="display big-heading">
+          <span class="line" data-anim><span>Book your call before a</span></span>
+          <span class="line" data-anim><span>competitor in your city <em>does.</em></span></span>
+        </h2>
+        <p class="ps" data-anim style="--d:160ms"><span class="psl">P.S.</span> We're taking only <b>5 Founding Partners</b>, at a locked-in rate and with direct access to the founder, and only one per city. If your shop does <b>$100K+/month</b> and you want a predictable flow of ceramic and PPF jobs, book your call before a competitor in your city does.</p>
+      </div>
+      <div class="glass final-form" data-anim style="--d:220ms">
+        <p class="form-title">Book your free 20-min call</p>
+        <p class="form-sub">You'll leave with your city snapshot whether you hire us or not.</p>
+        <form class="lead-form lp-form" novalidate>
+          <input type="text" name="name" placeholder="First Name" aria-label="First Name" required minlength="2" />
+          <input type="email" name="email" placeholder="Email" aria-label="Email" required />
+          <div class="phone-field">
+            <div class="ddi-wrap">
+              <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
+              <select class="ddi" aria-label="Country code"></select>
+            </div>
+            <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
+          </div>
+          <button type="submit" class="btn btn-accent">
+            Check if my city is available
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <p class="form-err" role="alert"></p>
+          <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#top" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <div class="copyright">
+      <strong>Built for premium detailers</strong>
+      <span>© Infoproduct Design and Development, 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* word-by-word heading reveal (same system as the main site) */
+  function wrapWords(node, counter) {
+    Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+      if (child.nodeType === 3) {
+        var parts = child.textContent.split(/(\s+)/);
+        var frag = document.createDocumentFragment();
+        parts.forEach(function (part) {
+          if (part === '') return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          var w = document.createElement('span');
+          w.className = 'aw'; w.textContent = part;
+          w.style.setProperty('--wd', (counter.i * 52) + 'ms'); counter.i++;
+          frag.appendChild(w);
+        });
+        node.replaceChild(frag, child);
+      } else if (child.nodeType === 1) { wrapWords(child, counter); }
+    });
+  }
+  document.querySelectorAll('.hero-title, .display').forEach(function (h) {
+    var c = { i: 0 };
+    h.querySelectorAll('.line').forEach(function (line) { line.removeAttribute('data-anim'); wrapWords(line, c); });
+  });
+  if (reduced) {
+    document.querySelectorAll('[data-anim], .line').forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('[data-anim], .line').forEach(function (el) { io.observe(el); });
+  }
+
+  /* country codes, United States first */
+  var COUNTRIES = [
+    ['+1','🇺🇸','United States'],['+1','🇨🇦','Canada'],['+44','🇬🇧','United Kingdom'],['+61','🇦🇺','Australia'],
+    ['+55','🇧🇷','Brazil'],['+351','🇵🇹','Portugal'],['+34','🇪🇸','Spain'],['+33','🇫🇷','France'],['+49','🇩🇪','Germany'],
+    ['+39','🇮🇹','Italy'],['+31','🇳🇱','Netherlands'],['+41','🇨🇭','Switzerland'],['+353','🇮🇪','Ireland'],['+64','🇳🇿','New Zealand'],
+    ['+971','🇦🇪','United Arab Emirates'],['+52','🇲🇽','Mexico'],['+27','🇿🇦','South Africa']
+  ];
+  document.querySelectorAll('select.ddi').forEach(function (sel) {
+    COUNTRIES.forEach(function (c) {
+      var o = document.createElement('option');
+      o.value = c[0]; o.textContent = c[1] + ' ' + c[2] + ' (' + c[0] + ')'; o.setAttribute('data-flag', c[1]);
+      sel.appendChild(o);
+    });
+    var wrap = sel.closest('.ddi-wrap'), flagEl = wrap && wrap.querySelector('.ddi-flag');
+    var phone = sel.closest('.phone-field').querySelector('input[type="tel"]');
+    var cur = sel.value;
+    sel.addEventListener('change', function () {
+      var nd = sel.value, opt = sel.options[sel.selectedIndex];
+      if (flagEl) flagEl.textContent = opt.getAttribute('data-flag') || '';
+      if (phone) {
+        var v = phone.value, prev = cur + ' ';
+        if (!v.trim()) phone.value = nd + ' ';
+        else if (v.indexOf(prev) === 0) phone.value = nd + ' ' + v.slice(prev.length);
+        else if (v.indexOf(cur) === 0) phone.value = nd + v.slice(cur.length);
+        else phone.value = nd + ' ' + v;
+        phone.focus();
+      }
+      cur = nd;
+    });
+    if (phone) phone.addEventListener('focus', function () { if (!phone.value.trim()) phone.value = sel.value + ' '; });
+  });
+
+  /* lead forms: save to sheet, fire the pixel, go to the thank-you page */
+  var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxcQBZnrJpMXLORSQCbdW2m5Wpm3_6O568kYNePTinMX-y_NEuZCZqsQ-akZ98617DE-Q/exec';
+  document.querySelectorAll('.lp-form').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.querySelector('[name="name"]').value.trim();
+      var email = form.querySelector('[name="email"]').value.trim();
+      var phone = form.querySelector('[name="phone"]').value.trim();
+      var err = form.querySelector('.form-err');
+      var msg = '';
+      if (name.length < 2) msg = 'Please enter your first name.';
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) msg = 'Please enter a valid email.';
+      else if (phone.replace(/\D/g, '').length < 8) msg = 'Please enter a valid phone number.';
+      err.textContent = msg; err.classList.toggle('show', !!msg);
+      if (msg) return;
+      if (LEAD_ENDPOINT) {
+        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify({ name: name, email: email, phone: phone, source: '/detailing' })); } catch (x) {}
+      }
+      if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch (x) {} }
+      var p = new URLSearchParams({ name: name, email: email, phone: phone });
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.style.opacity = '.8'; }
+      setTimeout(function () { window.location.href = '/detailing-thanks?' + p.toString(); }, 300);
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.acc-item').forEach(function (item) {
+    var head = item.querySelector('.acc-head'), panel = item.querySelector('.acc-panel');
+    head.addEventListener('click', function () {
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.acc-item.open').forEach(function (o) {
+        o.classList.remove('open'); o.querySelector('.acc-head').setAttribute('aria-expanded', 'false'); o.querySelector('.acc-panel').style.maxHeight = null;
+      });
+      if (!open) { item.classList.add('open'); head.setAttribute('aria-expanded', 'true'); panel.style.maxHeight = panel.scrollHeight + 'px'; }
+    });
+  });
+})();
+</script>
+</body>
+</html>

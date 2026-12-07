@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>You're in. Pick a time for your call.</title>
+<meta name="description" content="Pick a time for your free 20-min call. You'll leave with your city snapshot whether you hire us or not." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=v17-16d13e1" />
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '913102285202939');
+fbq('track', 'PageView');
+fbq('track', 'Lead');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+.ty-page { padding: 140px 0 80px; position: relative; overflow: hidden; }
+.ty-page .hero-gradient { width: 60%; opacity: .6; }
+.ty-page > .container { position: relative; z-index: 1; }
+.ty-grid {
+  display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: start;
+}
+.ty-kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; color: var(--muted);
+  padding: 7px 14px 7px 10px;
+  border: 1px solid var(--card-line); border-radius: 999px;
+  background: rgba(255,255,255,.03);
+}
+.ty-title { font-size: clamp(40px, 5.2vw, 72px); margin-top: 22px; }
+.ty-lead { margin-top: 20px; font-size: 18px; }
+.ty-steps { list-style: none; margin-top: 30px; display: flex; flex-direction: column; gap: 12px; }
+.ty-steps li {
+  display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start;
+  padding: 16px 18px; border-radius: 16px;
+  border: 1px solid var(--card-line); background: rgba(255,255,255,.03);
+  font-size: 14.5px; color: var(--muted);
+}
+.ty-steps li b { color: var(--text); display: block; margin-bottom: 2px; }
+.ty-steps .n {
+  width: 34px; height: 34px; border-radius: 10px;
+  background: var(--accent); color: var(--ink);
+  display: grid; place-items: center; font-weight: 600; font-size: 14px;
+}
+.cal-wrap {
+  border-radius: 24px; overflow: hidden;
+  border: 1px solid rgba(130,255,31,.18);
+  background: #fff;
+  box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 50px rgba(130,255,31,.08);
+}
+.calendly-inline-widget { min-width: 320px; height: 760px; }
+.cal-note { margin-top: 14px; font-size: 13px; color: var(--muted-dark); text-align: center; }
+@media (max-width: 980px) {
+  .ty-page { padding: 104px 0 60px; }
+  .ty-page .hero-gradient { display: none; }
+  .ty-grid { grid-template-columns: 1fr; gap: 36px; }
+  .calendly-inline-widget { height: 1000px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="/detailing" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <a href="/detailing" class="btn btn-light">Back to the page</a>
+  </div>
+</header>
+
+<!-- THANK YOU -->
+<main class="ty-page">
+  <div class="hero-gradient" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+    <span class="aurora aurora-4"></span>
+  </div>
+  <div class="container ty-grid">
+    <div>
+      <p class="ty-kicker" data-anim><span class="dot"></span> Step 2 of 2</p>
+      <h1 class="display ty-title">
+        <span class="line" data-anim><span>You're in.</span></span>
+        <span class="line" data-anim><span>Now pick <em>a time.</em></span></span>
+      </h1>
+      <p class="lead ty-lead" data-anim style="--d:260ms">Choose a slot for your free 20-min call. We'll bring your city snapshot. You keep it whether you hire us or not.</p>
+      <ul class="ty-steps">
+        <li data-anim style="--d:340ms"><span class="n">1</span><span><b>Pick a time on the calendar</b>The invite lands in your inbox right away. Please accept it.</span></li>
+        <li data-anim style="--d:420ms"><span class="n">2</span><span><b>We prepare your city snapshot</b>Search volume, competitors running ads, and where your profile and website are leaking clients.</span></li>
+        <li data-anim style="--d:500ms"><span class="n">3</span><span><b>We check if your city is still open</b>One shop per city. If it's open, the call is where you secure it.</span></li>
+      </ul>
+    </div>
+    <div data-anim style="--d:300ms">
+      <div class="cal-wrap">
+        <div id="calendly" class="calendly-inline-widget" data-auto-load="false"></div>
+      </div>
+      <p class="cal-note">Can't see the calendar? <a href="https://calendly.com/infoproductsdesigns/30min" target="_blank" rel="noopener" style="color:var(--accent)">Open it in a new tab</a>.</p>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="/detailing" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <div class="copyright">
+      <strong>Built for premium detailers</strong>
+      <span>© Infoproduct Design and Development, 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+(function () {
+  'use strict';
+  /* reveal animations */
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function wrapWords(node, counter) {
+    Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+      if (child.nodeType === 3) {
+        var parts = child.textContent.split(/(\s+)/), frag = document.createDocumentFragment();
+        parts.forEach(function (part) {
+          if (part === '') return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          var w = document.createElement('span'); w.className = 'aw'; w.textContent = part;
+          w.style.setProperty('--wd', (counter.i * 52) + 'ms'); counter.i++; frag.appendChild(w);
+        });
+        node.replaceChild(frag, child);
+      } else if (child.nodeType === 1) { wrapWords(child, counter); }
+    });
+  }
+  document.querySelectorAll('.display').forEach(function (h) {
+    var c = { i: 0 };
+    h.querySelectorAll('.line').forEach(function (line) { line.removeAttribute('data-anim'); wrapWords(line, c); });
+  });
+  if (reduced) {
+    document.querySelectorAll('[data-anim], .line').forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('[data-anim], .line').forEach(function (el) { io.observe(el); });
+  }
+
+  /* Calendly inline, prefilled from the form */
+  var q = new URLSearchParams(location.search);
+  var url = 'https://calendly.com/infoproductsdesigns/30min?hide_gdpr_banner=1&background_color=ffffff&text_color=141414&primary_color=4a9e0a';
+  var prefill = { name: q.get('name') || '', email: q.get('email') || '', customAnswers: {} };
+  if (q.get('phone')) prefill.customAnswers.a1 = q.get('phone');
+  function initCal() {
+    if (!window.Calendly) { setTimeout(initCal, 150); return; }
+    window.Calendly.initInlineWidget({ url: url, parentElement: document.getElementById('calendly'), prefill: prefill });
+  }
+  initCal();
+})();
+</script>
+</body>
+</html>
