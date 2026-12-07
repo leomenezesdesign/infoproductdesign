@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>A predictable flow of ceramic coating and PPF jobs. Done for you.</title>
+<title>Get Your Ceramic & PPF Jobs Running Effortlessly. Completely Done-For-You.</title>
 <meta name="description" content="Ads, website, content and reviews built only for premium detailers. Founding Partner Program: 5 spots, 1 shop per city. Book a free 20-min call." />
 <meta name="robots" content="noindex" />
-<meta property="og:title" content="A predictable flow of ceramic coating and PPF jobs. Done for you." />
+<meta property="og:title" content="Get Your Ceramic & PPF Jobs Running Effortlessly. Completely Done-For-You." />
 <meta property="og:description" content="Ads, website, content and reviews built only for premium detailers. Founding Partner Program: 5 spots, 1 shop per city." />
 <meta property="og:image" content="assets/detailing/hero.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,292 +56,201 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .sec-lead { margin-top: 22px; }
 .display.center + .sec-lead { margin-left: auto; margin-right: auto; text-align: center; }
 .pic { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sec-cta { margin-top: 44px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.sec-cta .cta-sub { margin-top: 0; text-align: center; }
+.cta-sub b { color: var(--accent); font-weight: 600; }
 
-/* hero */
-.lp-hero { padding: 128px 0 70px; position: relative; overflow: hidden; }
-.lp-hero .hero-gradient { width: 62%; }
+/* ===== HERO (centered, Burnett-style) ===== */
+.lp-hero { padding: 132px 0 0; position: relative; overflow: hidden; text-align: center; }
+.lp-hero .hero-gradient {
+  width: 100%; left: 0; right: 0; top: -10%;
+  -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 30%, #000 20%, transparent 70%);
+  mask-image: radial-gradient(ellipse 60% 70% at 50% 30%, #000 20%, transparent 70%);
+  opacity: .55;
+}
 .lp-hero .container { position: relative; z-index: 1; }
-.lp-hero-grid {
+.hero-top { display: inline-flex; align-items: center; gap: 9px; font-size: 12.5px; color: var(--muted); padding: 7px 14px 7px 10px; border: 1px solid var(--card-line); border-radius: 999px; background: rgba(255,255,255,.03); }
+.hero-niche { margin-top: 26px; font-size: 17px; color: var(--muted); }
+.hero-niche b { color: var(--text); font-weight: 600; }
+.lp-hero .hero-title {
+  margin: 14px auto 0;
+  max-width: 980px;
+  font-size: clamp(38px, 5.6vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -.03em;
+}
+.hero-dfy {
+  margin: 18px auto 0;
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: -.02em;
+  line-height: 1.1;
+}
+.lp-hero .hero-sub { margin: 22px auto 0; max-width: 680px; font-size: 17px; text-align: center; }
+.hero-cta { margin-top: 34px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.hero-cta .cta-sub { margin-top: 0; font-size: 13px; color: var(--muted); }
+
+/* vertical media strip (stands in for the reels row) */
+.strip {
+  margin-top: 60px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  align-items: end;
 }
-.lp-hero .eyebrow { margin-top: 24px; }
-.lp-hero .hero-title { font-size: clamp(36px, 4.2vw, 56px); }
-.lp-hero .hero-sub { font-size: 16px; max-width: 540px; }
-.lp-hero .lead-form .btn { align-self: stretch; justify-content: space-between; }
-.lp-hero .cta-sub { font-size: 13px; color: var(--muted); }
-.lp-hero .cta-sub b { color: var(--accent); font-weight: 600; }
-.hero-visual {
+.strip-card {
   position: relative;
-  border-radius: 26px;
+  border-radius: 20px;
   overflow: hidden;
-  border: 1px solid rgba(255,255,255,.1);
-  box-shadow: 0 40px 100px rgba(0,0,0,.6), 0 0 60px rgba(130,255,31,.08);
-  aspect-ratio: 16 / 11;
+  aspect-ratio: 9 / 16;
   background: #0a0a0a;
-}
-.hero-visual::after {
-  content: "";
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, transparent 55%, rgba(13,13,13,.75) 100%);
-  pointer-events: none;
-}
-.hero-chip {
-  position: absolute; left: 22px; bottom: 22px; z-index: 2;
-  display: inline-flex; align-items: center; gap: 10px;
-  padding: 10px 16px 10px 12px;
-  border-radius: 999px;
-  background: rgba(18,18,18,.7);
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-  border: 1px solid rgba(255,255,255,.12);
-  font-size: 13px; color: var(--text);
-}
-.hero-chip b { color: var(--accent); }
-
-/* trust strip */
-.trust-strip {
-  border-top: 1px solid var(--card-line);
-  border-bottom: 1px solid var(--card-line);
-  padding: 22px 0;
-}
-.trust-strip .container {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 44px;
-  font-size: 13.5px; color: var(--muted);
-}
-.trust-strip span { display: inline-flex; align-items: center; gap: 9px; }
-
-/* pain */
-.pain-grid {
-  margin-top: 48px;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
-}
-.pain-card { padding: 30px 28px; }
-.pain-card .num { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .06em; }
-.pain-card h3 { font-size: 20px; font-weight: 600; margin: 14px 0 10px; }
-.pain-card p { color: var(--muted); font-size: 14.5px; }
-
-/* included */
-.inc-grid {
-  margin-top: 48px;
-  display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px;
-  align-items: stretch;
-}
-.inc-list { display: flex; flex-direction: column; }
-.inc-row {
-  display: grid; grid-template-columns: 56px 1fr; gap: 18px;
-  padding: 22px 0;
-  border-top: 1px solid var(--card-line);
-}
-.inc-row:last-child { border-bottom: 1px solid var(--card-line); }
-.inc-num { font-size: 22px; color: var(--accent); font-weight: 600; }
-.inc-row h3 { font-size: 18px; font-weight: 600; }
-.inc-row p { color: var(--muted); font-size: 14px; margin-top: 4px; }
-.inc-media {
-  display: grid; grid-template-rows: 1fr 1fr; gap: 16px;
-}
-.media-card {
-  position: relative; border-radius: 22px; overflow: hidden;
   border: 1px solid rgba(255,255,255,.08);
-  background: #0a0a0a; min-height: 220px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.5);
+  transition: transform .4s var(--ease), border-color .3s;
 }
-.media-card .cap {
-  position: absolute; left: 18px; bottom: 16px; z-index: 2;
-  font-size: 12.5px; color: var(--text);
-  padding: 7px 12px; border-radius: 999px;
+.strip-card::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(13,13,13,.7) 100%);
+}
+.strip-card:hover { transform: translateY(-6px); border-color: rgba(130,255,31,.3); }
+.strip-card:nth-child(1), .strip-card:nth-child(5) { transform: translateY(26px); }
+.strip-card:nth-child(2), .strip-card:nth-child(4) { transform: translateY(12px); }
+.strip-card:nth-child(1):hover, .strip-card:nth-child(5):hover { transform: translateY(20px); }
+.strip-card:nth-child(2):hover, .strip-card:nth-child(4):hover { transform: translateY(6px); }
+.strip-card .cap {
+  position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 2;
+  font-size: 12px; color: var(--text); text-align: left;
+  padding: 7px 10px; border-radius: 10px;
   background: rgba(13,13,13,.72);
-  border: 1px solid rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.1);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
-.media-card::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.6) 100%);
-}
+.strip-card .cap b { color: var(--accent); display: block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 2px; }
+.hero-fade { height: 90px; margin-top: -40px; background: linear-gradient(180deg, transparent, var(--bg)); position: relative; z-index: 2; }
 
-/* steps */
-.steps-grid {
-  margin-top: 48px;
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
-}
-.step-card { padding: 30px 26px; position: relative; }
-.step-num {
-  display: grid; place-items: center;
-  width: 44px; height: 44px; border-radius: 12px;
-  background: var(--accent); color: var(--ink);
-  font-size: 16px; font-weight: 600; margin-bottom: 20px;
-}
-.step-card h3 { font-size: 19px; font-weight: 600; margin-bottom: 10px; }
-.step-card p { color: var(--muted); font-size: 14px; }
-
-/* wide banner */
-.banner {
-  margin-top: 56px;
-  position: relative; border-radius: 26px; overflow: hidden;
-  border: 1px solid rgba(255,255,255,.08);
-  aspect-ratio: 2.4 / 1; background: #0a0a0a;
-}
-.banner::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(90deg, rgba(13,13,13,.97) 0%, rgba(13,13,13,.88) 32%, rgba(13,13,13,.4) 52%, transparent 72%);
-}
-.banner-copy {
-  position: absolute; z-index: 2; left: 48px; top: 50%; transform: translateY(-50%);
-  max-width: 460px;
-}
-.banner-copy h3 { font-size: clamp(24px, 2.6vw, 34px); font-weight: 400; letter-spacing: -.02em; line-height: 1.1; }
-.banner-copy h3 em { font-style: normal; color: var(--accent); font-weight: 600; }
-.banner-copy p { margin-top: 14px; color: var(--muted); font-size: 15px; }
-
-/* why us */
-.why-grid2 {
+/* ===== PROOF / WHY US ===== */
+.proof-grid {
   margin-top: 48px;
   display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
 }
-.call-card { padding: 34px 32px; }
-.call-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 18px; }
+.focus-card { padding: 36px 34px; display: flex; flex-direction: column; justify-content: center; }
+.focus-card .big { font-size: clamp(26px, 2.8vw, 36px); line-height: 1.12; letter-spacing: -.02em; font-weight: 400; }
+.focus-card .big em { font-style: normal; color: var(--accent); font-weight: 600; }
+.focus-card p { margin-top: 18px; color: var(--muted); font-size: 15.5px; }
+.no-list { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.no-list span { font-size: 13px; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--card-line); color: var(--muted-dark); text-decoration: line-through; }
+.no-list span.yes { color: var(--ink); background: var(--accent); border-color: var(--accent); text-decoration: none; font-weight: 600; }
+.call-card { padding: 36px 34px; }
+.call-card .tag { font-size: 12px; color: var(--accent); letter-spacing: .06em; text-transform: uppercase; font-weight: 600; }
+.call-card h3 { font-size: 22px; font-weight: 600; margin: 10px 0 18px; }
 .call-card ul { list-style: none; display: flex; flex-direction: column; gap: 14px; }
-.call-card li {
-  position: relative; padding-left: 30px; color: var(--muted); font-size: 15px; line-height: 1.5;
-}
+.call-card li { position: relative; padding-left: 30px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .call-card li::before {
   content: "✓"; position: absolute; left: 0; top: 0;
   width: 20px; height: 20px; border-radius: 6px;
   background: var(--accent); color: var(--ink);
-  font-size: 12px; font-weight: 600;
-  display: grid; place-items: center;
+  font-size: 12px; font-weight: 600; display: grid; place-items: center;
 }
-.call-card .foot {
-  margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--card-line);
-  font-size: 14.5px; color: var(--text);
-}
-.focus-card { padding: 34px 32px; display: flex; flex-direction: column; justify-content: center; }
-.focus-card .big {
-  font-size: clamp(26px, 2.8vw, 36px); line-height: 1.12; letter-spacing: -.02em; font-weight: 400;
-}
-.focus-card .big em { font-style: normal; color: var(--accent); font-weight: 600; }
-.focus-card p { margin-top: 18px; color: var(--muted); font-size: 15.5px; }
-.no-list { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
-.no-list span {
-  font-size: 13px; padding: 7px 12px; border-radius: 999px;
-  border: 1px solid var(--card-line); color: var(--muted-dark);
-  text-decoration: line-through;
-}
-.no-list span.yes { color: var(--ink); background: var(--accent); border-color: var(--accent); text-decoration: none; font-weight: 600; }
+.call-card .foot { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--card-line); font-size: 15px; color: var(--text); }
 
-/* placeholders (copy still to be filled) */
-.ph-grid { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.ph-card {
-  border: 1px dashed rgba(130,255,31,.35);
-  border-radius: 22px; padding: 30px 28px;
-  background: rgba(130,255,31,.03);
+/* ===== INCLUDED ===== */
+.inc-grid { margin-top: 48px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px; align-items: stretch; }
+.inc-list { display: flex; flex-direction: column; }
+.inc-row { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--card-line); }
+.inc-row:last-child { border-bottom: 1px solid var(--card-line); }
+.inc-num { font-size: 22px; color: var(--accent); font-weight: 600; }
+.inc-row h3 { font-size: 18px; font-weight: 600; }
+.inc-row p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.inc-media { display: grid; grid-template-rows: 1fr 1fr; gap: 16px; }
+.media-card { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); background: #0a0a0a; min-height: 220px; }
+.media-card .cap {
+  position: absolute; left: 18px; bottom: 16px; z-index: 2;
+  font-size: 12.5px; color: var(--text); padding: 7px 12px; border-radius: 999px;
+  background: rgba(13,13,13,.72); border: 1px solid rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
-.ph-card h3 { font-size: 20px; font-weight: 600; }
-.ph-card .ph-tag {
-  display: inline-block; margin-bottom: 14px;
-  font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
-  color: var(--accent); background: var(--accent-soft);
-  padding: 4px 9px; border-radius: 999px; font-weight: 600;
-}
-.ph-card p { color: var(--muted); font-size: 14.5px; margin-top: 10px; }
-.ph-box {
-  margin-top: 18px; border-radius: 14px;
-  border: 1px dashed rgba(255,255,255,.14);
-  display: grid; place-items: center;
-  color: var(--muted-dark); font-size: 13px; text-align: center; padding: 20px;
-}
-.ph-box.photo { aspect-ratio: 4 / 3; }
-.ph-samples { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 18px; }
-.ph-samples .ph-box { margin-top: 0; aspect-ratio: 4 / 5; font-size: 12px; }
+.media-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.6) 100%); }
 
-/* comparison */
-.compare { margin-top: 20px; overflow: hidden; }
-.cmp-row {
-  display: grid; grid-template-columns: 180px 1fr; gap: 20px;
-  padding: 22px 28px; border-top: 1px solid var(--card-line);
-  align-items: center;
-}
-.cmp-row:first-child { border-top: 0; }
-.cmp-row strong { font-size: 16px; }
-.cmp-row p { color: var(--muted); font-size: 14.5px; }
-.cmp-row.us { background: rgba(130,255,31,.06); }
-.cmp-row.us strong { color: var(--accent); }
-.cmp-row.us p { color: var(--text); }
-.cmp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.cmp-tags span {
-  font-size: 12px; padding: 5px 10px; border-radius: 999px;
-  border: 1px solid var(--card-line); color: var(--muted);
-}
-.cmp-row.us .cmp-tags span { border-color: rgba(130,255,31,.4); color: var(--text); }
+/* ===== TRACKING (dashboard-style section) ===== */
+.track-grid { margin-top: 48px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 20px; align-items: stretch; }
+.track-photo { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); background: #0a0a0a; min-height: 380px; }
+.track-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(13,13,13,.7) 100%); }
+.track-panel { padding: 34px; display: flex; flex-direction: column; gap: 18px; }
+.track-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--card-line); }
+.track-head strong { font-size: 16px; }
+.track-head span { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tile { padding: 18px 20px; border-radius: 16px; border: 1px solid var(--card-line); background: rgba(255,255,255,.03); }
+.tile .k { font-size: 12px; color: var(--muted); }
+.tile .v { margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
+.tile .v small { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 6px; }
+.tile .bar { margin-top: 12px; height: 6px; border-radius: 999px; background: rgba(255,255,255,.06); overflow: hidden; }
+.tile .bar i { display: block; height: 100%; width: var(--w, 50%); background: var(--accent); border-radius: 999px; box-shadow: 0 0 12px rgba(130,255,31,.5); }
+.track-foot { font-size: 14px; color: var(--muted); }
+.track-foot b { color: var(--text); }
 
-/* offer */
-.offer { position: relative; overflow: hidden; }
-.offer-card {
-  margin-top: 48px;
-  display: grid; grid-template-columns: 1.1fr .9fr; gap: 0;
-  overflow: hidden;
-}
+/* ===== STEPS ===== */
+.steps-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.step-card { padding: 30px 26px; }
+.step-num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--accent); color: var(--ink); font-size: 16px; font-weight: 600; margin-bottom: 20px; }
+.step-card h3 { font-size: 19px; font-weight: 600; margin-bottom: 10px; }
+.step-card p { color: var(--muted); font-size: 14px; }
+
+/* ===== FOR YOU / NOT FOR YOU ===== */
+.fit-grid { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.fit-card { padding: 34px 32px; }
+.fit-card h3 { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 600; margin-bottom: 18px; }
+.fit-card h3 .ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font-size: 15px; flex-shrink: 0; }
+.fit-card.yes h3 .ic { background: var(--accent); color: var(--ink); }
+.fit-card.no h3 .ic { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--card-line); }
+.fit-card ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.fit-card li { position: relative; padding-left: 22px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.fit-card li::before { content: ""; position: absolute; left: 0; top: 10px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.fit-card.no li::before { background: var(--muted-dark); box-shadow: none; }
+.fit-card li strong { color: var(--text); }
+
+/* ===== COMPARISON TABLE ===== */
+.cmp { margin-top: 48px; overflow: hidden; }
+.cmp table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.cmp th, .cmp td { padding: 18px 22px; text-align: center; border-top: 1px solid var(--card-line); }
+.cmp th { font-weight: 600; font-size: 14px; color: var(--muted); }
+.cmp th:first-child, .cmp td:first-child { text-align: left; }
+.cmp thead th { border-top: 0; padding-top: 24px; }
+.cmp td:first-child { font-weight: 600; color: var(--text); }
+.cmp .x { color: var(--muted-dark); }
+.cmp .p { color: var(--muted); font-size: 13.5px; }
+.cmp .ok { color: var(--accent); font-weight: 600; }
+.cmp .us { background: rgba(130,255,31,.06); }
+.cmp thead .us { color: var(--accent); font-size: 15px; }
+.cmp .hot { color: var(--accent); font-weight: 600; }
+
+/* ===== OFFER ===== */
+.offer-card { margin-top: 48px; display: grid; grid-template-columns: 1.1fr .9fr; overflow: hidden; }
 .offer-main { padding: 44px 42px; position: relative; }
-.offer-main .glow {
-  position: absolute; left: -140px; top: -140px;
-  width: 380px; height: 380px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(130,255,31,.22), transparent 68%);
-  filter: blur(20px); pointer-events: none;
-}
-.offer-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: var(--accent); color: var(--ink);
-  padding: 7px 12px; border-radius: 999px;
-  font-size: 12.5px; font-weight: 600;
-}
+.offer-main .glow { position: absolute; left: -140px; top: -140px; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(130,255,31,.22), transparent 68%); filter: blur(20px); pointer-events: none; }
+.offer-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: var(--ink); padding: 7px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
 .offer-main h3 { margin-top: 20px; font-size: clamp(28px, 3vw, 40px); font-weight: 400; letter-spacing: -.02em; line-height: 1.08; }
 .offer-main h3 em { font-style: normal; font-weight: 600; color: var(--accent); }
-.offer-main > p { margin-top: 16px; color: var(--muted); font-size: 15.5px; max-width: 520px; }
 .offer-list { list-style: none; margin-top: 26px; display: flex; flex-direction: column; gap: 14px; }
-.offer-list li {
-  display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: start;
-  font-size: 15.5px; color: var(--text); line-height: 1.45;
-}
-.offer-list li .ic {
-  width: 26px; height: 26px; border-radius: 8px;
-  background: var(--accent-soft); color: var(--accent);
-  display: grid; place-items: center; font-size: 13px; font-weight: 600;
-}
-.offer-list .ph-inline {
-  display: inline-block; padding: 1px 8px; border-radius: 6px;
-  border: 1px dashed rgba(130,255,31,.5); color: var(--accent); font-weight: 600;
-}
+.offer-list li { display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: start; font-size: 15.5px; color: var(--text); line-height: 1.45; }
+.offer-list li .ic { width: 26px; height: 26px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 600; }
+.ph-inline { display: inline-block; padding: 1px 8px; border-radius: 6px; border: 1px dashed rgba(130,255,31,.5); color: var(--accent); font-weight: 600; }
 .offer-list s { color: var(--muted-dark); }
-.offer-ask {
-  margin-top: 26px; padding: 18px 20px; border-radius: 16px;
-  border: 1px solid rgba(130,255,31,.22); background: var(--accent-soft);
-  font-size: 14.5px; color: var(--text);
-}
-.offer-side {
-  padding: 44px 42px;
-  border-left: 1px solid var(--card-line);
-  display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
-  background: rgba(0,0,0,.25);
-}
+.offer-ask { margin-top: 26px; padding: 18px 20px; border-radius: 16px; border: 1px solid rgba(130,255,31,.22); background: var(--accent-soft); font-size: 14.5px; color: var(--text); }
+.offer-side { padding: 44px 42px; border-left: 1px solid var(--card-line); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; background: rgba(0,0,0,.25); }
 .price-block .label { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 9px; }
 .price-block .price { margin-top: 16px; font-size: clamp(40px, 4.5vw, 64px); font-weight: 600; letter-spacing: -.03em; line-height: 1; }
 .price-block .price small { font-size: .38em; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-left: 6px; }
 .price-block .note { margin-top: 12px; color: var(--muted); font-size: 14px; }
 .price-block .note b { color: var(--text); }
 .spots { display: flex; gap: 8px; margin-top: 18px; }
-.spots i {
-  flex: 1; height: 8px; border-radius: 999px;
-  background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.5);
-}
+.spots i { flex: 1; height: 8px; border-radius: 999px; background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.5); }
 .offer-side .btn { justify-content: space-between; width: 100%; }
 .offer-side .cta-sub { text-align: center; }
 
-/* objection + faq */
-.obj-card {
-  margin-top: 48px;
-  display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px;
-  padding: 40px 42px; align-items: center;
-}
+/* ===== OBJECTION + FAQ ===== */
+.obj-card { margin-top: 48px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; padding: 40px 42px; align-items: center; }
 .obj-card .q { font-size: clamp(26px, 3vw, 38px); font-weight: 400; letter-spacing: -.02em; line-height: 1.1; }
 .obj-card .q em { font-style: normal; color: var(--accent); font-weight: 600; }
 .obj-card .a { color: var(--muted); font-size: 16px; line-height: 1.6; }
@@ -353,24 +262,17 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .faq-dark .acc-item.open .acc-icon { background: var(--accent); color: var(--ink); }
 .faq-dark .acc-panel p { color: var(--muted); }
 
-/* urgency */
+/* ===== URGENCY ===== */
 .urgency { position: relative; overflow: hidden; text-align: center; }
 .urgency > .container { position: relative; z-index: 1; }
 .urgency .big-heading { font-size: clamp(40px, 6vw, 84px); }
 .urgency .lead { margin: 22px auto 0; text-align: center; }
 .urgency .btn { margin-top: 36px; }
 
-/* final */
-.final-grid {
-  margin-top: 40px;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
-}
+/* ===== FINAL FORM ===== */
+.final-grid { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
 .final-copy .big-heading { font-size: clamp(34px, 4.2vw, 56px); }
-.ps {
-  margin-top: 26px; padding: 22px 24px; border-radius: 18px;
-  border: 1px solid var(--card-line); background: rgba(255,255,255,.03);
-  color: var(--muted); font-size: 15px; line-height: 1.6;
-}
+.ps { margin-top: 26px; padding: 22px 24px; border-radius: 18px; border: 1px solid var(--card-line); background: rgba(255,255,255,.03); color: var(--muted); font-size: 15px; line-height: 1.6; }
 .ps b { color: var(--text); }
 .ps .psl { color: var(--accent); font-weight: 600; }
 .final-form { padding: 34px; }
@@ -382,34 +284,32 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .form-err { display: none; margin-top: 10px; color: #ff8078; font-size: 13px; }
 .form-err.show { display: block; }
 
-/* responsive */
+/* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .steps-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 980px) {
-  .lp-hero { padding: 96px 0 50px; }
-  .lp-hero .hero-gradient { display: none; }
-  .lp-hero-grid { grid-template-columns: 1fr; gap: 32px; }
-  .lp-hero .eyebrow { justify-content: flex-start; margin-top: 10px; }
-  .lp-hero .hero-title, .lp-hero .hero-sub { text-align: left; }
-  .hero-visual { aspect-ratio: 16 / 10; order: -1; }
-  .pain-grid, .why-grid2, .ph-grid, .final-grid, .inc-grid, .obj-card { grid-template-columns: 1fr; }
+  .lp-hero { padding-top: 104px; }
+  .strip { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .strip-card:nth-child(4), .strip-card:nth-child(5) { display: none; }
+  .strip-card:nth-child(1), .strip-card:nth-child(3) { transform: translateY(16px); }
+  .strip-card:nth-child(2) { transform: none; }
+  .proof-grid, .inc-grid, .track-grid, .fit-grid, .final-grid, .obj-card { grid-template-columns: 1fr; }
   .inc-media { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
+  .track-photo { min-height: 260px; }
   .offer-card { grid-template-columns: 1fr; }
   .offer-side { border-left: 0; border-top: 1px solid var(--card-line); }
-  .banner { aspect-ratio: 16 / 10; }
-  .banner-copy { left: 26px; right: 26px; max-width: none; }
-  .cmp-row { grid-template-columns: 1fr; gap: 8px; }
+  .cmp th, .cmp td { padding: 14px 10px; font-size: 13.5px; }
   .section { padding: 70px 0; }
 }
 @media (max-width: 560px) {
-  .steps-grid, .inc-media, .ph-samples { grid-template-columns: 1fr; }
-  .ph-samples .ph-box { aspect-ratio: 16 / 9; }
-  .offer-main, .offer-side, .obj-card, .call-card, .focus-card, .final-form { padding: 28px 22px; }
-  .banner-copy { top: auto; bottom: 24px; transform: none; }
-  .banner { aspect-ratio: 4 / 5; }
-  .banner::after { background: linear-gradient(180deg, transparent 20%, rgba(13,13,13,.9) 80%); }
-  .trust-strip .container { gap: 10px 22px; font-size: 12.5px; }
+  .steps-grid, .inc-media, .tiles { grid-template-columns: 1fr; }
+  .strip { grid-template-columns: 1fr 1fr; }
+  .strip-card:nth-child(3) { display: none; }
+  .strip-card:nth-child(1) { transform: translateY(14px); }
+  .offer-main, .offer-side, .obj-card, .call-card, .focus-card, .fit-card, .final-form, .track-panel { padding: 28px 22px; }
+  .cmp th, .cmp td { padding: 12px 6px; font-size: 12.5px; }
+  .cmp th:first-child, .cmp td:first-child { padding-left: 14px; }
 }
 </style>
 </head>
@@ -439,74 +339,71 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     <span class="aurora aurora-3"></span>
     <span class="aurora aurora-4"></span>
   </div>
-  <div class="container lp-hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" data-anim><span class="dot"></span> Premium Detailing Shops ($100K+/month):</p>
-      <h1 class="hero-title">
-        <span class="line" data-anim><span>A predictable flow of ceramic coating and PPF jobs. <em>Completely done-for-you.</em></span></span>
-      </h1>
-      <h2 class="hero-sub" data-anim style="--d:450ms">We run your ads, rebuild your website, create your content and manage your reviews, so your bays stay booked with <strong>high-ticket work</strong> instead of $150 washes.</h2>
-      <form class="lead-form lp-form" data-anim style="--d:620ms" novalidate>
-        <input type="text" name="name" placeholder="First Name" aria-label="First Name" required minlength="2" />
-        <input type="email" name="email" placeholder="Email" aria-label="Email" required />
-        <div class="phone-field">
-          <div class="ddi-wrap">
-            <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
-            <select class="ddi" aria-label="Country code"></select>
-          </div>
-          <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
-        </div>
-        <button type="submit" class="btn btn-accent">
-          Book my free 20-min call
-          <span class="arrow" aria-hidden="true"></span>
-        </button>
-        <p class="form-err" role="alert"></p>
-        <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
-      </form>
+  <div class="container">
+    <p class="hero-top" data-anim><span class="dot"></span> Looking for a marketing partner for your shop?</p>
+    <p class="hero-niche" data-anim style="--d:80ms"><b>Premium Detailing Shops</b> ($100K+/month):</p>
+    <h1 class="hero-title display center">
+      <span class="line" data-anim><span>Get Your Ceramic &amp; PPF Jobs</span></span>
+      <span class="line" data-anim><span>Running <em>Effortlessly.</em></span></span>
+    </h1>
+    <p class="hero-dfy" data-anim style="--d:420ms">Completely Done-For-You.</p>
+    <h2 class="hero-sub" data-anim style="--d:520ms">We run your ads, rebuild your website, create your content and manage your reviews, so your bays stay booked with <strong>high-ticket work</strong> instead of $150 washes.</h2>
+    <div class="hero-cta" data-anim style="--d:640ms">
+      <a href="#form" class="btn btn-accent">Book my free 20-min call <span class="arrow" aria-hidden="true"></span></a>
+      <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
     </div>
-    <div class="hero-visual" data-anim style="--d:380ms">
-      <picture>
-        <source srcset="assets/detailing/hero.webp" type="image/webp" />
-        <img class="pic" src="assets/detailing/hero.jpg" alt="Freshly ceramic coated black sports car in a dark premium detailing studio" fetchpriority="high" />
-      </picture>
-      <span class="hero-chip"><span class="dot"></span> Built only for <b>premium detailers</b></span>
+
+    <div class="strip">
+      <div class="strip-card" data-anim style="--d:0ms">
+        <picture><source srcset="assets/detailing/strip-1.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-1.jpg" alt="Ceramic coated black sports car in a dark studio" fetchpriority="high" /></picture>
+        <span class="cap"><b>Ads</b>High-ticket offers, not $99 washes</span>
+      </div>
+      <div class="strip-card" data-anim style="--d:80ms">
+        <picture><source srcset="assets/detailing/strip-2.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-2.jpg" alt="Detailer applying paint protection film" /></picture>
+        <span class="cap"><b>Content</b>PPF installs that sell the job</span>
+      </div>
+      <div class="strip-card" data-anim style="--d:160ms">
+        <picture><source srcset="assets/detailing/strip-3.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-3.jpg" alt="Ceramic coating application close-up" /></picture>
+        <span class="cap"><b>Content</b>Ceramic coating, up close</span>
+      </div>
+      <div class="strip-card" data-anim style="--d:240ms">
+        <picture><source srcset="assets/detailing/strip-4.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-4.jpg" alt="Detailer machine polishing a dark luxury car" /></picture>
+        <span class="cap"><b>Reviews</b>Every happy client asked, on time</span>
+      </div>
+      <div class="strip-card" data-anim style="--d:320ms">
+        <picture><source srcset="assets/detailing/strip-5.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-5.jpg" alt="Premium detailing shop interior" /></picture>
+        <span class="cap"><b>Website</b>Built to turn a search into a booking</span>
+      </div>
     </div>
   </div>
+  <div class="hero-fade" aria-hidden="true"></div>
 </section>
 
-<!-- TRUST STRIP -->
-<div class="trust-strip" data-anim>
+<!-- PROOF / WHY US -->
+<section class="section" id="why" style="padding-top:40px">
   <div class="container">
-    <span><span class="dot"></span> Ceramic coating &amp; PPF leads</span>
-    <span><span class="dot"></span> Ads + website + content + reviews</span>
-    <span><span class="dot"></span> 1 shop per city</span>
-    <span><span class="dot"></span> Month-to-month after 90 days</span>
-  </div>
-</div>
-
-<!-- PAIN -->
-<section class="section" id="pain">
-  <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> The Problem</p>
+    <p class="section-tag center" data-anim><span class="dot"></span> Why Us</p>
     <h2 class="display center big-heading">
-      <span class="line" data-anim><span>Great work doesn't</span></span>
-      <span class="line" data-anim><span><em>book itself.</em></span></span>
+      <span class="line" data-anim><span>We're not the biggest agency.</span></span>
+      <span class="line" data-anim><span>We're the <em>most focused.</em></span></span>
     </h2>
-    <p class="lead sec-lead" data-anim style="--d:200ms">Most premium shops are the best in their city at the work, and invisible when a BMW owner searches for ceramic coating. The jobs go to whoever shows up first, not whoever does it best.</p>
-    <div class="pain-grid">
-      <article class="glass pain-card" data-anim>
-        <span class="num">01</span>
-        <h3>Your Google profile doesn't show up for "ceramic coating near me"</h3>
-        <p>The highest-intent searches in your city are going to shops with more reviews and a faster website, not better work.</p>
+    <div class="proof-grid">
+      <article class="glass focus-card" data-anim>
+        <p class="big">We don't work with restaurants, dentists or roofers. <em>Only premium detailers.</em></p>
+        <p>So all of our attention goes to your market: the searches, the offers, the objections and the clients that make a ceramic or PPF job close.</p>
+        <div class="no-list">
+          <span>Restaurants</span><span>Dentists</span><span>Roofers</span><span>Gyms</span><span>Realtors</span><span class="yes">Premium detailers</span>
+        </div>
       </article>
-      <article class="glass pain-card" data-anim style="--d:90ms">
-        <h3 style="margin-top:0"><span class="num" style="display:block;margin-bottom:14px">02</span>Competitors with worse work are running ads and taking the high-ticket jobs</h3>
-        <p>They're paying to be in front of your ideal client every day. You're waiting for referrals.</p>
-      </article>
-      <article class="glass pain-card" data-anim style="--d:180ms">
-        <span class="num">03</span>
-        <h3>Your Instagram looks good, but it doesn't make the phone ring</h3>
-        <p>Pretty reels without an offer, a funnel or a follow-up are content for other detailers, not for buyers.</p>
+      <article class="glass call-card" data-anim style="--d:120ms">
+        <p class="tag">Proof by demonstration</p>
+        <h3>What you get on our first call</h3>
+        <ul>
+          <li>How many people search for ceramic coating and PPF in your city every month</li>
+          <li>Which competitors are running ads, and what they're doing wrong</li>
+          <li>Where your Google profile and website are losing clients today</li>
+        </ul>
+        <p class="foot">You'll leave with that snapshot whether you hire us or not.</p>
       </article>
     </div>
   </div>
@@ -515,55 +412,68 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- WHAT'S INCLUDED -->
 <section class="section" id="included" style="padding-top:0">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> What's Included</p>
-    <h2 class="display big-heading">
-      <span class="line" data-anim><span>One system. Everything your</span></span>
-      <span class="line" data-anim><span>shop needs <em>to stay booked.</em></span></span>
+    <p class="section-tag center" data-anim><span class="dot"></span> Personalized System</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>What's Included in</span></span>
+      <span class="line" data-anim><span><em>The Founding Partner System</em></span></span>
     </h2>
-    <p class="lead sec-lead" data-anim style="--d:200ms">A complete acquisition system for ceramic coating and PPF, built around your shop, without depending on you to run it.</p>
+    <p class="lead sec-lead" data-anim style="--d:200ms">A complete system to fill your bays with ceramic coating and PPF jobs, without depending on you to run it.</p>
     <div class="inc-grid">
       <div class="inc-list">
-        <div class="inc-row" data-anim style="--d:0ms">
-          <span class="inc-num">/01</span>
-          <div><h3>Paid ads built for high-ticket jobs</h3><p>Meta and Google campaigns targeting owners of the cars you actually want in your bays, with offers for ceramic and PPF, not $99 washes.</p></div>
-        </div>
-        <div class="inc-row" data-anim style="--d:90ms">
-          <span class="inc-num">/02</span>
-          <div><h3>A website that converts the click</h3><p>Fast, premium, mobile-first. Built to turn a search into a quote request or a booked appointment, with tracking on every step.</p></div>
-        </div>
-        <div class="inc-row" data-anim style="--d:180ms">
-          <span class="inc-num">/03</span>
-          <div><h3>Content you can post daily</h3><p>Scripts, captions and edits built from the work you already do, so your profile sells to buyers instead of impressing other detailers.</p></div>
-        </div>
-        <div class="inc-row" data-anim style="--d:270ms">
-          <span class="inc-num">/04</span>
-          <div><h3>Google reviews on autopilot</h3><p>A follow-up system that asks every happy client for a review at the right moment, so your profile climbs for the searches that matter.</p></div>
-        </div>
-        <div class="inc-row" data-anim style="--d:360ms">
-          <span class="inc-num">/05</span>
-          <div><h3>Reporting you can read in 2 minutes</h3><p>Leads, cost per lead and booked jobs, every month. You see exactly what the marketing is doing.</p></div>
-        </div>
-        <div class="inc-row" data-anim style="--d:450ms">
-          <span class="inc-num">/06</span>
-          <div><h3>Strategy calls with the founder</h3><p>No account managers in between. Every strategy decision is made with the person who built the system.</p></div>
-        </div>
+        <div class="inc-row" data-anim style="--d:0ms"><span class="inc-num">/01</span><div><h3>Market &amp; profile diagnosis</h3><p>Search volume in your city, competitors running ads, and where your Google profile and website are leaking clients. Done before anything is built.</p></div></div>
+        <div class="inc-row" data-anim style="--d:90ms"><span class="inc-num">/02</span><div><h3>Paid ads built for high-ticket jobs</h3><p>Meta and Google campaigns targeting owners of the cars you actually want in your bays, with offers for ceramic and PPF.</p></div></div>
+        <div class="inc-row" data-anim style="--d:180ms"><span class="inc-num">/03</span><div><h3>A website that converts the click</h3><p>Fast, premium, mobile-first. Built to turn a search into a quote request or a booked appointment, with tracking on every step.</p></div></div>
+        <div class="inc-row" data-anim style="--d:270ms"><span class="inc-num">/04</span><div><h3>Content creation and scripting</h3><p>Scripts, captions and edits built from the work you already do, so your profile sells to buyers instead of impressing other detailers.</p></div></div>
+        <div class="inc-row" data-anim style="--d:360ms"><span class="inc-num">/05</span><div><h3>Google reviews management</h3><p>A follow-up system that asks every happy client for a review at the right moment, so your profile climbs for the searches that matter.</p></div></div>
+        <div class="inc-row" data-anim style="--d:450ms"><span class="inc-num">/06</span><div><h3>Reports &amp; optimization with the founder</h3><p>Monthly numbers you can read in 2 minutes and a strategy call with the person who built the system. No account managers in between.</p></div></div>
       </div>
       <div class="inc-media">
         <div class="media-card" data-anim style="--d:120ms">
-          <picture>
-            <source srcset="assets/detailing/ppf.webp" type="image/webp" />
-            <img class="pic" src="assets/detailing/ppf.jpg" alt="Detailer applying paint protection film to the hood of a dark luxury car" loading="lazy" />
-          </picture>
+          <picture><source srcset="assets/detailing/ppf.webp" type="image/webp" /><img class="pic" src="assets/detailing/ppf.jpg" alt="Detailer applying paint protection film to the hood of a dark luxury car" loading="lazy" /></picture>
           <span class="cap">PPF installs</span>
         </div>
         <div class="media-card" data-anim style="--d:220ms">
-          <picture>
-            <source srcset="assets/detailing/ceramic.webp" type="image/webp" />
-            <img class="pic" src="assets/detailing/ceramic.jpg" alt="Ceramic coating being applied to glossy black paint with water beading" loading="lazy" />
-          </picture>
+          <picture><source srcset="assets/detailing/ceramic.webp" type="image/webp" /><img class="pic" src="assets/detailing/ceramic.jpg" alt="Ceramic coating being applied to glossy black paint with water beading" loading="lazy" /></picture>
           <span class="cap">Ceramic coating</span>
         </div>
       </div>
+    </div>
+    <div class="sec-cta" data-anim>
+      <a href="#form" class="btn btn-accent">Book my free 20-min call <span class="arrow" aria-hidden="true"></span></a>
+      <p class="cta-sub">Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRACKING -->
+<section class="section" id="tracking" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> Transparency</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>See exactly what your</span></span>
+      <span class="line" data-anim><span>marketing <em>is doing.</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">Every lead, every booked job, every review, tracked in one place. You get the numbers monthly and a call to decide what gets more budget.</p>
+    <div class="track-grid">
+      <div class="track-photo" data-anim>
+        <picture><source srcset="assets/detailing/polish.webp" type="image/webp" /><img class="pic" src="assets/detailing/polish.jpg" alt="Detailer machine polishing a dark luxury car in a clean shop" loading="lazy" /></picture>
+      </div>
+      <div class="glass track-panel" data-anim style="--d:120ms">
+        <div class="track-head">
+          <strong>Your monthly report</strong>
+          <span><span class="dot"></span> Read it in 2 minutes</span>
+        </div>
+        <div class="tiles">
+          <div class="tile"><p class="k">Leads from ads</p><p class="v">Tracked<small>by source</small></p><div class="bar"><i style="--w:72%"></i></div></div>
+          <div class="tile"><p class="k">Cost per lead</p><p class="v">Tracked<small>per campaign</small></p><div class="bar"><i style="--w:48%"></i></div></div>
+          <div class="tile"><p class="k">Booked ceramic &amp; PPF jobs</p><p class="v">Tracked<small>from the website</small></p><div class="bar"><i style="--w:64%"></i></div></div>
+          <div class="tile"><p class="k">New Google reviews</p><p class="v">Tracked<small>every month</small></p><div class="bar"><i style="--w:86%"></i></div></div>
+        </div>
+        <p class="track-foot"><b>Every link carries a UTM.</b> So you always know which jobs came from the system, and we can be held to the number.</p>
+      </div>
+    </div>
+    <div class="sec-cta" data-anim>
+      <a href="#form" class="btn btn-accent">Let's talk <span class="arrow" aria-hidden="true"></span></a>
     </div>
   </div>
 </section>
@@ -571,10 +481,10 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- HOW IT WORKS -->
 <section class="section" id="how" style="padding-top:0">
   <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> How It Works</p>
+    <p class="section-tag center" data-anim><span class="dot"></span> How We Work</p>
     <h2 class="display center big-heading">
-      <span class="line" data-anim><span>From first call to booked bays,</span></span>
-      <span class="line" data-anim><span><em>in 4 steps.</em></span></span>
+      <span class="line" data-anim><span>The Founding Partner System,</span></span>
+      <span class="line" data-anim><span><em>in 4 simple steps.</em></span></span>
     </h2>
     <div class="steps-grid">
       <article class="glass step-card" data-anim>
@@ -594,89 +504,76 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       </article>
       <article class="glass step-card" data-anim style="--d:270ms">
         <span class="step-num">4</span>
-        <h3>We optimize on data, every month</h3>
+        <h3>Ongoing optimization on data</h3>
         <p>What's bringing ceramic and PPF jobs gets more budget. What isn't gets cut. You get the report and a strategy call with the founder.</p>
       </article>
     </div>
-    <div class="banner" data-anim>
-      <picture>
-        <source srcset="assets/detailing/shop.webp" type="image/webp" />
-        <img class="pic" src="assets/detailing/shop.jpg" alt="Premium auto detailing shop interior with a luxury car under clean lights" loading="lazy" />
-      </picture>
-      <div class="banner-copy">
-        <h3>Your shop already looks like this. <em>Your marketing should too.</em></h3>
-        <p>Premium clients judge your marketing the way they judge your bays. We make both match.</p>
-      </div>
+    <div class="sec-cta" data-anim>
+      <a href="#form" class="btn btn-accent">Book my free 20-min call <span class="arrow" aria-hidden="true"></span></a>
     </div>
   </div>
 </section>
 
-<!-- WHY US -->
-<section class="section" id="why">
+<!-- FOR YOU / NOT FOR YOU -->
+<section class="section" id="fit" style="padding-top:0">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> Why Us</p>
-    <h2 class="display big-heading">
-      <span class="line" data-anim><span>We're not the biggest agency.</span></span>
-      <span class="line" data-anim><span>We're the <em>most focused.</em></span></span>
+    <p class="section-tag center" data-anim><span class="dot"></span> For whom?</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>Is This <em>For You?</em></span></span>
     </h2>
-    <div class="why-grid2">
-      <article class="glass focus-card" data-anim>
-        <p class="big">We don't work with restaurants, dentists or roofers. <em>Only premium detailers.</em></p>
-        <p>So all of our attention goes to your market: the searches, the offers, the objections and the clients that make a ceramic or PPF job close.</p>
-        <div class="no-list">
-          <span>Restaurants</span><span>Dentists</span><span>Roofers</span><span>Gyms</span><span>Realtors</span><span class="yes">Premium detailers</span>
-        </div>
-      </article>
-      <article class="glass call-card" data-anim style="--d:120ms">
-        <h3>What you get on our first call</h3>
+    <div class="fit-grid">
+      <article class="glass fit-card yes" data-anim>
+        <h3><span class="ic" aria-hidden="true">✓</span> This is for you if…</h3>
         <ul>
-          <li>How many people search for ceramic coating and PPF in your city every month</li>
-          <li>Which competitors are running ads, and what they're doing wrong</li>
-          <li>Where your Google profile and website are losing clients today</li>
+          <li>Your shop does <strong>$100K+/month</strong> and you want a predictable flow of ceramic coating and PPF jobs, not more $150 washes.</li>
+          <li>You're the best in your city at the work, and tired of watching worse shops win the high-ticket jobs with ads.</li>
+          <li>You want <strong>one partner</strong> for ads, website, content and reviews, instead of chasing three vendors.</li>
+          <li>You'd rather have the founder on your strategy calls than an account manager.</li>
         </ul>
-        <p class="foot">You'll leave with that snapshot whether you hire us or not.</p>
+      </article>
+      <article class="glass fit-card no" data-anim style="--d:120ms">
+        <h3><span class="ic" aria-hidden="true">✕</span> This is not for you if…</h3>
+        <ul>
+          <li>You're looking for the cheapest option, or you think "posting anything" will bring premium clients.</li>
+          <li>You want results without a budget for ads. The fee covers the system; the ad spend is yours.</li>
+          <li>You're a mobile detailer or an early-stage shop. The free call is still yours, but the program isn't the right fit yet.</li>
+          <li>Your city is already taken. One shop per city, no exceptions.</li>
+        </ul>
       </article>
     </div>
-
-    <div class="ph-grid">
-      <article class="ph-card" data-anim>
-        <span class="ph-tag">To fill in</span>
-        <h3>Who's behind this</h3>
-        <p>Insert who you are and your real experience with paid traffic and marketing: years of experience, ad spend managed, niches served. Only what's true.</p>
-        <div class="ph-box photo">Your photo or the team's photo</div>
-      </article>
-      <article class="ph-card" data-anim style="--d:120ms">
-        <span class="ph-tag">To fill in</span>
-        <h3>See the work</h3>
-        <p>Insert a website mockup plus 2 or 3 examples of ads or posts created for detailing. Sample work is fine, as long as it's labeled "sample work".</p>
-        <div class="ph-samples">
-          <div class="ph-box">Website mockup</div>
-          <div class="ph-box">Ad sample</div>
-          <div class="ph-box">Post sample</div>
-        </div>
-      </article>
+    <div class="sec-cta" data-anim>
+      <a href="#form" class="btn btn-accent">This is for me <span class="arrow" aria-hidden="true"></span></a>
     </div>
+  </div>
+</section>
 
-    <p class="section-tag" data-anim style="margin-top:56px"><span class="dot"></span> Us vs. the alternatives</p>
-    <div class="glass compare" data-anim>
-      <div class="cmp-row">
-        <strong>Freelancer</strong>
-        <div><p>Posts content, but no ads, no website, no strategy.</p>
-          <div class="cmp-tags"><span>Content</span></div>
-        </div>
-      </div>
-      <div class="cmp-row">
-        <strong>Generic agency</strong>
-        <div><p>Runs ads, but doesn't understand detailing or premium clients.</p>
-          <div class="cmp-tags"><span>Ads</span></div>
-        </div>
-      </div>
-      <div class="cmp-row us">
-        <strong>Us</strong>
-        <div><p>Ads + website + content + reviews, built only for premium detailers. 🔥</p>
-          <div class="cmp-tags"><span>Ads</span><span>Website</span><span>Content</span><span>Reviews</span><span>Only premium detailers</span></div>
-        </div>
-      </div>
+<!-- COMPARISON -->
+<section class="section" id="compare" style="padding-top:0">
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> The best option</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>Us vs. <em>the alternatives</em></span></span>
+    </h2>
+    <p class="lead sec-lead" data-anim style="--d:200ms">See how we compare to the traditional options for a premium detailing shop.</p>
+    <div class="glass cmp" data-anim>
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Freelancer</th><th>Generic agency</th><th class="us">Us</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Paid ads (Meta &amp; Google)</td><td class="x">✕</td><td class="ok">✓</td><td class="us ok">✓</td></tr>
+          <tr><td>Website built to convert</td><td class="x">✕</td><td class="p">Partial</td><td class="us ok">✓</td></tr>
+          <tr><td>Content &amp; scripting</td><td class="ok">✓</td><td class="x">✕</td><td class="us ok">✓</td></tr>
+          <tr><td>Google reviews system</td><td class="x">✕</td><td class="x">✕</td><td class="us ok">✓</td></tr>
+          <tr><td>Strategy</td><td class="x">✕</td><td class="p">Partial</td><td class="us ok">✓</td></tr>
+          <tr><td>Understands detailing &amp; premium clients</td><td class="x">✕</td><td class="x">✕</td><td class="us ok">✓</td></tr>
+          <tr><td>Direct access to the founder</td><td class="p">Sometimes</td><td class="x">✕</td><td class="us ok">✓</td></tr>
+          <tr><td>Built only for premium detailers</td><td class="x">✕</td><td class="x">✕</td><td class="us hot">🔥 Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sec-cta" data-anim>
+      <a href="#form" class="btn btn-accent">Book my free 20-min call <span class="arrow" aria-hidden="true"></span></a>
     </div>
   </div>
 </section>
@@ -684,8 +581,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- OFFER -->
 <section class="section offer" id="offer" style="padding-top:0">
   <div class="container">
-    <p class="section-tag" data-anim><span class="dot"></span> The Offer</p>
-    <h2 class="display big-heading">
+    <p class="section-tag center" data-anim><span class="dot"></span> The Offer</p>
+    <h2 class="display center big-heading">
       <span class="line" data-anim><span>Founding Partner Program:</span></span>
       <span class="line" data-anim><span><em>5 spots only.</em></span></span>
     </h2>
@@ -704,7 +601,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       <div class="offer-side">
         <div class="price-block">
           <p class="label"><span class="dot"></span> Founding Partner rate</p>
-          <p class="price"><span class="ph-inline" style="display:inline-block;padding:0 10px;border:1px dashed rgba(130,255,31,.5);border-radius:10px;color:var(--accent)">$X</span><small>/month</small></p>
+          <p class="price"><span class="ph-inline" style="padding:0 10px;border-radius:10px">$X</span><small>/month</small></p>
           <p class="note">Locked in for 12 months. Standard rate after the founding spots are filled: <b>$1,500/month</b>.</p>
           <div class="spots" aria-label="5 founding spots"><i></i><i></i><i></i><i></i><i></i></div>
           <p class="note" style="margin-top:10px"><b>5 spots.</b> 1 shop per city.</p>
@@ -721,7 +618,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- OBJECTIONS + FAQ -->
 <section class="section" id="faq" style="padding-top:0">
   <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> Fair Questions</p>
+    <p class="section-tag center" data-anim><span class="dot"></span> Questions &amp; Answers</p>
     <h2 class="display center big-heading">
       <span class="line" data-anim><span>"You don't have</span></span>
       <span class="line" data-anim><span>case studies yet."</span></span>
@@ -733,43 +630,23 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 
     <div class="accordion faq-dark">
       <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">01/</span>
-          <span class="acc-q">Am I locked into a long contract?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">01/</span><span class="acc-q">Am I locked into a long contract?</span><span class="acc-icon" aria-hidden="true">+</span></button>
         <div class="acc-panel"><p>No. The first 90 days are the build-and-launch phase, so we ask for that window to do the work properly. After that it's month-to-month. Founding Partners keep their locked-in rate for 12 months as long as they stay, but nobody is forced to.</p></div>
       </div>
       <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">02/</span>
-          <span class="acc-q">Is the ad budget included?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">02/</span><span class="acc-q">Is the ad budget included?</span><span class="acc-icon" aria-hidden="true">+</span></button>
         <div class="acc-panel"><p>No. The monthly fee covers strategy, the website, content, the review system and ad management. Ad spend goes directly to Meta and Google from your own account, so you always own the data and the results.</p></div>
       </div>
       <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">03/</span>
-          <span class="acc-q">Do I have to be on camera?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">03/</span><span class="acc-q">Do I have to be on camera?</span><span class="acc-icon" aria-hidden="true">+</span></button>
         <div class="acc-panel"><p>Not necessarily. The content system works from the footage you already shoot in the shop: before-and-afters, process clips, finished cars. We script, structure and edit it. If you're comfortable on camera, we use it. If not, the work speaks.</p></div>
       </div>
       <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">04/</span>
-          <span class="acc-q">What if my city is already taken?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">04/</span><span class="acc-q">What if my city is already taken?</span><span class="acc-icon" aria-hidden="true">+</span></button>
         <div class="acc-panel"><p>Then we'll tell you on the call, and we won't take you on. One shop per city is the rule that makes the system work for the shop that got there first. If your city is open, the call is where you secure it.</p></div>
       </div>
       <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">05/</span>
-          <span class="acc-q">Is this for mobile detailers or smaller shops?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">05/</span><span class="acc-q">Is this for mobile detailers or smaller shops?</span><span class="acc-icon" aria-hidden="true">+</span></button>
         <div class="acc-panel"><p>This is built for established shops doing $100K+/month that want a predictable flow of ceramic and PPF jobs. If you're earlier than that, the free call and the city snapshot are still yours, but the program probably isn't the right fit yet.</p></div>
       </div>
     </div>
@@ -907,7 +784,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     if (phone) phone.addEventListener('focus', function () { if (!phone.value.trim()) phone.value = sel.value + ' '; });
   });
 
-  /* lead forms: save to sheet, fire the pixel, go to the thank-you page */
+  /* lead form: save to sheet, fire the pixel, go to the thank-you page */
   var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxcQBZnrJpMXLORSQCbdW2m5Wpm3_6O568kYNePTinMX-y_NEuZCZqsQ-akZ98617DE-Q/exec';
   document.querySelectorAll('.lp-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
