@@ -250,11 +250,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .offer-side .cta-sub { text-align: center; }
 
 /* ===== OBJECTION + FAQ ===== */
-.obj-card { margin-top: 48px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; padding: 40px 42px; align-items: center; }
-.obj-card .q { font-size: clamp(26px, 3vw, 38px); font-weight: 400; letter-spacing: -.02em; line-height: 1.1; }
-.obj-card .q em { font-style: normal; color: var(--accent); font-weight: 600; }
-.obj-card .a { color: var(--muted); font-size: 16px; line-height: 1.6; }
-.obj-card .a strong { color: var(--text); }
 .faq-dark { margin-top: 40px; }
 .faq-dark .acc-item { background: var(--card); border-color: var(--card-line); }
 .faq-dark .acc-q { color: var(--text); }
@@ -294,7 +289,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .strip-card:nth-child(4), .strip-card:nth-child(5) { display: none; }
   .strip-card:nth-child(1), .strip-card:nth-child(3) { transform: translateY(16px); }
   .strip-card:nth-child(2) { transform: none; }
-  .proof-grid, .inc-grid, .track-grid, .fit-grid, .final-grid, .obj-card { grid-template-columns: 1fr; }
+  .proof-grid, .inc-grid, .track-grid, .fit-grid, .final-grid { grid-template-columns: 1fr; }
   .inc-media { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
   .track-photo { min-height: 260px; }
   .offer-card { grid-template-columns: 1fr; }
@@ -307,7 +302,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .strip { grid-template-columns: 1fr 1fr; }
   .strip-card:nth-child(3) { display: none; }
   .strip-card:nth-child(1) { transform: translateY(14px); }
-  .offer-main, .offer-side, .obj-card, .call-card, .focus-card, .fit-card, .final-form, .track-panel { padding: 28px 22px; }
+  .offer-main, .offer-side, .call-card, .focus-card, .fit-card, .final-form, .track-panel { padding: 28px 22px; }
   .cmp th, .cmp td { padding: 12px 6px; font-size: 12.5px; }
   .cmp th:first-child, .cmp td:first-child { padding-left: 14px; }
 }
@@ -620,13 +615,10 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   <div class="container">
     <p class="section-tag center" data-anim><span class="dot"></span> Questions &amp; Answers</p>
     <h2 class="display center big-heading">
-      <span class="line" data-anim><span>"You don't have</span></span>
-      <span class="line" data-anim><span>case studies yet."</span></span>
+      <span class="line" data-anim><span>Frequently Asked</span></span>
+      <span class="line" data-anim><span><em>Questions.</em></span></span>
     </h2>
-    <div class="glass obj-card" data-anim>
-      <p class="q">Fair point, and we <em>won't pretend otherwise.</em></p>
-      <p class="a">That's exactly why the Founding Partner Program exists. <strong>You get a better price and the founder's direct attention, and we earn your case study by delivering.</strong> And after 90 days it's month-to-month, so you're never stuck.</p>
-    </div>
+    <p class="lead sec-lead" data-anim style="--d:200ms">Everything you need to know about the Founding Partner Program.</p>
 
     <div class="accordion faq-dark">
       <div class="acc-item" data-anim>
