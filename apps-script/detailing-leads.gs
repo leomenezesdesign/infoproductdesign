@@ -28,7 +28,7 @@ function doPost(e) {
       new Date(),
       data.name || '',
       data.email || '',
-      data.phone || '',
+      '', // phone is written below as plain text, so "+1 ..." is not read as a formula
       data.shop || '',
       data.source || '',
       data.utm_source || '',
@@ -37,6 +37,7 @@ function doPost(e) {
       data.utm_content || '',
       data.utm_term || ''
     ]);
+    sheet.getRange(sheet.getLastRow(), 4).setNumberFormat('@').setValue(String(data.phone || ''));
 
     return ContentService
       .createTextOutput(JSON.stringify({ ok: true }))
