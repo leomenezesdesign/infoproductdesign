@@ -809,7 +809,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       }
       cur = nd;
     });
-    if (phone) phone.addEventListener('focus', function () { if (!phone.value.trim()) phone.value = sel.value + ' '; });
+    if (phone) phone.addEventListener('blur', function () { var v = phone.value.trim(); if (v && v.charAt(0) !== '+') phone.value = sel.value + ' ' + v; });
   });
 
   /* lead form: save to sheet, fire the pixel, go to the thank-you page */
