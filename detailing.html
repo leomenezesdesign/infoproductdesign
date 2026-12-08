@@ -118,6 +118,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .strip-card:nth-child(2), .strip-card:nth-child(4) { transform: translateY(12px); }
 .strip-card:nth-child(1):hover, .strip-card:nth-child(5):hover { transform: translateY(20px); }
 .strip-card:nth-child(2):hover, .strip-card:nth-child(4):hover { transform: translateY(6px); }
+.strip-card.dup { display: none; }
+.hero-title .mb { display: none; }
 .strip-card .cap {
   position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 2;
   font-size: 12px; color: var(--text); text-align: left;
@@ -286,16 +288,30 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .form-err { display: none; margin-top: 10px; color: #ff8078; font-size: 13px; }
 .form-err.show { display: block; }
 
+@media (prefers-reduced-motion: reduce) { .strip { animation: none !important; } }
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .steps-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 980px) {
   .lp-hero { padding-top: 104px; }
-  .strip { grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .strip-card:nth-child(4), .strip-card:nth-child(5) { display: none; }
-  .strip-card:nth-child(1), .strip-card:nth-child(3) { transform: translateY(16px); }
-  .strip-card:nth-child(2) { transform: none; }
+  /* headings flow as one paragraph on small screens: no forced line breaks, room for descenders */
+  .display .line, .display .line > span, .hero-title .line, .hero-title .line > span { display: inline; }
+  .display .line + .line::before, .hero-title .line + .line::before { content: " "; }
+  .display, .hero-title { text-wrap: balance; line-height: 1.12; }
+  .display .aw, .hero-title .aw { line-height: 1.22; }
+  .big-heading { font-size: clamp(26px, 6.8vw, 40px); }
+  .hero-title .nb { white-space: nowrap; }
+  .hero-title .dk { display: none; }
+  .hero-title .mb { display: inline; }
+  .lp-hero .hero-title { font-size: clamp(34px, 9.6vw, 44px); }
+  /* photo strip becomes an auto-scrolling carousel */
+  .strip-wrap { margin: 44px -20px 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .strip { margin-top: 0; display: flex; gap: 12px; width: max-content; padding: 0 6px; animation: stripScroll 28s linear infinite; }
+  .strip:hover { animation-play-state: paused; }
+  .strip-card, .strip-card.dup { display: block; width: 58vw; max-width: 260px; flex-shrink: 0; transform: none !important; }
+  @keyframes stripScroll { to { transform: translateX(calc(-50% - 6px)); } }
   .proof-grid, .inc-grid, .track-grid, .fit-grid, .final-grid { grid-template-columns: 1fr; }
   .inc-media { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
   .track-photo { min-height: 260px; }
@@ -306,9 +322,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 }
 @media (max-width: 560px) {
   .steps-grid, .inc-media, .tiles { grid-template-columns: 1fr; }
-  .strip { grid-template-columns: 1fr 1fr; }
-  .strip-card:nth-child(3) { display: none; }
-  .strip-card:nth-child(1) { transform: translateY(14px); }
   .offer-main, .offer-side, .call-card, .focus-card, .fit-card, .book-card, .track-panel { padding: 28px 22px; }
   .cmp th, .cmp td { padding: 12px 6px; font-size: 12.5px; }
   .cmp th:first-child, .cmp td:first-child { padding-left: 14px; }
@@ -345,8 +358,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     <p class="hero-top" data-anim><span class="dot"></span> Looking for a marketing partner for your shop?</p>
     <p class="hero-niche" data-anim style="--d:80ms"><b>Premium Detailing Shops</b> ($100K+/month):</p>
     <h1 class="hero-title display center">
-      <span class="line" data-anim><span>Get Your Ceramic &amp; PPF Jobs</span></span>
-      <span class="line" data-anim><span>Running <em>Effortlessly.</em></span></span>
+      <span class="line" data-anim><span>Get Your Ceramic &amp; PPF <span class="nb">Jobs<span class="dk"><br /></span><span class="mb"> </span>Running</span> <em>Effortlessly.</em></span></span>
     </h1>
     <p class="hero-dfy" data-anim style="--d:420ms">Completely Done-For-You.</p>
     <h2 class="hero-sub" data-anim style="--d:520ms">We run your ads, rebuild your website, create your content and manage your reviews, so your bays stay booked with <strong>high-ticket work</strong> instead of $150 washes.</h2>
@@ -369,6 +381,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
         </form>
       </div>
 
+    <div class="strip-wrap">
     <div class="strip">
       <div class="strip-card" data-anim style="--d:0ms">
         <picture><source srcset="assets/detailing/strip-1.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-1.jpg" alt="Ceramic coated black sports car in a dark studio" fetchpriority="high" /></picture>
@@ -390,6 +403,27 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
         <picture><source srcset="assets/detailing/strip-5.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-5.jpg" alt="Premium detailing shop interior" /></picture>
         <span class="cap"><b>Website</b>Built to turn a search into a booking</span>
       </div>
+      <div class="strip-card dup" aria-hidden="true">
+        <picture><source srcset="assets/detailing/strip-1.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-1.jpg" alt="Ceramic coated black sports car in a dark studio" fetchpriority="high" /></picture>
+        <span class="cap"><b>Ads</b>High-ticket offers, not $99 washes</span>
+      </div>
+      <div class="strip-card dup" aria-hidden="true">
+        <picture><source srcset="assets/detailing/strip-2.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-2.jpg" alt="Detailer applying paint protection film" /></picture>
+        <span class="cap"><b>Content</b>PPF installs that sell the job</span>
+      </div>
+      <div class="strip-card dup" aria-hidden="true">
+        <picture><source srcset="assets/detailing/strip-3.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-3.jpg" alt="Ceramic coating application close-up" /></picture>
+        <span class="cap"><b>Content</b>Ceramic coating, up close</span>
+      </div>
+      <div class="strip-card dup" aria-hidden="true">
+        <picture><source srcset="assets/detailing/strip-4.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-4.jpg" alt="Detailer machine polishing a dark luxury car" /></picture>
+        <span class="cap"><b>Reviews</b>Every happy client asked, on time</span>
+      </div>
+      <div class="strip-card dup" aria-hidden="true">
+        <picture><source srcset="assets/detailing/strip-5.webp" type="image/webp" /><img class="pic" src="assets/detailing/strip-5.jpg" alt="Premium detailing shop interior" /></picture>
+        <span class="cap"><b>Website</b>Built to turn a search into a booking</span>
+      </div>
+    </div>
     </div>
   </div>
   <div class="hero-fade" aria-hidden="true"></div>
