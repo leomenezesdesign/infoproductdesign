@@ -264,13 +264,9 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .steps-bar i.on { background: var(--accent); box-shadow: 0 0 12px rgba(130,255,31,.55); }
 .book-title { margin-top: 24px; font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
 .book-sub { margin-top: 6px; color: var(--muted); font-size: 15px; }
-.book-form { margin-top: 6px; max-width: 100%; gap: 0; }
-.book-form label { display: block; font-size: 13.5px; font-weight: 600; color: var(--text); margin-top: 18px; }
-.book-form label small { font-weight: 400; color: var(--muted); font-size: 13px; }
-.book-form label > input, .book-form label > .phone-field { display: flex; width: 100%; margin-top: 8px; }
-.book-form label > input { background: rgba(255,255,255,.04); }
-.book-form .phone-field { background: rgba(255,255,255,.04); }
-.book-form .btn { margin-top: 24px; align-self: stretch; justify-content: center; gap: 14px; }
+.book-form { margin-top: 22px; max-width: 100%; gap: 12px; }
+.book-form input, .book-form .phone-field { background: rgba(255,255,255,.04); }
+.book-form .btn { margin-top: 10px; align-self: stretch; justify-content: center; gap: 14px; }
 .book-form .cta-sub { margin-top: 14px; text-align: center; }
 .final-grid .book-card { margin: 0; max-width: none; }
 
@@ -360,15 +356,13 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
         <p class="book-title">Book Your Free Discovery Call</p>
         <p class="book-sub">20 minutes with the founder. Pick a time on the next step.</p>
         <form class="lead-form lp-form book-form" novalidate>
-          <label>Full name<input type="text" name="name" placeholder="John Smith" required minlength="2" /></label>
-          <label>Email<input type="email" name="email" placeholder="john@yourshop.com" required /></label>
-          <label>Phone
-            <span class="phone-field">
-              <span class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></span>
-              <input type="tel" name="phone" placeholder="(555) 123-4567" required minlength="8" />
-            </span>
-          </label>
-          <label>Shop name <small>(optional)</small><input type="text" name="shop" placeholder="Elite Detailing Studio" /></label>
+          <input type="text" name="name" placeholder="Full name" aria-label="Full name" required minlength="2" />
+          <input type="email" name="email" placeholder="Email" aria-label="Email" required />
+          <div class="phone-field">
+            <div class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></div>
+            <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" required minlength="8" />
+          </div>
+          <input type="text" name="shop" placeholder="Shop name (optional)" aria-label="Shop name (optional)" />
           <button type="submit" class="btn btn-accent">Choose a time <span class="arrow" aria-hidden="true"></span></button>
           <p class="form-err" role="alert"></p>
           <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
@@ -721,15 +715,13 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
         <p class="book-title">Book Your Free Discovery Call</p>
         <p class="book-sub">20 minutes with the founder. Pick a time on the next step.</p>
         <form class="lead-form lp-form book-form" novalidate>
-          <label>Full name<input type="text" name="name" placeholder="John Smith" required minlength="2" /></label>
-          <label>Email<input type="email" name="email" placeholder="john@yourshop.com" required /></label>
-          <label>Phone
-            <span class="phone-field">
-              <span class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></span>
-              <input type="tel" name="phone" placeholder="(555) 123-4567" required minlength="8" />
-            </span>
-          </label>
-          <label>Shop name <small>(optional)</small><input type="text" name="shop" placeholder="Elite Detailing Studio" /></label>
+          <input type="text" name="name" placeholder="Full name" aria-label="Full name" required minlength="2" />
+          <input type="email" name="email" placeholder="Email" aria-label="Email" required />
+          <div class="phone-field">
+            <div class="ddi-wrap"><span class="ddi-flag" aria-hidden="true">🇺🇸</span><select class="ddi" aria-label="Country code"></select></div>
+            <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" required minlength="8" />
+          </div>
+          <input type="text" name="shop" placeholder="Shop name (optional)" aria-label="Shop name (optional)" />
           <button type="submit" class="btn btn-accent">Choose a time <span class="arrow" aria-hidden="true"></span></button>
           <p class="form-err" role="alert"></p>
           <p class="cta-sub">Free 20-min call &bull; Founding Partner spots: <b>5</b> &bull; 1 shop per city</p>
