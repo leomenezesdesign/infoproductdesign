@@ -813,9 +813,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   });
 
   /* lead form: save to sheet, fire the pixel, go to the thank-you page */
-  /* Leads sheet: "Leads · Detailing LP". Until the new Apps Script (apps-script/detailing-leads.gs)
-     is deployed, leads keep going to the main site's sheet. Replace this URL with the new /exec URL. */
-  var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxcQBZnrJpMXLORSQCbdW2m5Wpm3_6O568kYNePTinMX-y_NEuZCZqsQ-akZ98617DE-Q/exec';
+  /* Leads sheet: "Leads · Detailing LP" (apps-script/detailing-leads.gs) */
+  var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxmd04u57ZW15dv_WoXgVIPin9QV1K1kDlz51pXWVpMDZMPNwVPw8rr3BB1d3Lr2GGe/exec';
   var UTM = {};
   try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_/.test(k)) UTM[k] = v; }); } catch (x) {}
   document.querySelectorAll('.lp-form').forEach(function (form) {
