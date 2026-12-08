@@ -813,7 +813,11 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   });
 
   /* lead form: save to sheet, fire the pixel, go to the thank-you page */
+  /* Leads sheet: "Leads · Detailing LP". Until the new Apps Script (apps-script/detailing-leads.gs)
+     is deployed, leads keep going to the main site's sheet. Replace this URL with the new /exec URL. */
   var LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxcQBZnrJpMXLORSQCbdW2m5Wpm3_6O568kYNePTinMX-y_NEuZCZqsQ-akZ98617DE-Q/exec';
+  var UTM = {};
+  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_/.test(k)) UTM[k] = v; }); } catch (x) {}
   document.querySelectorAll('.lp-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -829,7 +833,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       err.textContent = msg; err.classList.toggle('show', !!msg);
       if (msg) return;
       if (LEAD_ENDPOINT) {
-        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify({ name: name, email: email, phone: phone, shop: shop, source: '/detailing' })); } catch (x) {}
+        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify(Object.assign({ name: name, email: email, phone: phone, shop: shop, source: '/detailing' }, UTM))); } catch (x) {}
       }
       if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch (x) {} }
       var p = new URLSearchParams({ name: name, email: email, phone: phone });
