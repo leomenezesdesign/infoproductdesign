@@ -832,7 +832,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       err.textContent = msg; err.classList.toggle('show', !!msg);
       if (msg) return;
       if (LEAD_ENDPOINT) {
-        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify(Object.assign({ name: name, email: email, phone: phone, shop: shop, source: '/detailing' }, UTM))); } catch (x) {}
+        try { navigator.sendBeacon(LEAD_ENDPOINT, JSON.stringify(Object.assign({ name: name, email: email, phone: "'" + phone, shop: shop, source: '/detailing' }, UTM))); } catch (x) {}
       }
       if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch (x) {} }
       var p = new URLSearchParams({ name: name, email: email, phone: phone });
