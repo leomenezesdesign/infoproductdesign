@@ -32,23 +32,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 
 <style>
 /* ===== PORTFOLIO ===== */
-.pf-hero { padding: 150px 0 40px; position: relative; overflow: hidden; }
-.pf-hero .hero-gradient { width: 58%; opacity: .5; }
-.pf-hero .container { position: relative; z-index: 1; }
-.pf-grid-hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: end; }
-.pf-title { font-size: clamp(42px, 5.6vw, 80px); margin-top: 20px; }
-.pf-sub { margin-top: 22px; max-width: 560px; font-size: 18px; }
-.pf-stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 34px; }
-.pf-stat b { display: block; font-size: 30px; font-weight: 600; letter-spacing: -.02em; line-height: 1; }
-.pf-stat span { font-size: 12.5px; color: var(--muted); }
-.pf-me {
-  display: flex; align-items: center; gap: 18px;
-  padding: 18px 22px 18px 18px;
-  justify-self: end;
-}
-.pf-me img { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(130,255,31,.35); }
-.pf-me strong { display: block; font-size: 16px; }
-.pf-me span { font-size: 13px; color: var(--muted); }
 
 /* glass recipe shared with the site cards */
 .glass {
@@ -59,10 +42,12 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   box-shadow: inset 0 1px 0 rgba(255,255,255,.04), inset 0 -30px 50px -30px rgba(130,255,31,.1), 0 12px 36px rgba(0,0,0,.4);
 }
 
+.filters-spacer { height: 118px; }
+@media (max-width: 980px) { .filters-spacer { height: 96px; } }
 /* filters */
 .filters {
   position: sticky; top: 84px; z-index: 40;
-  margin-top: 56px; padding: 12px 0;
+  margin-top: 0; padding: 12px 0;
   background: linear-gradient(180deg, rgba(13,13,13,.92) 70%, transparent);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
@@ -151,8 +136,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 /* viewer */
 .viewer {
   position: fixed; inset: 0; z-index: 200;
-  background: rgba(8,8,8,.92);
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  background: #ffffff;
   display: none; flex-direction: column;
 }
 .viewer.show { display: flex; }
@@ -160,27 +144,28 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   flex-shrink: 0;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 14px 20px;
-  border-bottom: 1px solid rgba(255,255,255,.08);
-  background: rgba(13,13,13,.6);
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  background: #ffffff;
+  color: var(--ink);
 }
 .viewer-bar .t { font-size: 15px; font-weight: 600; }
-.viewer-bar .t span { color: var(--muted); font-weight: 400; margin-left: 10px; font-size: 13px; }
+.viewer-bar .t span { color: #777; font-weight: 400; margin-left: 10px; font-size: 13px; }
 .viewer-bar .acts { display: flex; gap: 8px; }
 .vbtn {
   padding: 9px 14px; border-radius: 999px;
-  border: 1px solid var(--card-line); background: rgba(255,255,255,.05); color: var(--text);
+  border: 1px solid rgba(0,0,0,.12); background: #f4f4f2; color: var(--ink);
   font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
   transition: all .2s;
 }
-.vbtn:hover { background: rgba(255,255,255,.1); border-color: var(--accent); color: var(--accent); }
+.vbtn:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
 .vbtn.x { width: 38px; padding: 0; display: grid; place-items: center; font-size: 18px; }
 .viewer-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 28px 20px 60px; }
-.viewer-body img { display: block; margin: 0 auto 24px; max-width: 1000px; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); }
+.viewer-body img { display: block; margin: 0 auto 24px; max-width: 1000px; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(0,0,0,.08); }
 .viewer-body img.email-img { max-width: 600px; }
 .viewer-body img.wide-img { max-width: none; width: auto; max-height: 70vh; }
 .viewer-body .wide-scroll { overflow-x: auto; padding-bottom: 10px; }
 .viewer-body .wide-scroll img { margin: 0; }
-.viewer-body .vnote { text-align: center; color: var(--muted-dark); font-size: 13px; margin-top: 8px; }
+.viewer-body .vnote { text-align: center; color: #999; font-size: 13px; margin-top: 8px; }
 body.locked { overflow: hidden; }
 
 /* cta */
@@ -191,10 +176,6 @@ body.locked { overflow: hidden; }
 .pf-cta .btn { margin-top: 34px; }
 
 @media (max-width: 980px) {
-  .pf-hero { padding-top: 104px; }
-  .pf-hero .hero-gradient { display: none; }
-  .pf-grid-hero { grid-template-columns: 1fr; gap: 28px; }
-  .pf-me { justify-self: start; }
   .proj-grid { grid-template-columns: 1fr; }
   .proj.wide .thumb { aspect-ratio: 16 / 10; }
   .email-grid { grid-template-columns: 1fr 1fr; }
@@ -208,8 +189,6 @@ body.locked { overflow: hidden; }
   .social img { height: 180px; }
   .social .drag { display: none; }
   .social .cap { right: 16px; white-space: normal; line-height: 1.3; }
-  .pf-stats { gap: 18px; }
-  .pf-stat b { font-size: 24px; }
   .proj .info { padding: 16px 18px 18px; }
 }
 </style>
@@ -232,41 +211,8 @@ body.locked { overflow: hidden; }
   </div>
 </header>
 
-<!-- HERO -->
-<section class="pf-hero">
-  <div class="hero-gradient" aria-hidden="true">
-    <span class="aurora aurora-1"></span>
-    <span class="aurora aurora-2"></span>
-    <span class="aurora aurora-3"></span>
-    <span class="aurora aurora-4"></span>
-  </div>
-  <div class="container pf-grid-hero">
-    <div>
-      <p class="section-tag" data-anim><span class="dot"></span> Selected work &middot; 2023–2026</p>
-      <h1 class="display pf-title">
-        <span class="line" data-anim><span>Brands, pages</span></span>
-        <span class="line" data-anim><span>and emails</span></span>
-        <span class="line" data-anim><span><em>built to sell.</em></span></span>
-      </h1>
-      <p class="lead pf-sub" data-anim style="--d:260ms">Visual identities, landing pages, DTC email flows and social creatives for coaches, schools, SaaS and consumer brands. Every piece designed from the offer backwards.</p>
-      <div class="pf-stats" data-anim style="--d:360ms">
-        <div class="pf-stat"><b>18</b><span>projects</span></div>
-        <div class="pf-stat"><b>9</b><span>brand identities</span></div>
-        <div class="pf-stat"><b>10</b><span>landing pages</span></div>
-        <div class="pf-stat"><b>22</b><span>DTC emails</span></div>
-      </div>
-    </div>
-    <div class="glass pf-me" data-anim style="--d:420ms">
-      <img src="assets/portfolio/leo.jpg" alt="Leo Menezes" />
-      <div>
-        <strong>Leo Menezes</strong>
-        <span>Art Director &amp; Visual Designer<br/>Founder, Infoproduct Design</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FILTERS -->
+<div class="filters-spacer" aria-hidden="true"></div>
 <div class="filters" id="projects">
   <div class="container" role="group" aria-label="Filter projects">
     <button class="chip on" data-f="all">All <small>18</small></button>
@@ -281,32 +227,32 @@ body.locked { overflow: hidden; }
   <div class="container">
     <div class="proj-grid" id="projGrid">
 
-      <button class="glass proj wide" data-cat="id web" data-anim data-title="Lisix" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="cover-lisix">
+      <button class="glass proj wide" data-cat="id web" data-anim data-title="Lisix" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-lisix-desk.jpg" alt="Lisix website hero" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Lisix</h3><p>Identity, website, product landing page and blog for a public-bidding tech platform.</p></div><span class="yr">2026</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-sub="Brand identity" data-imgs="" data-cover="cover-orayon">
+      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-sub="Brand identity" data-imgs="cover-orayon" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-orayon.jpg" alt="Orayon identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Orayon</h3><p>Glass 3D logotype and gradient system for an AI education brand.</p></div><span class="yr">2025</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id web" data-anim data-title="Chequei" data-sub="Brand identity · Website" data-imgs="board-chequei" data-cover="cover-chequei">
+      <button class="glass proj" data-cat="id web" data-anim data-title="Chequei" data-sub="Brand identity · Website" data-imgs="board-chequei" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-chequei.jpg" alt="Chequei identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Chequei</h3><p>Identity and website for a digital checklist app for restaurants and hotels.</p></div><span class="yr">2026</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id lp" data-anim data-title="Naturals" data-sub="Brand identity · Landing page" data-imgs="board-naturals,board-naturals-lp" data-cover="cover-naturals">
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Naturals" data-sub="Brand identity · Landing page" data-imgs="board-naturals,board-naturals-lp" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-naturals.jpg" alt="Naturals identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Naturals</h3><p>Performance apparel brand: identity, merch and a 60-day program sales page.</p></div><span class="yr">2025</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id" data-anim data-title="Hannover Fondue" data-sub="Brand identity" data-imgs="board-hannover" data-cover="cover-hannover">
+      <button class="glass proj" data-cat="id" data-anim data-title="Hannover Fondue" data-sub="Brand identity" data-imgs="board-hannover" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-hannover.jpg" alt="Hannover Fondue identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Hannover Fondue</h3><p>Heritage identity for the most famous fondue house in São Paulo.</p></div><span class="yr">2024</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id" data-anim data-title="Renexa" data-sub="Brand identity · Packaging" data-imgs="board-renexa" data-cover="cover-renexa">
+      <button class="glass proj" data-cat="id" data-anim data-title="Renexa" data-sub="Brand identity · Packaging" data-imgs="board-renexa" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-renexa.jpg" alt="Renexa identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Renexa</h3><p>Hair care brand: symbol, packaging line and campaign visuals.</p></div><span class="yr">2024</span></div>
       </button>
