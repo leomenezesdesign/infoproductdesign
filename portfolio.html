@@ -65,7 +65,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 /* project grid */
 .pf-section { padding: 48px 0 20px; }
 .pf-section .section-tag { margin-bottom: 14px; }
-.proj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .proj {
   display: block; overflow: hidden; cursor: pointer;
   transition: transform .35s var(--ease), border-color .3s, box-shadow .3s;
@@ -93,12 +93,10 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s var(--ease);
 }
 .proj:hover .open { opacity: 1; transform: translateY(0); }
-.proj .info { padding: 20px 22px 22px; display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
-.proj h3 { font-size: 19px; font-weight: 600; }
-.proj p { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
+.proj .info { padding: 16px 18px 18px; display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.proj h3 { font-size: 17px; font-weight: 600; }
+.proj p { margin-top: 4px; font-size: 13px; color: var(--muted); }
 .proj .yr { font-size: 12px; color: var(--muted-dark); white-space: nowrap; padding-top: 4px; }
-.proj.wide { grid-column: 1 / -1; }
-.proj.wide .thumb { aspect-ratio: 21 / 9; }
 
 /* emails */
 .email-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
@@ -176,8 +174,7 @@ body.locked { overflow: hidden; }
 .pf-cta .btn { margin-top: 34px; }
 
 @media (max-width: 980px) {
-  .proj-grid { grid-template-columns: 1fr; }
-  .proj.wide .thumb { aspect-ratio: 16 / 10; }
+  .proj-grid { grid-template-columns: 1fr 1fr; }
   .email-grid { grid-template-columns: 1fr 1fr; }
   .filters { top: 74px; }
   .viewer-bar .t span { display: none; }
@@ -189,6 +186,7 @@ body.locked { overflow: hidden; }
   .social img { height: 180px; }
   .social .drag { display: none; }
   .social .cap { right: 16px; white-space: normal; line-height: 1.3; }
+  .proj-grid { grid-template-columns: 1fr; }
   .proj .info { padding: 16px 18px 18px; }
 }
 </style>
@@ -227,7 +225,7 @@ body.locked { overflow: hidden; }
   <div class="container">
     <div class="proj-grid" id="projGrid">
 
-      <button class="glass proj wide" data-cat="id web" data-anim data-title="Lisix" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="">
+      <button class="glass proj" data-cat="id web" data-anim data-title="Lisix" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-lisix-desk.jpg" alt="Lisix website hero" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Lisix</h3><p>Identity, website, product landing page and blog for a public-bidding tech platform.</p></div><span class="yr">2026</span></div>
       </button>
