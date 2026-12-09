@@ -235,7 +235,7 @@ body.locked { overflow: hidden; }
         <div class="info"><div><h3>Lisix</h3><p>Identity, website, product landing page and blog for a public-bidding tech platform.</p></div><span class="yr">2026</span></div>
       </button>
 
-      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-page="292:8534" data-node="292:9007" data-sub="Brand identity" data-imgs="cover-orayon" data-cover="">
+      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-page="" data-node="" data-sub="Brand identity" data-imgs="cover-orayon" data-cover="">
         <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-orayon.jpg" alt="Orayon identity" /><span class="open">↗</span></div>
         <div class="info"><div><h3>Orayon</h3><p>Glass 3D logotype and gradient system for an AI education brand.</p></div><span class="yr">2025</span></div>
       </button>
@@ -467,8 +467,8 @@ body.locked { overflow: hidden; }
     var html = '';
     if (it.node) {
       vBody.className = 'viewer-body embed';
-      var fig = 'https://www.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1';
-      vBody.innerHTML = '<div class="vloading"><span>Loading Figma preview…</span></div><iframe src="https://embed.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&hotspot-hints=0&embed-host=infoproductsdesigns" allowfullscreen loading="eager"></iframe>';
+      var fig = 'https://www.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&starting-point-node-id=' + it.node.replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1';
+      vBody.innerHTML = '<div class="vloading"><span>Loading Figma preview…</span></div><iframe src="https://embed.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&starting-point-node-id=' + it.node.replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&hotspot-hints=0&embed-host=infoproductsdesigns" allowfullscreen loading="eager"></iframe>';
       document.getElementById('vOpen').href = fig; document.getElementById('vOpen').style.display = '';
       document.getElementById('vPrev').style.visibility = idx > 0 ? 'visible' : 'hidden';
       document.getElementById('vNext').style.visibility = idx < items.length - 1 ? 'visible' : 'hidden';
