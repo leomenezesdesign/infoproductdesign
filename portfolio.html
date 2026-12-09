@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio — Infoproduct Design</title>
+<meta name="description" content="Brand identities, landing pages, DTC email design and social creatives by Infoproduct Design. Selected work 2023–2026." />
+<meta property="og:title" content="Portfolio — Infoproduct Design" />
+<meta property="og:description" content="Brand identities, landing pages, DTC email design and social creatives. Selected work 2023–2026." />
+<meta property="og:image" content="assets/portfolio/banner.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=v17-16d13e1" />
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '913102285202939');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+/* ===== PORTFOLIO ===== */
+.pf-hero { padding: 150px 0 40px; position: relative; overflow: hidden; }
+.pf-hero .hero-gradient { width: 58%; opacity: .5; }
+.pf-hero .container { position: relative; z-index: 1; }
+.pf-grid-hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: end; }
+.pf-title { font-size: clamp(42px, 5.6vw, 80px); margin-top: 20px; }
+.pf-sub { margin-top: 22px; max-width: 560px; font-size: 18px; }
+.pf-stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 34px; }
+.pf-stat b { display: block; font-size: 30px; font-weight: 600; letter-spacing: -.02em; line-height: 1; }
+.pf-stat span { font-size: 12.5px; color: var(--muted); }
+.pf-me {
+  display: flex; align-items: center; gap: 18px;
+  padding: 18px 22px 18px 18px;
+  justify-self: end;
+}
+.pf-me img { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(130,255,31,.35); }
+.pf-me strong { display: block; font-size: 16px; }
+.pf-me span { font-size: 13px; color: var(--muted); }
+
+/* glass recipe shared with the site cards */
+.glass {
+  background: linear-gradient(165deg, rgba(130,255,31,.04) 0%, rgba(20,26,14,.55) 50%, rgba(13,16,10,.62) 100%);
+  -webkit-backdrop-filter: blur(13px); backdrop-filter: blur(13px);
+  border: 1px solid rgba(130,255,31,.12);
+  border-radius: 22px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), inset 0 -30px 50px -30px rgba(130,255,31,.1), 0 12px 36px rgba(0,0,0,.4);
+}
+
+/* filters */
+.filters {
+  position: sticky; top: 84px; z-index: 40;
+  margin-top: 56px; padding: 12px 0;
+  background: linear-gradient(180deg, rgba(13,13,13,.92) 70%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.filters .container { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.chip {
+  padding: 9px 16px; border-radius: 999px;
+  border: 1px solid var(--card-line); background: rgba(255,255,255,.04);
+  color: var(--text); font-family: inherit; font-size: 13.5px; font-weight: 500;
+  cursor: pointer; transition: all .2s var(--ease);
+}
+.chip:hover { background: rgba(255,255,255,.08); }
+.chip.on { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 600; }
+.chip small { opacity: .6; margin-left: 4px; font-weight: 400; }
+
+/* project grid */
+.pf-section { padding: 48px 0 20px; }
+.pf-section .section-tag { margin-bottom: 14px; }
+.proj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.proj {
+  display: block; overflow: hidden; cursor: pointer;
+  transition: transform .35s var(--ease), border-color .3s, box-shadow .3s;
+  text-align: left; padding: 0; font: inherit; color: inherit;
+}
+.proj:hover { transform: translateY(-5px); border-color: rgba(130,255,31,.3); }
+.proj.hidden { display: none; }
+.proj .thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0a0a0a; }
+.proj .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s var(--ease); }
+.proj:hover .thumb img { transform: scale(1.04); }
+.proj .thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(13,13,13,.55) 100%); }
+.proj .tag {
+  position: absolute; left: 16px; top: 16px; z-index: 2;
+  font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  padding: 6px 10px; border-radius: 999px;
+  background: rgba(13,13,13,.72); border: 1px solid rgba(255,255,255,.12); color: var(--text);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.proj .tag.id { color: var(--accent); }
+.proj .open {
+  position: absolute; right: 16px; bottom: 16px; z-index: 2;
+  width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent); color: var(--ink); font-size: 15px; font-weight: 600;
+  opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s var(--ease);
+}
+.proj:hover .open { opacity: 1; transform: translateY(0); }
+.proj .info { padding: 20px 22px 22px; display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.proj h3 { font-size: 19px; font-weight: 600; }
+.proj p { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
+.proj .yr { font-size: 12px; color: var(--muted-dark); white-space: nowrap; padding-top: 4px; }
+.proj.wide { grid-column: 1 / -1; }
+.proj.wide .thumb { aspect-ratio: 21 / 9; }
+
+/* emails */
+.email-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.email {
+  display: block; overflow: hidden; cursor: pointer; padding: 0; font: inherit; color: inherit; text-align: left;
+  transition: transform .35s var(--ease), border-color .3s;
+}
+.email:hover { transform: translateY(-5px); border-color: rgba(130,255,31,.3); }
+.email .shot { aspect-ratio: 3 / 4; overflow: hidden; background: #fff; position: relative; }
+.email .shot img { width: 100%; height: auto; display: block; }
+.email .shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.85) 100%); }
+.email .info { padding: 14px 16px 16px; }
+.email h4 { font-size: 14px; font-weight: 600; }
+.email span { font-size: 12px; color: var(--muted); }
+.email.hidden { display: none; }
+.show-more { margin-top: 24px; display: flex; justify-content: center; }
+
+/* social carousels */
+.social-stack { display: flex; flex-direction: column; gap: 18px; }
+.social {
+  overflow: hidden; position: relative; cursor: pointer; padding: 0; font: inherit; color: inherit; text-align: left;
+}
+.social .strip-wrap { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.social .strip-wrap::-webkit-scrollbar { display: none; }
+.social img { height: 240px; width: auto; display: block; max-width: none; }
+.social .cap {
+  position: absolute; left: 16px; bottom: 14px;
+  font-size: 12.5px; padding: 7px 12px; border-radius: 999px;
+  background: rgba(13,13,13,.72); border: 1px solid rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.social .cap b { color: var(--accent); }
+.social .drag { position: absolute; right: 16px; bottom: 14px; font-size: 12px; color: var(--muted); padding: 7px 12px; border-radius: 999px; background: rgba(13,13,13,.6); }
+
+/* viewer */
+.viewer {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(8,8,8,.92);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  display: none; flex-direction: column;
+}
+.viewer.show { display: flex; }
+.viewer-bar {
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  background: rgba(13,13,13,.6);
+}
+.viewer-bar .t { font-size: 15px; font-weight: 600; }
+.viewer-bar .t span { color: var(--muted); font-weight: 400; margin-left: 10px; font-size: 13px; }
+.viewer-bar .acts { display: flex; gap: 8px; }
+.vbtn {
+  padding: 9px 14px; border-radius: 999px;
+  border: 1px solid var(--card-line); background: rgba(255,255,255,.05); color: var(--text);
+  font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  transition: all .2s;
+}
+.vbtn:hover { background: rgba(255,255,255,.1); border-color: var(--accent); color: var(--accent); }
+.vbtn.x { width: 38px; padding: 0; display: grid; place-items: center; font-size: 18px; }
+.viewer-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 28px 20px 60px; }
+.viewer-body img { display: block; margin: 0 auto 24px; max-width: 1000px; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); }
+.viewer-body img.email-img { max-width: 600px; }
+.viewer-body img.wide-img { max-width: none; width: auto; max-height: 70vh; }
+.viewer-body .wide-scroll { overflow-x: auto; padding-bottom: 10px; }
+.viewer-body .wide-scroll img { margin: 0; }
+.viewer-body .vnote { text-align: center; color: var(--muted-dark); font-size: 13px; margin-top: 8px; }
+body.locked { overflow: hidden; }
+
+/* cta */
+.pf-cta { text-align: center; padding: 100px 0 110px; position: relative; overflow: hidden; }
+.pf-cta > .container { position: relative; z-index: 1; }
+.pf-cta .big-heading { font-size: clamp(40px, 6vw, 84px); }
+.pf-cta .lead { margin: 20px auto 0; text-align: center; }
+.pf-cta .btn { margin-top: 34px; }
+
+@media (max-width: 980px) {
+  .pf-hero { padding-top: 104px; }
+  .pf-hero .hero-gradient { display: none; }
+  .pf-grid-hero { grid-template-columns: 1fr; gap: 28px; }
+  .pf-me { justify-self: start; }
+  .proj-grid { grid-template-columns: 1fr; }
+  .proj.wide .thumb { aspect-ratio: 16 / 10; }
+  .email-grid { grid-template-columns: 1fr 1fr; }
+  .filters { top: 74px; }
+  .viewer-bar .t span { display: none; }
+}
+@media (max-width: 560px) {
+  .email-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .email .info { padding: 10px 12px 12px; }
+  .email h4 { font-size: 12.5px; }
+  .social img { height: 180px; }
+  .social .drag { display: none; }
+  .social .cap { right: 16px; white-space: normal; line-height: 1.3; }
+  .pf-stats { gap: 18px; }
+  .pf-stat b { font-size: 24px; }
+  .proj .info { padding: 16px 18px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#emails">Email design</a>
+      <a href="#social">Social</a>
+    </nav>
+    <a href="/#contact" class="btn btn-light">Contact me</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pf-hero">
+  <div class="hero-gradient" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+    <span class="aurora aurora-4"></span>
+  </div>
+  <div class="container pf-grid-hero">
+    <div>
+      <p class="section-tag" data-anim><span class="dot"></span> Selected work &middot; 2023–2026</p>
+      <h1 class="display pf-title">
+        <span class="line" data-anim><span>Brands, pages</span></span>
+        <span class="line" data-anim><span>and emails</span></span>
+        <span class="line" data-anim><span><em>built to sell.</em></span></span>
+      </h1>
+      <p class="lead pf-sub" data-anim style="--d:260ms">Visual identities, landing pages, DTC email flows and social creatives for coaches, schools, SaaS and consumer brands. Every piece designed from the offer backwards.</p>
+      <div class="pf-stats" data-anim style="--d:360ms">
+        <div class="pf-stat"><b>18</b><span>projects</span></div>
+        <div class="pf-stat"><b>9</b><span>brand identities</span></div>
+        <div class="pf-stat"><b>10</b><span>landing pages</span></div>
+        <div class="pf-stat"><b>22</b><span>DTC emails</span></div>
+      </div>
+    </div>
+    <div class="glass pf-me" data-anim style="--d:420ms">
+      <img src="assets/portfolio/leo.jpg" alt="Leo Menezes" />
+      <div>
+        <strong>Leo Menezes</strong>
+        <span>Art Director &amp; Visual Designer<br/>Founder, Infoproduct Design</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<div class="filters" id="projects">
+  <div class="container" role="group" aria-label="Filter projects">
+    <button class="chip on" data-f="all">All <small>18</small></button>
+    <button class="chip" data-f="id">Brand identity <small>9</small></button>
+    <button class="chip" data-f="lp">Landing page <small>10</small></button>
+    <button class="chip" data-f="web">Website <small>3</small></button>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section class="pf-section">
+  <div class="container">
+    <div class="proj-grid" id="projGrid">
+
+      <button class="glass proj wide" data-cat="id web" data-anim data-title="Lisix" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="cover-lisix">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-lisix-desk.jpg" alt="Lisix website hero" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Lisix</h3><p>Identity, website, product landing page and blog for a public-bidding tech platform.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-sub="Brand identity" data-imgs="" data-cover="cover-orayon">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-orayon.jpg" alt="Orayon identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Orayon</h3><p>Glass 3D logotype and gradient system for an AI education brand.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id web" data-anim data-title="Chequei" data-sub="Brand identity · Website" data-imgs="board-chequei" data-cover="cover-chequei">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-chequei.jpg" alt="Chequei identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Chequei</h3><p>Identity and website for a digital checklist app for restaurants and hotels.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Naturals" data-sub="Brand identity · Landing page" data-imgs="board-naturals,board-naturals-lp" data-cover="cover-naturals">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-naturals.jpg" alt="Naturals identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Naturals</h3><p>Performance apparel brand: identity, merch and a 60-day program sales page.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Hannover Fondue" data-sub="Brand identity" data-imgs="board-hannover" data-cover="cover-hannover">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-hannover.jpg" alt="Hannover Fondue identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hannover Fondue</h3><p>Heritage identity for the most famous fondue house in São Paulo.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Renexa" data-sub="Brand identity · Packaging" data-imgs="board-renexa" data-cover="cover-renexa">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-renexa.jpg" alt="Renexa identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Renexa</h3><p>Hair care brand: symbol, packaging line and campaign visuals.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Hickok Tools" data-sub="Brand identity · Rebrand" data-imgs="board-hickok" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-hickok.jpg" alt="Hickok Tools identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hickok Tools</h3><p>Rebrand of a 1928 American tool maker: monogram, slab serif system, Hickok Blue.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="AI2B Business School" data-sub="Brand identity · Social" data-imgs="board-ai2b" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-ai2b.jpg" alt="AI2B identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>AI2B Business School</h3><p>Identity for an AI business school: asterisk mark, Degular type, static posts.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Bruno Aranda" data-sub="Personal brand identity" data-imgs="board-bruno" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-bruno.jpg" alt="Bruno Aranda identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Bruno Aranda</h3><p>Personal brand for a business consultant: monogram, gold and black, stationery.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Faculdade Digital" data-sub="Brand identity · Landing page" data-imgs="board-digitalschool-id,board-digitalschool-lp" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-digitalschool-id.jpg" alt="Faculdade Digital identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Faculdade Digital</h3><p>Crest-based identity and a long-form sales page for an online school.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id web" data-anim data-title="Amazon Guardian" data-sub="Brand identity · Website · App" data-imgs="board-amazon" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-amazon.jpg" alt="Amazon Guardian identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Amazon Guardian</h3><p>Identity, website and app concept for a rainforest protection initiative.</p></div><span class="yr">2023</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Carol Cantelli" data-sub="Brand identity · Landing page" data-imgs="board-carol" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-carol.jpg" alt="Carol Cantelli identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Carol Cantelli</h3><p>Launch identity for a community: custom lettering, gradients, social and page.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Arenna" data-sub="Landing page · Event" data-imgs="board-arenna" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-arenna.jpg" alt="Arenna landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Arenna</h3><p>Sales page for a 3-day in-person transformation event.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Mentoring League Society" data-sub="Landing page · Community" data-imgs="board-mentoring" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-mentoring.jpg" alt="Mentoring League Society landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Mentoring League Society</h3><p>Dark editorial page for an invite-only business mentoring league.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Salto para o Dólar" data-sub="Landing page · Workshop" data-imgs="board-salto-lp" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-salto-lp.jpg" alt="Salto landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Salto para o Dólar</h3><p>Light, illustrated sales page for a live workshop on freelancing in USD.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Pivot" data-sub="Landing page · Program" data-imgs="board-salto-pivot" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-salto-pivot.jpg" alt="Pivot landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Pivot</h3><p>Sales page for a program that takes designers from profile to first $2k contract.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp web" data-anim data-title="Hey!Mu" data-sub="E-commerce landing page" data-imgs="board-heymu" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-heymu.jpg" alt="Hey!Mu landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hey!Mu</h3><p>Playful DTC product page for a low-calorie dulce de leche.</p></div><span class="yr">2023</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Max Licitações" data-sub="Landing page · SaaS" data-imgs="board-lisix-lpmax" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-lisix-lpmax.jpg" alt="Max landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Max Licitações</h3><p>Demo-request page for a data intelligence product, with device mockups and FAQ.</p></div><span class="yr">2026</span></div>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- EMAILS -->
+<section class="pf-section" id="emails" style="padding-top:80px">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> Email design &middot; DTC</p>
+    <h2 class="display big-heading" style="margin-top:12px">
+      <span class="line" data-anim><span>Flows and campaigns</span></span>
+      <span class="line" data-anim><span>that <em>get opened.</em></span></span>
+    </h2>
+    <p class="lead" data-anim style="--d:200ms;margin-top:18px">Welcome series, abandonment flows, launches and brand stories for Hickok Tools, its family brands and Formless Beauty. Built for Klaviyo, 600px wide.</p>
+
+    <div class="email-grid" id="emailGrid" style="margin-top:40px">
+      <button class="glass email" data-anim data-img="email-hickok-discount" data-title="Welcome · Discount code" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-discount.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Discount code</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-welcome" data-title="Welcome to Hickok Tools" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-welcome.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Rebrand announcement</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-hp1" data-title="HP-1 Launch Kickoff" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-hp1.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Kickoff</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-teaser" data-title="HP-1 Launch Preview" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-teaser.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Preview</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-story" data-title="Brand Story" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-story.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Brand Story · Since 1928</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-hp1-pro" data-title="HP-1 Follow Up" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-hp1-pro.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Follow Up</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-loppers" data-title="Lopper Features" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-loppers.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Lopper Features · 70 ksi</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-cart" data-title="Checkout Abandonment" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-cart.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Checkout Abandonment</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-cart2" data-title="Checkout Abandonment · Standard" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-cart2.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Checkout Abandonment · Standard</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-girdle" data-title="Seasonal Education · Girdling" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-girdle.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Seasonal Education · Girdling</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-balance" data-title="Technical Education · Maintenance" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-balance.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Technical Education · Maintenance</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-vaca" data-title="Welcome · Vaca Shears" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-vaca.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Vaca Shears</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-wellswade" data-title="Welcome · Wells & Wade" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-wellswade.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Wells &amp; Wade</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-fanno" data-title="Welcome · Fanno Saws" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-fanno.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Fanno Saws</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-ars" data-title="Welcome · ARS" data-sub="Hickok partner brand"><div class="shot"><img src="assets/portfolio/email-ars.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · ARS</h4><span>Hickok partner brand</span></div></button>
+      <button class="glass email hidden" data-img="email-formless" data-title="Pop-up event · Nashville" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Pop-up event · Nashville</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-story" data-title="Founder Story" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-story.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Founder Story</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-serum" data-title="Hyaluronic Serum" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-serum.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Hyaluronic Serum</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-rhythm" data-title="Everyday Rhythm · Routine" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-rhythm.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Everyday Rhythm · Routine</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-accessories" data-title="Makeup Accessories" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-accessories.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Makeup Accessories</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-retail" data-title="Cart Reminder · Retail Therapy" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-retail.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Cart Reminder · Retail Therapy</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-fall" data-title="Dewy Duo · Fall Transition" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-fall.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Dewy Duo · Fall Transition</h4><span>Formless Beauty</span></div></button>
+    </div>
+    <div class="show-more"><button class="btn btn-ghost" id="moreEmails">Show all 22 emails</button></div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="pf-section" id="social" style="padding-top:80px">
+  <div class="container">
+    <p class="section-tag" data-anim><span class="dot"></span> Social &middot; Carousels &amp; static posts</p>
+    <h2 class="display big-heading" style="margin-top:12px">
+      <span class="line" data-anim><span>Case carousels</span></span>
+      <span class="line" data-anim><span>for <em>Instagram.</em></span></span>
+    </h2>
+    <p class="lead" data-anim style="--d:200ms;margin-top:18px">Each project turned into a 10-slide carousel. Drag sideways to read them.</p>
+
+    <div class="social-stack" style="margin-top:40px">
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-bave.jpg" alt="BAVE landing page carousel" loading="lazy" /></div><span class="cap"><b>BAVE</b> · Landing page for a Russell Brunson event</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-naturals.jpg" alt="Naturals carousel" loading="lazy" /></div><span class="cap"><b>Naturals</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-ai2b.jpg" alt="AI2B carousel" loading="lazy" /></div><span class="cap"><b>AI2B</b> · Visual identity &amp; static posts</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-vumpe.jpg" alt="Vumpe carousel" loading="lazy" /></div><span class="cap"><b>Vumpe</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-medmaster.jpg" alt="MedMaster Plan carousel" loading="lazy" /></div><span class="cap"><b>MedMaster Plan</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-digitalschool.jpg" alt="Faculdade Digital carousel" loading="lazy" /></div><span class="cap"><b>Faculdade Digital</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="pf-cta">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="section-tag center" data-anim><span class="dot"></span> Let's work</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>Your offer deserves</span></span>
+      <span class="line" data-anim><span>design <em>that converts.</em></span></span>
+    </h2>
+    <p class="lead" data-anim style="--d:200ms">One free call. A complete diagnosis of your funnel, brand and pages. A clear plan to move forward.</p>
+    <a href="/#contact" class="btn btn-accent" data-anim style="--d:300ms">Book a free demo call <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+</section>
+
+<!-- VIEWER -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Project viewer">
+  <div class="viewer-bar">
+    <div class="t" id="vTitle"></div>
+    <div class="acts">
+      <button class="vbtn" id="vPrev">← Prev</button>
+      <button class="vbtn" id="vNext">Next →</button>
+      <button class="vbtn x" id="vClose" aria-label="Close">×</button>
+    </div>
+  </div>
+  <div class="viewer-body" id="vBody"></div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="/" class="logo">
+      <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
+    </a>
+    <div class="copyright">
+      <strong>Copyright</strong>
+      <span>© Infoproduct Design and Development, 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=v17-16d13e1"></script>
+<script>
+(function () {
+  'use strict';
+  var A = 'assets/portfolio/';
+
+  /* stagger reveal for the grids */
+  ['#projGrid', '#emailGrid', '.social-stack'].forEach(function (sel) {
+    var p = document.querySelector(sel); if (!p) return;
+    Array.prototype.forEach.call(p.children, function (c, i) { if (c.hasAttribute('data-anim')) c.style.setProperty('--d', (i * 60) + 'ms'); });
+  });
+
+  /* filters */
+  var chips = document.querySelectorAll('.chip');
+  var projs = Array.prototype.slice.call(document.querySelectorAll('.proj'));
+  chips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('on'); }); ch.classList.add('on');
+      var f = ch.getAttribute('data-f');
+      projs.forEach(function (p) {
+        var show = f === 'all' || (p.getAttribute('data-cat') || '').split(' ').indexOf(f) !== -1;
+        p.classList.toggle('hidden', !show);
+        if (show) p.classList.add('in');
+      });
+    });
+  });
+
+  /* show more emails */
+  var more = document.getElementById('moreEmails');
+  if (more) more.addEventListener('click', function () {
+    document.querySelectorAll('.email.hidden').forEach(function (e) { e.classList.remove('hidden'); e.classList.add('in'); });
+    more.parentNode.style.display = 'none';
+  });
+
+  /* viewer */
+  var viewer = document.getElementById('viewer'), vBody = document.getElementById('vBody'), vTitle = document.getElementById('vTitle');
+  var items = [], idx = 0;
+  function render() {
+    var it = items[idx]; if (!it) return;
+    vTitle.innerHTML = it.title + (it.sub ? '<span>' + it.sub + '</span>' : '');
+    var html = '';
+    if (it.cover) html += '<img src="' + A + it.cover + '.jpg" alt="" style="max-width:540px">';
+    it.imgs.forEach(function (n) {
+      if (n.indexOf('email-') === 0) html += '<img class="email-img" src="' + A + n + '.jpg" alt="">';
+      else html += '<img src="' + A + n + '.jpg" alt="">';
+    });
+    html += '<p class="vnote">' + (idx + 1) + ' / ' + items.length + ' &middot; Press Esc to close</p>';
+    vBody.innerHTML = html; vBody.scrollTop = 0;
+    document.getElementById('vPrev').style.visibility = idx > 0 ? 'visible' : 'hidden';
+    document.getElementById('vNext').style.visibility = idx < items.length - 1 ? 'visible' : 'hidden';
+  }
+  function open(list, i) { items = list; idx = i; render(); viewer.classList.add('show'); document.body.classList.add('locked'); }
+  function close() { viewer.classList.remove('show'); document.body.classList.remove('locked'); vBody.innerHTML = ''; }
+  document.getElementById('vClose').addEventListener('click', close);
+  document.getElementById('vPrev').addEventListener('click', function () { if (idx > 0) { idx--; render(); } });
+  document.getElementById('vNext').addEventListener('click', function () { if (idx < items.length - 1) { idx++; render(); } });
+  viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target === vBody) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!viewer.classList.contains('show')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight' && idx < items.length - 1) { idx++; render(); }
+    if (e.key === 'ArrowLeft' && idx > 0) { idx--; render(); }
+  });
+
+  function projList() {
+    return projs.filter(function (p) { return !p.classList.contains('hidden'); }).map(function (p) {
+      return { title: p.getAttribute('data-title'), sub: p.getAttribute('data-sub'), cover: p.getAttribute('data-cover') || '', imgs: (p.getAttribute('data-imgs') || '').split(',').filter(Boolean) };
+    });
+  }
+  projs.forEach(function (p) { p.addEventListener('click', function () { var l = projList(); open(l, l.findIndex(function (x) { return x.title === p.getAttribute('data-title'); })); }); });
+
+  var emails = Array.prototype.slice.call(document.querySelectorAll('.email'));
+  emails.forEach(function (el, i) {
+    el.addEventListener('click', function () {
+      var vis = emails.filter(function (e) { return !e.classList.contains('hidden'); });
+      var list = vis.map(function (e) { return { title: e.getAttribute('data-title'), sub: e.getAttribute('data-sub'), cover: '', imgs: [e.getAttribute('data-img')] }; });
+      open(list, vis.indexOf(el));
+    });
+  });
+
+  /* carousels: open full strip too */
+  document.querySelectorAll('.social').forEach(function (s) {
+    var img = s.querySelector('img');
+    s.querySelector('.cap').addEventListener('click', function () {
+      open([{ title: s.querySelector('.cap').textContent, sub: '', cover: '', imgs: [] }], 0);
+      vBody.innerHTML = '<div class="wide-scroll"><img class="wide-img" src="' + img.src + '" alt=""></div><p class="vnote">Scroll sideways &middot; Press Esc to close</p>';
+    });
+  });
+})();
+</script>
+</body>
+</html>
