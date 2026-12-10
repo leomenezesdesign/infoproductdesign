@@ -388,3 +388,16 @@ Outputs in `ads/out/` (sources in `ads/v2/`, rendered with Playwright + ffmpeg):
 
 Re-render: `node ads/v2/shot.js <html> <out.png> 1080 1920 [1=transparent]` for stills/overlays; `node ads/v2/capture.js ads/v2/carousel-ives.html <dir> 1080 1920 15` then ffmpeg `-framerate 30 -i <dir>/f%04d.png`.
 Note: the Burnett reference uses real behind-the-scenes footage. When you have a real shoot at a shop, swap the b-roll loop for that: it is the strongest version.
+
+---
+
+## v3 — Reference promise + city versions
+
+Promise changed to match the reference ads exactly (no Google reviews, no Google Ads):
+- **Burnett-style:** "What [CITY] DETAILERS get / From our $1,500/mo Marketing Package / ✅ Content Creation & Script Writing ✅ 3 Videos Posted Per Week ✅ Posting on IG, TT, FB and YT ✅ Website Built to Book the Job ✅ Meta Ads (IG & FB) for Ceramic & PPF Jobs / 👇 Click learn more to get started 👇". No quarterly video session.
+- **Ives-style:** label "PREMIUM DETAILING SHOPS IN [CITY]" / "We Produce Your Social Media Content / for 2 Weeks, Completely Free / If you like it, you become a client and start paying. Website and Instagram ads for ceramic & PPF included." / "Click to Learn More". Phone chips: Reel / Short / TikTok.
+
+Cities (10): Houston, Dallas, Austin, San Diego, Los Angeles, Miami, Orlando, Tampa, Las Vegas, Phoenix. Picked from installer-directory density (Houston, San Diego, Orlando, Austin recur across directories) plus the obvious luxury-car, hot-climate metros. No real per-city search volume was available; confirm with Keyword Planner before spending.
+
+Outputs: `ads/out/cities/` (40 files, not committed: 264 MB) and `ads/out/detailing-ads-cities.zip`. Naming: `burnett-<city>-1080x1920.mp4`, `burnett-<city>-1080x1350.mp4`, `ives-<city>-1080x1920.mp4`, `ives-<city>-1080x1350.mp4`.
+Regenerate: bases are `ads/v2/base-burnett-<H>.mp4` (b-roll loop) and `ads/v2/base-ives-<H>.mp4` (carousel without label); per city render `overlay-burnett.html?city=X` / `label-ives.html?city=X` with shot.js (transparent) and overlay with ffmpeg. Any city works, including ones not in the list.

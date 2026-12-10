@@ -7,24 +7,26 @@
 html,body{width:1080px;height:var(--H,1920px);background:transparent;font-family:Inter,"Noto Color Emoji",sans-serif}
 .wrap{position:absolute;left:0;right:0;top:50%;transform:translateY(-54%);display:flex;flex-direction:column;align-items:center;gap:22px}
 .emoji{font-size:92px;line-height:1;margin-bottom:-6px}
-.pill{background:#0a0a0a;color:#fff;font-weight:800;border-radius:22px;padding:14px 34px;text-align:center;line-height:1.15;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.pill.h{font-size:66px;letter-spacing:-1px;white-space:nowrap}
+.pill{background:#0a0a0a;color:#fff;font-weight:800;border-radius:22px;padding:14px 34px;text-align:center;line-height:1.15;box-shadow:0 8px 30px rgba(0,0,0,.35);white-space:nowrap}
+.pill.h{font-size:66px;letter-spacing:-1px}
 .pill.h b{color:#82FF1F}
-.pill.s{font-size:44px;font-weight:700;white-space:nowrap}
+.pill.s{font-size:44px;font-weight:700}
 .box{background:#fff;border-radius:22px;padding:28px 36px;width:880px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 .box div{font-size:42px;font-weight:600;color:#111;line-height:1.5;white-space:nowrap}
 .btn{background:#2ea043;color:#fff;font-size:40px;font-weight:700;border-radius:14px;padding:22px 40px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 </style></head><body>
 <div class="wrap">
   <div class="emoji">🏎️✨</div>
-  <div class="pill h">What <b>PREMIUM DETAILERS</b> get</div>
-  <div class="pill s">From our Detailing Growth System</div>
+  <div class="pill h">What <b id="who">PREMIUM DETAILERS</b> get</div>
+  <div class="pill s">From our $1,500/mo Marketing Package</div>
   <div class="box">
-    <div>✅ Paid ads for ceramic &amp; PPF jobs</div>
-    <div>✅ Website built to book the job</div>
-    <div>✅ Content from the work you already do</div>
-    <div>✅ Google reviews on autopilot</div>
+    <div>✅ Content Creation &amp; Script Writing</div>
+    <div>✅ 3 Videos Posted Per Week</div>
+    <div>✅ Posting on IG, TT, FB and YT</div>
+    <div>✅ Website Built to Book the Job</div>
+    <div>✅ Meta Ads (IG &amp; FB) for Ceramic &amp; PPF Jobs</div>
   </div>
-  <div class="btn">👇 Click learn more to book your free call 👇</div>
+  <div class="btn">👇 Click learn more to get started 👇</div>
 </div>
+<script>const c=new URLSearchParams(location.search).get('city');if(c)document.getElementById('who').textContent=c.toUpperCase()+' DETAILERS';</script>
 </body></html>

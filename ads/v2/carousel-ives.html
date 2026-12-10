@@ -18,7 +18,7 @@ html,body{width:1080px;height:var(--H,1920px);background:#F4EFE6;font-family:Int
 .dots i{width:12px;height:12px;border-radius:50%;background:#C9C2B4;display:block}
 .dots i.on{background:#2b2b2b}
 .copy{position:absolute;top:990px;left:0;right:0;text-align:center}
-.h1{font-size:54px;font-weight:800;color:#141414;letter-spacing:-1px;line-height:1.15}
+.h1{font-size:50px;font-weight:800;color:#141414;letter-spacing:-1px;line-height:1.15}
 .h2{display:inline-block;margin-top:14px;font-size:54px;font-weight:800;color:#8C7A3E;letter-spacing:-1px;line-height:1.15;padding:4px 18px;position:relative}
 .h2:before,.h2:after{content:"";position:absolute;top:0;bottom:0;width:3px;background:#8C7A3E}
 .h2:before{left:0}.h2:after{right:0}
@@ -27,23 +27,23 @@ html,body{width:1080px;height:var(--H,1920px);background:#F4EFE6;font-family:Int
 .btn{display:inline-block;margin-top:56px;background:#141414;color:#fff;font-size:40px;font-weight:700;padding:26px 60px;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
 </style></head><body>
 <div class="stage">
-  <div class="label">PREMIUM DETAILING SHOPS IN THE US</div>
+  <div class="label" style="visibility:hidden">PREMIUM DETAILING SHOPS IN THE US</div>
   <div class="car" id="car"></div>
   <div class="dots" id="dots"></div>
   <div class="copy">
-    <div class="h1">We Show You Your City's<br>Ceramic &amp; PPF Demand</div><br>
-    <div class="h2">on a 30-min Call, Completely Free</div>
-    <div class="sub">If you like what you see, we build the whole system:<br>ads, website, content and reviews.</div><br>
+    <div class="h1">We Produce Your Social Media Content</div><br>
+    <div class="h2">for 2 Weeks, Completely Free</div>
+    <div class="sub">If you like it, you become a client and start paying.<br>Website and Instagram ads for ceramic &amp; PPF included.</div><br>
     <div class="btn">Click to Learn More</div>
   </div>
 </div>
 <script>
 const SL=[
- {dir:'04-ppf-squeegee',chip:'Content',cap:'Full-front PPF install'},
- {dir:'02-coating-closeup',chip:'Ads',cap:'Ceramic coating offer'},
- {dir:'01-porsche-pushin',chip:'Website',cap:'From search to booking'},
- {dir:'03-water-beading',chip:'Reviews',cap:'Every client asked'},
- {dir:'06-shop-wide',chip:'Content',cap:'Your shop, buyer\'s view'}];
+ {dir:'04-ppf-squeegee',chip:'Reel',cap:'Full-front PPF install'},
+ {dir:'02-coating-closeup',chip:'Reel',cap:'Ceramic coating'},
+ {dir:'01-porsche-pushin',chip:'Short',cap:'Porsche 911, fully protected'},
+ {dir:'03-water-beading',chip:'TikTok',cap:'Water beading after ceramic'},
+ {dir:'06-shop-wide',chip:'Reel',cap:'Inside the shop'}];
 const N=SL.length, STEP=380+40, HOLD=2.4, MOVE=0.6, FPS=30;
 const car=document.getElementById('car'), dots=document.getElementById('dots');
 const els=SL.map((s,i)=>{const d=document.createElement('div');d.className='ph';
