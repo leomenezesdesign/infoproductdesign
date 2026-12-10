@@ -60,8 +60,9 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 }
 .lp-hero .container { position: relative; z-index: 1; }
 .fan {
-  position: relative; height: 620px; margin: 10px auto 0; max-width: 1180px;
+  position: relative; height: 640px; margin: 10px auto 0;
 }
+.lp-hero { overflow: hidden; }
 .fan .card {
   position: absolute; top: 0; left: 50%;
   width: 300px; aspect-ratio: 9 / 16;
@@ -74,13 +75,13 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   transition: transform .5s var(--ease);
 }
 .fan .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(13,13,13,.45) 100%); }
-.fan .card:nth-child(1) { --x: -450px; --y: 118px; --r: -12deg; --s: .9;  z-index: 1; }
-.fan .card:nth-child(2) { --x: -255px; --y: 58px;  --r: -6deg;  --s: .95; z-index: 2; }
+.fan .card:nth-child(1) { --x: -520px; --y: 150px; --r: -12deg; --s: .9;  z-index: 1; }
+.fan .card:nth-child(2) { --x: -262px; --y: 62px;  --r: -6deg;  --s: .96; z-index: 2; }
 .fan .card:nth-child(3) { --x: 0px;    --y: 0px;   --r: 0deg;   --s: 1;   z-index: 3; }
-.fan .card:nth-child(4) { --x: 255px;  --y: 58px;  --r: 6deg;   --s: .95; z-index: 2; }
-.fan .card:nth-child(5) { --x: 450px;  --y: 118px; --r: 12deg;  --s: .9;  z-index: 1; }
-.fan:hover .card:nth-child(1) { --r: -14deg; --x: -465px; }
-.fan:hover .card:nth-child(5) { --r: 14deg;  --x: 465px; }
+.fan .card:nth-child(4) { --x: 262px;  --y: 62px;  --r: 6deg;   --s: .96; z-index: 2; }
+.fan .card:nth-child(5) { --x: 520px;  --y: 150px; --r: 12deg;  --s: .9;  z-index: 1; }
+.fan:hover .card:nth-child(1) { --r: -14deg; --x: -535px; }
+.fan:hover .card:nth-child(5) { --r: 14deg;  --x: 535px; }
 .fan .play {
   position: absolute; left: 50%; top: 50%; z-index: 2;
   width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%;
@@ -359,16 +360,23 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .steps { grid-template-columns: 1fr 1fr; }
   .car-btn.prev { left: -8px; } .car-btn.next { right: -8px; }
 }
+@media (max-width: 1300px) {
+  .fan { height: 560px; }
+  .fan .card { width: 250px; }
+  .fan .card:nth-child(1) { --x: -430px; --y: 120px; }
+  .fan .card:nth-child(2) { --x: -218px; --y: 50px; }
+  .fan .card:nth-child(4) { --x: 218px;  --y: 50px; }
+  .fan .card:nth-child(5) { --x: 430px;  --y: 120px; }
+}
 @media (max-width: 980px) {
   .lp-hero { padding-top: 96px; }
   .lp-hero .hero-gradient { display: none; }
-  .fan { height: 290px; }
-  .fan .card { width: 128px; border-radius: 14px; }
-  .fan .card:nth-child(1) { --x: -142px; --y: 52px; --r: -14deg; }
-  .fan .card:nth-child(2) { --x: -80px;  --y: 26px; --r: -7deg; }
-  .fan .card:nth-child(4) { --x: 80px;   --y: 26px; --r: 7deg; }
-  .fan .card:nth-child(5) { --x: 142px;  --y: 52px; --r: 14deg; }
-  .lp-hero { overflow: hidden; }
+  .fan { height: 270px; }
+  .fan .card { width: 112px; border-radius: 14px; }
+  .fan .card:nth-child(1) { --x: -190px; --y: 54px; --r: -12deg; }
+  .fan .card:nth-child(2) { --x: -97px;  --y: 24px; --r: -6deg; }
+  .fan .card:nth-child(4) { --x: 97px;   --y: 24px; --r: 6deg; }
+  .fan .card:nth-child(5) { --x: 190px;  --y: 54px; --r: 12deg; }
   .display .line, .display .line > span, .hero-title .line, .hero-title .line > span { display: inline; }
   .display .line + .line::before, .hero-title .line + .line::before { content: " "; }
   .display, .hero-title { text-wrap: balance; line-height: 1.12; }
