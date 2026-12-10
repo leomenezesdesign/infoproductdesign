@@ -358,3 +358,14 @@ B-roll to generate (9:16, 5s each, dark premium shop, black car, green LED strip
 Extras for M2: phone-ad (hand holding a phone scrolling an Instagram feed), laptop-website (generic business website on a laptop), phone-likes (Instagram post with likes). These three can be stock (Magnific stock_search) instead of generated.
 
 Edit: cards in Manrope, white on dark, green accent for ✅ and the CTA. Export 9:16 (Reels/Stories) and 4:5 (feed).
+
+---
+
+## Produced (v1)
+
+B-roll: `ads/broll/` (6 clips, Magnific Seedance 2.0 Mini, 9:16, 720p, 5s each).
+Builder: `ads/tools/build_ad.py` + `m1.json` / `m2.json` (ffmpeg, Inter ExtraBold, green #82FF1F, 0.3s dissolves). Re-render: `python3 ads/tools/build_ad.py ads/tools/m1.json ads/out/M1-ives-9x16.mp4 1080x1920`.
+Outputs in `ads/out/`:
+- M1-ives-9x16.mp4 (19.5s, Reels/Stories) and M1-ives-4x5.mp4 (feed)
+- M2-burnett-9x16.mp4 (32.8s) and M2-burnett-4x5.mp4
+Known v1 notes: the PPF clip shows an AI-invented logo on the detailer's shirt (regenerate or crop before launch); the 3 "negative" cards in M2 reuse detailing b-roll instead of phone/laptop stock; no music yet.
