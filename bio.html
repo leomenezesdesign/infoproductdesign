@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Leo Menezes · Infoproduct Design</title>
+<meta name="description" content="Leo Menezes, designer. Social media para estéticas automotivas premium, landing pages e design para infoprodutos. Fale no WhatsApp." />
+<meta property="og:title" content="Leo Menezes · Infoproduct Design" />
+<meta property="og:description" content="Social media para estéticas automotivas premium, landing pages e design para infoprodutos." />
+<meta property="og:image" content="assets/detailing/leo-portrait.jpg" />
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '913102285202939');
+fbq('track', 'PageView');
+</script>
+<style>
+:root {
+  --bg: #0b0b0b; --card: #121212; --card-2: #161616; --line: rgba(255,255,255,.08); --line-2: rgba(255,255,255,.14);
+  --text: #f4f4f1; --muted: #a3a79d; --accent: #82FF1F; --ink: #0d0d0d;
+  --ease: cubic-bezier(.2,.8,.2,1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--text); font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: antialiased; min-height: 100vh; position: relative; overflow-x: hidden; }
+body::before { content: ""; position: fixed; inset: 0; background: radial-gradient(60% 40% at 50% 0%, rgba(130,255,31,.14), transparent 70%); pointer-events: none; }
+body::after { content: ""; position: fixed; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px); background-size: 22px 22px; mask-image: linear-gradient(180deg, #000, transparent 70%); pointer-events: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+.wrap { position: relative; z-index: 1; max-width: 480px; margin: 0 auto; padding: 18px 16px 48px; }
+
+/* header */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 2px; }
+.top .logo img { height: 30px; width: auto; }
+.lang { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.lang button { appearance: none; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 8px 14px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; transition: background .2s, color .2s; }
+.lang button .fl { font-size: 14px; line-height: 1; }
+.lang button.on { background: rgba(255,255,255,.12); color: var(--text); }
+
+/* profile */
+.profile { text-align: center; padding-top: 26px; }
+.avatar { width: 124px; height: 124px; margin: 0 auto; border-radius: 50%; padding: 4px; background: conic-gradient(from 180deg, var(--accent), #2f6a0d, var(--accent)); box-shadow: 0 0 0 6px rgba(130,255,31,.08), 0 20px 50px rgba(0,0,0,.5); }
+.avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 3px solid var(--bg); }
+.badge { display: inline-flex; align-items: center; gap: 9px; margin-top: 20px; padding: 9px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 13px; color: #d7dbd1; }
+.badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+h1 { margin-top: 18px; font-size: 32px; font-weight: 600; letter-spacing: -.02em; line-height: 1.1; }
+h1 .sep { color: var(--muted); font-weight: 300; margin: 0 8px; }
+.handle { margin-top: 6px; font-size: 16px; color: var(--accent); font-weight: 600; }
+.handle a:hover { text-decoration: underline; }
+.bio { margin: 14px auto 0; max-width: 400px; font-size: 16px; line-height: 1.6; color: var(--muted); }
+
+/* socials */
+.socials { display: flex; justify-content: center; gap: 12px; margin-top: 22px; }
+.socials a { width: 52px; height: 52px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); display: grid; place-items: center; color: var(--text); transition: transform .3s var(--ease), border-color .2s, background .2s; }
+.socials a:hover { transform: translateY(-3px); border-color: rgba(130,255,31,.5); background: var(--card-2); }
+.socials svg { width: 22px; height: 22px; }
+
+/* primary button */
+.primary { display: flex; align-items: center; gap: 14px; margin-top: 26px; padding: 18px; border-radius: 22px; background: linear-gradient(135deg, #a4ff5c, var(--accent) 55%, #5fd400); color: var(--ink); box-shadow: 0 18px 40px rgba(130,255,31,.25); transition: transform .3s var(--ease), box-shadow .3s; }
+.primary:hover { transform: translateY(-3px); box-shadow: 0 24px 50px rgba(130,255,31,.35); }
+.primary .ic { width: 48px; height: 48px; flex-shrink: 0; border-radius: 14px; background: rgba(13,13,13,.14); display: grid; place-items: center; }
+.primary .ic svg { width: 26px; height: 26px; }
+.primary b { display: block; font-size: 17px; font-weight: 700; }
+.primary span { display: block; font-size: 13.5px; opacity: .8; margin-top: 2px; line-height: 1.35; }
+.primary .arr { margin-left: auto; width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px; background: rgba(13,13,13,.14); display: grid; place-items: center; font-size: 18px; }
+
+/* offer cards */
+.offers { margin-top: 22px; display: grid; gap: 16px; }
+.offer { border-radius: 24px; overflow: hidden; background: var(--card); border: 1px solid var(--line); transition: transform .3s var(--ease), border-color .2s; }
+.offer:hover { transform: translateY(-3px); border-color: var(--line-2); }
+.offer .img { aspect-ratio: 1180 / 540; overflow: hidden; }
+.offer .img img { width: 100%; height: 100%; object-fit: cover; }
+.offer .row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 18px 18px; }
+.offer b { display: block; font-size: 17px; font-weight: 600; }
+.offer span { display: block; font-size: 13.5px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+.offer .btn { flex-shrink: 0; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--ink); font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 8px; }
+.offer .btn span { display: inline; color: var(--ink); font-size: 14px; margin: 0; }
+
+/* link list */
+.links { margin-top: 22px; display: grid; gap: 12px; }
+.link { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); transition: transform .3s var(--ease), border-color .2s; }
+.link:hover { transform: translateY(-2px); border-color: var(--line-2); }
+.link .n { width: 48px; height: 48px; flex-shrink: 0; border-radius: 14px; background: var(--card-2); border: 1px solid var(--line); display: grid; place-items: center; font-size: 12px; letter-spacing: .12em; color: var(--accent); font-weight: 700; }
+.link b { display: block; font-size: 16px; font-weight: 600; }
+.link span { display: block; font-size: 13.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+.link .arr { margin-left: auto; width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px; background: var(--card-2); border: 1px solid var(--line); display: grid; place-items: center; font-size: 16px; }
+
+/* footer card */
+.foot { margin-top: 36px; padding: 24px 20px; border-radius: 24px; background: var(--card); border: 1px solid var(--line); }
+.foot .logo img { height: 28px; width: auto; }
+.foot p { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.foot .socials { justify-content: flex-start; margin-top: 18px; }
+.foot .socials a { width: 46px; height: 46px; border-radius: 13px; }
+.foot .socials svg { width: 20px; height: 20px; }
+.foot .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.foot .pair a { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-radius: 14px; background: var(--card-2); border: 1px solid var(--line); font-size: 14px; font-weight: 600; }
+.foot .meta { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+
+[data-anim] { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: var(--d, 0ms); }
+[data-anim].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { [data-anim] { opacity: 1; transform: none; transition: none; } .badge i { animation: none; } }
+@media (max-width: 380px) { h1 { font-size: 28px; } .offer .row { flex-direction: column; align-items: flex-start; } .offer .btn { width: 100%; justify-content: center; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top" data-anim>
+    <a class="logo" href="/" aria-label="Infoproduct Design"><img src="assets/logo.svg" alt="Infoproduct Design" /></a>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt" class="on"><span class="fl">🇧🇷</span>PT</button>
+      <button type="button" data-lang="en"><span class="fl">🇺🇸</span>EN</button>
+    </div>
+  </header>
+
+  <section class="profile">
+    <div class="avatar" data-anim style="--d:60ms"><img src="assets/detailing/leo-portrait.jpg" alt="Leo Menezes" /></div>
+    <div class="badge" data-anim style="--d:120ms"><i></i><span data-i18n="badge">Disponível para novos projetos</span></div>
+    <h1 data-anim style="--d:180ms">Leo Menezes<span class="sep">|</span><span data-i18n="role">Designer</span></h1>
+    <div class="handle" data-anim style="--d:220ms"><a href="https://instagram.com/oleomenezes" target="_blank" rel="noopener">@oleomenezes</a></div>
+    <p class="bio" data-anim style="--d:260ms" data-i18n="bio">Designer há 5 anos, especialista em landing pages, identidade visual e social media. Fundador da Infoproduct Design, com mais de 100 projetos entregues para infoprodutores e marcas premium.</p>
+
+    <div class="socials" data-anim style="--d:320ms">
+      <a href="https://wa.me/5561999025095?text=Ol%C3%A1%2C%20Leo!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.05 0C5.5 0 .2 5.3.2 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.3-1.65a11.85 11.85 0 0 0 5.75 1.45c6.55 0 11.9-5.3 11.9-11.9 0-3.2-1.25-6.2-3.45-8.4zm-8.45 18.3c-1.8 0-3.55-.5-5.05-1.4l-.35-.2-3.75 1 1-3.65-.25-.4a9.8 9.8 0 0 1-1.5-5.25c0-5.45 4.45-9.9 9.9-9.9 2.65 0 5.15 1.05 7 2.9a9.85 9.85 0 0 1 2.9 7c0 5.45-4.45 9.9-9.9 9.9zm5.45-7.4c-.3-.15-1.75-.85-2.05-.95-.25-.1-.45-.15-.65.15-.2.3-.75.95-.9 1.15-.15.2-.35.2-.65.05-.3-.15-1.25-.45-2.4-1.45-.9-.8-1.5-1.75-1.65-2.05-.15-.3 0-.45.15-.6.15-.15.3-.35.45-.5.15-.15.2-.3.3-.5.1-.2.05-.35 0-.5-.05-.15-.65-1.6-.9-2.2-.25-.6-.5-.5-.65-.5h-.55c-.2 0-.5.05-.75.35-.25.3-1 1-1 2.4s1.05 2.8 1.2 3c.15.2 2.05 3.15 5 4.4.7.3 1.25.5 1.65.6.7.2 1.35.2 1.85.1.55-.1 1.75-.7 2-1.4.25-.7.25-1.3.15-1.4-.05-.15-.25-.2-.55-.35z"/></svg>
+      </a>
+      <a href="https://instagram.com/oleomenezes" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://linkedin.com/in/oleomenezes" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+    </div>
+
+    <a class="primary" data-anim style="--d:380ms" href="https://wa.me/5561999025095?text=Ol%C3%A1%2C%20Leo!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.05 0C5.5 0 .2 5.3.2 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.3-1.65a11.85 11.85 0 0 0 5.75 1.45c6.55 0 11.9-5.3 11.9-11.9 0-3.2-1.25-6.2-3.45-8.4zm-8.45 18.3c-1.8 0-3.55-.5-5.05-1.4l-.35-.2-3.75 1 1-3.65-.25-.4a9.8 9.8 0 0 1-1.5-5.25c0-5.45 4.45-9.9 9.9-9.9 2.65 0 5.15 1.05 7 2.9a9.85 9.85 0 0 1 2.9 7c0 5.45-4.45 9.9-9.9 9.9zm5.45-7.4c-.3-.15-1.75-.85-2.05-.95-.25-.1-.45-.15-.65.15-.2.3-.75.95-.9 1.15-.15.2-.35.2-.65.05-.3-.15-1.25-.45-2.4-1.45-.9-.8-1.5-1.75-1.65-2.05-.15-.3 0-.45.15-.6.15-.15.3-.35.45-.5.15-.15.2-.3.3-.5.1-.2.05-.35 0-.5-.05-.15-.65-1.6-.9-2.2-.25-.6-.5-.5-.65-.5h-.55c-.2 0-.5.05-.75.35-.25.3-1 1-1 2.4s1.05 2.8 1.2 3c.15.2 2.05 3.15 5 4.4.7.3 1.25.5 1.65.6.7.2 1.35.2 1.85.1.55-.1 1.75-.7 2-1.4.25-.7.25-1.3.15-1.4-.05-.15-.25-.2-.55-.35z"/></svg></span>
+      <span><b data-i18n="primary_t">Solicitar orçamento no WhatsApp</b><span data-i18n="primary_s">Social media, landing pages, identidade visual e criativos.</span></span>
+      <span class="arr">↗</span>
+    </a>
+  </section>
+
+  <section class="offers">
+    <a class="offer" data-anim style="--d:60ms" href="/detailing-content">
+      <div class="img"><picture><source srcset="assets/bio/banner-detailing.webp" type="image/webp" /><img src="assets/bio/banner-detailing.jpg" alt="Social media for premium detailing shops" /></picture></div>
+      <div class="row"><div><b data-i18n="o1_t">Social media para estéticas automotivas</b><span data-i18n="o1_s">Conteúdo, anúncios e site, tudo feito por nós.</span></div><span class="btn"><span data-i18n="cta">Acessar</span> →</span></div>
+    </a>
+    <a class="offer" data-anim style="--d:120ms" href="/v2">
+      <div class="img"><picture><source srcset="assets/bio/banner-infoproduct.webp" type="image/webp" /><img src="assets/bio/banner-infoproduct.jpg" alt="Landing pages and design for digital products" /></picture></div>
+      <div class="row"><div><b data-i18n="o2_t">Infoproduct Design</b><span data-i18n="o2_s">Landing pages e design para infoprodutos, do zero à entrega.</span></div><span class="btn"><span data-i18n="cta">Acessar</span> →</span></div>
+    </a>
+  </section>
+
+  <section class="links">
+    <a class="link" data-anim href="/"><span class="n">01</span><div><b data-i18n="l1_t">Site da Infoproduct Design</b><span data-i18n="l1_s">Conheça os serviços e o processo.</span></div><span class="arr">↗</span></a>
+    <a class="link" data-anim style="--d:60ms" href="/portfolio"><span class="n">02</span><div><b data-i18n="l2_t">Portfólio completo</b><span data-i18n="l2_s">Landing pages, identidades visuais e e-mails.</span></div><span class="arr">↗</span></a>
+  </section>
+
+  <footer class="foot" data-anim>
+    <div class="logo"><img src="assets/logo.svg" alt="Infoproduct Design" /></div>
+    <p data-i18n="foot">Design estratégico para marcas que querem ser escolhidas.</p>
+    <div class="socials">
+      <a href="https://instagram.com/oleomenezes" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="mailto:leonardomenezesdesign@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+    <div class="pair">
+      <a href="/"><span data-i18n="f1">Site</span><span>↗</span></a>
+      <a href="/portfolio"><span data-i18n="f2">Portfólio</span><span>↗</span></a>
+    </div>
+    <div class="meta"><span>© 2026 Leo Menezes · Infoproduct Design</span><a href="mailto:leonardomenezesdesign@gmail.com">leonardomenezesdesign@gmail.com</a></div>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var T = {
+    pt: {
+      badge: 'Disponível para novos projetos', role: 'Designer',
+      bio: 'Designer há 5 anos, especialista em landing pages, identidade visual e social media. Fundador da Infoproduct Design, com mais de 100 projetos entregues para infoprodutores e marcas premium.',
+      primary_t: 'Solicitar orçamento no WhatsApp', primary_s: 'Social media, landing pages, identidade visual e criativos.',
+      o1_t: 'Social media para estéticas automotivas', o1_s: 'Conteúdo, anúncios e site, tudo feito por nós.',
+      o2_t: 'Infoproduct Design', o2_s: 'Landing pages e design para infoprodutos, do zero à entrega.',
+      cta: 'Acessar',
+      l1_t: 'Site da Infoproduct Design', l1_s: 'Conheça os serviços e o processo.',
+      l2_t: 'Portfólio completo', l2_s: 'Landing pages, identidades visuais e e-mails.',
+      foot: 'Design estratégico para marcas que querem ser escolhidas.', f1: 'Site', f2: 'Portfólio'
+    },
+    en: {
+      badge: 'Available for new projects', role: 'Designer',
+      bio: 'Designer for 5 years, specialized in landing pages, brand identity and social media. Founder of Infoproduct Design, with 100+ projects delivered for course creators and premium brands.',
+      primary_t: 'Get a quote on WhatsApp', primary_s: 'Social media, landing pages, brand identity and creatives.',
+      o1_t: 'Social media for detailing shops', o1_s: 'Content, ads and website, completely done for you.',
+      o2_t: 'Infoproduct Design', o2_s: 'Landing pages and design for digital products, from zero to launch.',
+      cta: 'Open',
+      l1_t: 'Infoproduct Design website', l1_s: 'See the services and the process.',
+      l2_t: 'Full portfolio', l2_s: 'Landing pages, brand identities and emails.',
+      foot: 'Strategic design for brands that want to be chosen.', f1: 'Website', f2: 'Portfolio'
+    }
+  };
+  var WA = {
+    pt: { hi: 'Ol%C3%A1%2C%20Leo!%20Vim%20pelo%20seu%20link%20da%20bio.', quote: 'Ol%C3%A1%2C%20Leo!%20Gostaria%20de%20um%20or%C3%A7amento.' },
+    en: { hi: 'Hi%20Leo!%20I%20found%20you%20through%20your%20bio%20link.', quote: 'Hi%20Leo!%20I%27d%20like%20a%20quote.' }
+  };
+  function setLang(l) {
+    var d = T[l] || T.pt;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
+    document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+    document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === l); });
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
+      var isQuote = a.classList.contains('primary');
+      a.href = 'https://wa.me/5561999025095?text=' + (isQuote ? WA[l].quote : WA[l].hi);
+    });
+    try { localStorage.setItem('bio-lang', l); } catch (x) {}
+  }
+  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); }); });
+  var saved = null; try { saved = localStorage.getItem('bio-lang'); } catch (x) {}
+  var initial = saved || ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
+  setLang(initial);
+
+  /* reveal */
+  var els = document.querySelectorAll('[data-anim]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .1 });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('in'); }); }
+
+  /* pixel: contact intent */
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) { a.addEventListener('click', function () { if (window.fbq) fbq('track', 'Contact'); }); });
+})();
+</script>
+</body>
+</html>
