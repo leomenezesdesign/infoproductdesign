@@ -395,7 +395,7 @@ Note: the Burnett reference uses real behind-the-scenes footage. When you have a
 
 Promise changed to match the reference ads exactly (no Google reviews, no Google Ads):
 - **Burnett-style:** "What [CITY] DETAILERS get / From our $1,500/mo Marketing Package / ✅ Content Creation & Script Writing ✅ 3 Videos Posted Per Week ✅ Posting on IG, TT, FB and YT ✅ Website Built to Book the Job ✅ Meta Ads (IG & FB) for Ceramic & PPF Jobs / 👇 Click learn more to get started 👇". No quarterly video session.
-- **Ives-style:** label "PREMIUM DETAILING SHOPS IN [CITY]" / "We Produce Your Social Media Content / for 2 Weeks, Completely Free / If you like it, you become a client and start paying. Website and Instagram ads for ceramic & PPF included." / "Click to Learn More". Phone chips: Reel / Short / TikTok.
+- **Ives-style:** label "PREMIUM DETAILING SHOPS IN [CITY]" / "We Produce Your Social Media Content / $1,500/mo, Everything Included / Content, website and Instagram ads for ceramic & PPF jobs, done for you." / "Click to Learn More". Phone chips: Reel / Short / TikTok. No free-trial promise (removed on request).
 
 Cities (10): Houston, Dallas, Austin, San Diego, Los Angeles, Miami, Orlando, Tampa, Las Vegas, Phoenix. Picked from installer-directory density (Houston, San Diego, Orlando, Austin recur across directories) plus the obvious luxury-car, hot-climate metros. No real per-city search volume was available; confirm with Keyword Planner before spending.
 
