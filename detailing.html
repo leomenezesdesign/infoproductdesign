@@ -174,22 +174,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .media-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.6) 100%); }
 
 /* ===== TRACKING (dashboard-style section) ===== */
-.track-grid { margin-top: 48px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 20px; align-items: stretch; }
-.track-photo { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); background: #0a0a0a; min-height: 380px; }
-.track-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(13,13,13,.7) 100%); }
-.track-panel { padding: 34px; display: flex; flex-direction: column; gap: 18px; }
-.track-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--card-line); }
-.track-head strong { font-size: 16px; }
-.track-head span { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; }
-.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.tile { padding: 18px 20px; border-radius: 16px; border: 1px solid var(--card-line); background: rgba(255,255,255,.03); }
-.tile .k { font-size: 12px; color: var(--muted); }
-.tile .v { margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
-.tile .v small { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 6px; }
-.tile .bar { margin-top: 12px; height: 6px; border-radius: 999px; background: rgba(255,255,255,.06); overflow: hidden; }
-.tile .bar i { display: block; height: 100%; width: var(--w, 50%); background: var(--accent); border-radius: 999px; box-shadow: 0 0 12px rgba(130,255,31,.5); }
-.track-foot { font-size: 14px; color: var(--muted); }
-.track-foot b { color: var(--text); }
 
 /* ===== STEPS ===== */
 .steps-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
@@ -281,15 +265,14 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .strip:hover { animation-play-state: paused; }
   .strip-card, .strip-card.dup { display: block; width: 58vw; max-width: 260px; flex-shrink: 0; transform: none !important; }
   @keyframes stripScroll { to { transform: translateX(calc(-50% - 6px)); } }
-  .proof-grid, .inc-grid, .track-grid, .fit-grid, .final-grid { grid-template-columns: 1fr; }
+  .proof-grid, .inc-grid, .fit-grid, .final-grid { grid-template-columns: 1fr; }
   .inc-media { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
-  .track-photo { min-height: 260px; }
   .cmp th, .cmp td { padding: 14px 10px; font-size: 13.5px; }
   .section { padding: 70px 0; }
 }
 @media (max-width: 560px) {
   .steps-grid, .inc-media, .tiles { grid-template-columns: 1fr; }
-  .call-card, .focus-card, .fit-card, .book-card, .track-panel { padding: 28px 22px; }
+  .call-card, .focus-card, .fit-card, .book-card { padding: 28px 22px; }
   .cmp th, .cmp td { padding: 12px 6px; font-size: 12.5px; }
   .cmp th:first-child, .cmp td:first-child { padding-left: 14px; }
 }
@@ -431,7 +414,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       <div class="inc-list">
         <div class="inc-row" data-anim style="--d:0ms"><span class="inc-num">/01</span><div><h3>Market &amp; profile diagnosis</h3><p>Search volume in your city, competitors running ads, and where your Google profile and website are leaking clients. Done before anything is built.</p></div></div>
         <div class="inc-row" data-anim style="--d:90ms"><span class="inc-num">/02</span><div><h3>Paid ads built for high-ticket jobs</h3><p>Meta and Google campaigns targeting owners of the cars you actually want in your bays, with offers for ceramic and PPF.</p></div></div>
-        <div class="inc-row" data-anim style="--d:180ms"><span class="inc-num">/03</span><div><h3>A website that converts the click</h3><p>Fast, premium, mobile-first. Built to turn a search into a quote request or a booked appointment, with tracking on every step.</p></div></div>
+        <div class="inc-row" data-anim style="--d:180ms"><span class="inc-num">/03</span><div><h3>A website that converts the click</h3><p>Fast, premium, mobile-first. Built to turn a search into a quote request or a booked appointment.</p></div></div>
         <div class="inc-row" data-anim style="--d:270ms"><span class="inc-num">/04</span><div><h3>Content creation and scripting</h3><p>Scripts, captions and edits built from the work you already do, so your profile sells to buyers instead of impressing other detailers.</p></div></div>
         <div class="inc-row" data-anim style="--d:360ms"><span class="inc-num">/05</span><div><h3>Google reviews management</h3><p>A follow-up system that asks every happy client for a review at the right moment, so your profile climbs for the searches that matter.</p></div></div>
         <div class="inc-row" data-anim style="--d:450ms"><span class="inc-num">/06</span><div><h3>Reports &amp; optimization with the founder</h3><p>Monthly numbers you can read in 2 minutes and a strategy call with the person who built the system. No account managers in between.</p></div></div>
@@ -450,39 +433,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     <div class="sec-cta" data-anim>
       <a href="#form" class="btn btn-accent">Book my free 30-min call <span class="arrow" aria-hidden="true"></span></a>
       <p class="cta-sub">Free 30-min demo call &bull; No commitment</p>
-    </div>
-  </div>
-</section>
-
-<!-- TRACKING -->
-<section class="section" id="tracking" style="padding-top:0">
-  <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> Transparency</p>
-    <h2 class="display center big-heading">
-      <span class="line" data-anim><span>See exactly what your</span></span>
-      <span class="line" data-anim><span>marketing <em>is doing.</em></span></span>
-    </h2>
-    <p class="lead sec-lead" data-anim style="--d:200ms">Every lead, every booked job, every review, tracked in one place. You get the numbers monthly and a call to decide what gets more budget.</p>
-    <div class="track-grid">
-      <div class="track-photo" data-anim>
-        <picture><source srcset="assets/detailing/polish.webp" type="image/webp" /><img class="pic" src="assets/detailing/polish.jpg" alt="Detailer machine polishing a dark luxury car in a clean shop" loading="lazy" /></picture>
-      </div>
-      <div class="glass track-panel" data-anim style="--d:120ms">
-        <div class="track-head">
-          <strong>Your monthly report</strong>
-          <span><span class="dot"></span> Read it in 2 minutes</span>
-        </div>
-        <div class="tiles">
-          <div class="tile"><p class="k">Leads from ads</p><p class="v">Tracked<small>by source</small></p><div class="bar"><i style="--w:72%"></i></div></div>
-          <div class="tile"><p class="k">Cost per lead</p><p class="v">Tracked<small>per campaign</small></p><div class="bar"><i style="--w:48%"></i></div></div>
-          <div class="tile"><p class="k">Booked ceramic &amp; PPF jobs</p><p class="v">Tracked<small>from the website</small></p><div class="bar"><i style="--w:64%"></i></div></div>
-          <div class="tile"><p class="k">New Google reviews</p><p class="v">Tracked<small>every month</small></p><div class="bar"><i style="--w:86%"></i></div></div>
-        </div>
-        <p class="track-foot"><b>Every link carries a UTM.</b> So you always know which jobs came from the system, and we can be held to the number.</p>
-      </div>
-    </div>
-    <div class="sec-cta" data-anim>
-      <a href="#form" class="btn btn-accent">Book a demo call <span class="arrow" aria-hidden="true"></span></a>
     </div>
   </div>
 </section>
@@ -509,7 +459,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       <article class="glass step-card" data-anim style="--d:180ms">
         <span class="step-num">3</span>
         <h3>We launch in your city</h3>
-        <p>Ads go live, content starts posting, reviews start coming in. Everything tracked from day one.</p>
+        <p>Ads go live, content starts posting, reviews start coming in.</p>
       </article>
       <article class="glass step-card" data-anim style="--d:270ms">
         <span class="step-num">4</span>
@@ -598,7 +548,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     <div class="accordion faq-dark">
       <div class="acc-item" data-anim>
         <button class="acc-head" aria-expanded="false"><span class="acc-num">01/</span><span class="acc-q">I've been burned by marketing agencies before. How is this different?</span><span class="acc-icon" aria-hidden="true">+</span></button>
-        <div class="acc-panel"><p>Three ways. We only work with premium detailers, so you're not getting a template built for dentists. Every link we build carries a UTM, so you can trace every ceramic and PPF job back to the system instead of taking our word for it. And after the 90-day build phase it's month-to-month, so if we don't deliver, you leave. The first call also gives you your city snapshot for free, whether you hire us or not.</p></div>
+        <div class="acc-panel"><p>Three ways. We only work with premium detailers, so you're not getting a template built for dentists. And after the 90-day build phase it's month-to-month, so if we don't deliver, you leave. The first call also gives you your city snapshot for free, whether you hire us or not.</p></div>
       </div>
       <div class="acc-item" data-anim>
         <button class="acc-head" aria-expanded="false"><span class="acc-num">02/</span><span class="acc-q">Do I need to run or pay for ads?</span><span class="acc-icon" aria-hidden="true">+</span></button>
@@ -618,7 +568,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       </div>
       <div class="acc-item" data-anim>
         <button class="acc-head" aria-expanded="false"><span class="acc-num">06/</span><span class="acc-q">What exactly is the guarantee?</span><span class="acc-icon" aria-hidden="true">+</span></button>
-        <div class="acc-panel"><p>We don't do a "10 jobs or your money back" guarantee, because nobody who runs ads honestly can promise that. What we commit to in writing: the founder on every strategy call, UTMs on every link so results are traceable, a monthly report you can read in two minutes, and month-to-month after 90 days. If we don't deliver, you're never stuck.</p></div>
+        <div class="acc-panel"><p>We don't do a "10 jobs or your money back" guarantee, because nobody who runs ads honestly can promise that. What we commit to in writing: the founder on every strategy call, a monthly report you can read in two minutes, and month-to-month after 90 days. If we don't deliver, you're never stuck.</p></div>
       </div>
       <div class="acc-item" data-anim>
         <button class="acc-head" aria-expanded="false"><span class="acc-num">07/</span><span class="acc-q">Am I locked into a long-term contract?</span><span class="acc-icon" aria-hidden="true">+</span></button>
