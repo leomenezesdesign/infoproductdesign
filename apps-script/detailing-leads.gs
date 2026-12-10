@@ -10,6 +10,7 @@
  *  2. Project Settings (gear icon) → Script Properties → add:
  *       DASH_KEY            a password of your choice; the dashboard asks for it once
  *       NOTIFY_EMAIL        where lead e-mails go (defaults to the script owner)
+ *       NTFY_TOPIC          a secret topic name for the ntfy app (free push, easiest)
  *       CALLMEBOT_PHONE     your WhatsApp number with country code (e.g. 5561999025095) — free WhatsApp push
  *       CALLMEBOT_APIKEY    the key CallMeBot sends you on WhatsApp (see LEADS-SETUP.md)
  *       TELEGRAM_BOT_TOKEN  from @BotFather (optional alternative)
@@ -93,6 +94,17 @@ function notifyLead(l) {
       UrlFetchApp.fetch('https://api.telegram.org/bot' + tok + '/sendMessage', {
         method: 'post', contentType: 'application/json', muteHttpExceptions: true,
         payload: JSON.stringify({ chat_id: chat, text: text, disable_web_page_preview: true })
+      });
+    } catch (e) {}
+  }
+
+  // Push via ntfy (free app, no account; subscribe to the topic in NTFY_TOPIC)
+  var ntfy = prop('NTFY_TOPIC');
+  if (ntfy) {
+    try {
+      UrlFetchApp.fetch('https://ntfy.sh/' + encodeURIComponent(ntfy), {
+        method: 'post', muteHttpExceptions: true, payload: text,
+        headers: { Title: 'New lead: ' + (l.name || '-'), Priority: 'high', Tags: 'car', Click: 'https://wa.me/' + l.phone.replace(/\D/g, '') }
       });
     } catch (e) {}
   }

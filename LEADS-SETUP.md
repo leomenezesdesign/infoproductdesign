@@ -10,7 +10,13 @@ Tudo roda no Apps Script da planilha "Leads · Detailing LP". A página `/leads`
 3. Implantar → Gerenciar implantações → lápis → Versão: **Nova versão** → Implantar. A URL `/exec` não muda.
 4. No editor, rode `testNotification` uma vez (autorize o Gmail quando pedir). Deve chegar um e-mail de teste.
 
-## 2. Aviso no WhatsApp (grátis, via CallMeBot)
+## 2a. Push no celular em 2 minutos (ntfy, grátis, sem conta)
+1. Instale o app **ntfy** (App Store ou Google Play).
+2. No app, toque em + e assine um tópico com um nome secreto e difícil de adivinhar, ex.: `leads-detailing-7x3k9q`.
+3. Propriedades do script → `NTFY_TOPIC` = esse mesmo nome. Nova versão da implantação. Rode `testNotification`.
+A notificação chega como push normal do sistema, mesmo com tudo fechado, e tocar nela abre o WhatsApp do lead.
+
+## 2b. Aviso no WhatsApp (grátis, via CallMeBot)
 1. Salve nos contatos do celular o número **+34 644 51 95 23** (CallMeBot).
 2. Mande para ele, pelo WhatsApp, exatamente: `I allow callmebot to send me messages`
 3. Em alguns segundos ele responde com a sua **apikey** (um número).
