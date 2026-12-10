@@ -10,12 +10,25 @@ Tudo roda no Apps Script da planilha "Leads · Detailing LP". A página `/leads`
 3. Implantar → Gerenciar implantações → lápis → Versão: **Nova versão** → Implantar. A URL `/exec` não muda.
 4. No editor, rode `testNotification` uma vez (autorize o Gmail quando pedir). Deve chegar um e-mail de teste.
 
-## 2. Telegram (push instantâneo no celular, recomendado)
-1. No Telegram, fale com `@BotFather` → `/newbot` → dê um nome → copie o token.
-2. Propriedades do script → `TELEGRAM_BOT_TOKEN` = o token.
-3. Abra o seu bot no Telegram e mande `/start`.
-4. No editor do Apps Script, rode `telegramChatId` → o log mostra o seu chat id.
-5. Propriedades do script → `TELEGRAM_CHAT_ID` = esse número. Rode `testNotification` de novo.
+## 2. Aviso no WhatsApp (grátis, via CallMeBot)
+1. Salve nos contatos do celular o número **+34 644 51 95 23** (CallMeBot).
+2. Mande para ele, pelo WhatsApp, exatamente: `I allow callmebot to send me messages`
+3. Em alguns segundos ele responde com a sua **apikey** (um número).
+4. Propriedades do script → `CALLMEBOT_PHONE` = seu número com DDI, só dígitos (ex.: 5561999025095)
+   e `CALLMEBOT_APIKEY` = a chave recebida.
+5. Nova versão da implantação e rode `testNotification`. A mensagem chega no seu WhatsApp.
+Observação: o CallMeBot é um serviço gratuito e não oficial. Funciona bem para avisos pessoais, mas pode
+atrasar em horário de pico. O e-mail continua chegando sempre, como garantia.
+
+### Alternativa oficial (WhatsApp Cloud API)
+Para usar a API oficial da Meta, crie um app no developers.facebook.com com o produto WhatsApp, pegue
+`WA_TOKEN` (token permanente), `WA_PHONE_ID` (id do número remetente) e crie um template com 3 variáveis
+(nome, telefone, página). Preencha `WA_TOKEN`, `WA_PHONE_ID`, `WA_TO` (seu número) e `WA_TEMPLATE` (nome do
+template) nas Propriedades do script. Mais trabalho, mas sem depender de terceiros.
+
+### Telegram (opcional)
+`@BotFather` → `/newbot` → token em `TELEGRAM_BOT_TOKEN`; mande `/start` ao bot; rode `telegramChatId` e
+coloque o número em `TELEGRAM_CHAT_ID`.
 
 ## 3. Métricas da Meta (aba Tráfego)
 Já configurado: uma tarefa agendada lê a campanha `120253090717080551` pelo conector da Meta a cada hora

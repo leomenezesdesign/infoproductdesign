@@ -10,7 +10,9 @@
  *  2. Project Settings (gear icon) → Script Properties → add:
  *       DASH_KEY            a password of your choice; the dashboard asks for it once
  *       NOTIFY_EMAIL        where lead e-mails go (defaults to the script owner)
- *       TELEGRAM_BOT_TOKEN  from @BotFather (optional, but it is what gives instant push)
+ *       CALLMEBOT_PHONE     your WhatsApp number with country code (e.g. 5561999025095) — free WhatsApp push
+ *       CALLMEBOT_APIKEY    the key CallMeBot sends you on WhatsApp (see LEADS-SETUP.md)
+ *       TELEGRAM_BOT_TOKEN  from @BotFather (optional alternative)
  *       TELEGRAM_CHAT_ID    run telegramChatId() below after sending /start to your bot
  *       META_ACCESS_TOKEN   optional. Without it the traffic tab reads the "Meta" tab, which a
  *                           scheduled task fills every hour from the Meta Ads connector.
@@ -91,6 +93,28 @@ function notifyLead(l) {
       UrlFetchApp.fetch('https://api.telegram.org/bot' + tok + '/sendMessage', {
         method: 'post', contentType: 'application/json', muteHttpExceptions: true,
         payload: JSON.stringify({ chat_id: chat, text: text, disable_web_page_preview: true })
+      });
+    } catch (e) {}
+  }
+
+  // WhatsApp via CallMeBot (free; see LEADS-SETUP.md)
+  var cmPhone = prop('CALLMEBOT_PHONE'), cmKey = prop('CALLMEBOT_APIKEY');
+  if (cmPhone && cmKey) {
+    try {
+      UrlFetchApp.fetch('https://api.callmebot.com/whatsapp.php?phone=' + encodeURIComponent(cmPhone.replace(/\D/g, '')) + '&apikey=' + encodeURIComponent(cmKey) + '&text=' + encodeURIComponent(text), { muteHttpExceptions: true });
+    } catch (e) {}
+  }
+
+  // WhatsApp via Cloud API (official; needs an approved template named in WA_TEMPLATE)
+  var waTok = prop('WA_TOKEN'), waId = prop('WA_PHONE_ID'), waTo = prop('WA_TO'), waTpl = prop('WA_TEMPLATE');
+  if (waTok && waId && waTo && waTpl) {
+    try {
+      UrlFetchApp.fetch('https://graph.facebook.com/v21.0/' + waId + '/messages', {
+        method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+        headers: { Authorization: 'Bearer ' + waTok },
+        payload: JSON.stringify({ messaging_product: 'whatsapp', to: waTo.replace(/\D/g, ''), type: 'template',
+          template: { name: waTpl, language: { code: prop('WA_TEMPLATE_LANG', 'pt_BR') },
+            components: [{ type: 'body', parameters: [{ type: 'text', text: l.name || '-' }, { type: 'text', text: l.phone || '-' }, { type: 'text', text: page }] }] } })
       });
     } catch (e) {}
   }
