@@ -8,4 +8,5 @@ html,body{width:1080px;height:var(--H,1920px);background:transparent;font-family
 .label:after{content:"";display:block;width:70px;height:3px;background:#8C7A3E;margin:16px auto 0}
 </style></head><body><div class="stage"><div class="label" id="l">PREMIUM DETAILING SHOPS IN THE US</div></div>
 <script>const c=new URLSearchParams(location.search).get('city');if(c)document.getElementById('l').textContent='PREMIUM DETAILING SHOPS IN '+c.toUpperCase();</script>
+<script>(function(){function fit(){var H=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--H'))||window.innerHeight;var s=document.querySelector('.stage');if(H<1460){var k=(H-40)/1460;s.style.transformOrigin='50% 50%';s.style.transform='translateY(-50%) scale('+k.toFixed(4)+')';}}window.fitStage=fit;fit();new MutationObserver(fit).observe(document.documentElement,{attributes:true,attributeFilter:['style']});})();</script>
 </body></html>

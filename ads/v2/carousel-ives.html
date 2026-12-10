@@ -63,4 +63,5 @@ window.setT=function(t){
  const cur=((Math.round(pos)%N)+N)%N;[...dots.children].forEach((o,i)=>o.className=i===cur?'on':'');
 };
 setT(0);
-</script></body></html>
+</script><script>(function(){function fit(){var H=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--H'))||window.innerHeight;var s=document.querySelector('.stage');if(H<1460){var k=(H-40)/1460;s.style.transformOrigin='50% 50%';s.style.transform='translateY(-50%) scale('+k.toFixed(4)+')';}}window.fitStage=fit;fit();new MutationObserver(fit).observe(document.documentElement,{attributes:true,attributeFilter:['style']});})();</script>
+</body></html>
