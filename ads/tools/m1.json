@@ -1,0 +1,24 @@
+{"cards": [
+ {"clip": "../broll/01-porsche-pushin.mp4", "ss": 0, "dur": 3.0, "y": 0.58, "lines": [
+   {"text": "PREMIUM", "size": 96, "color": "0x82FF1F"},
+   {"text": "DETAILING SHOPS", "size": 96, "color": "0x82FF1F"},
+   {"text": "↓", "size": 110, "color": "0x82FF1F", "font": "sym", "box": false, "gap": 10}]},
+ {"clip": "../broll/02-coating-closeup.mp4", "ss": 0, "dur": 4.0, "y": 0.58, "lines": [
+   {"text": "Let us show you how many", "size": 66},
+   {"text": "people in your city searched", "size": 66},
+   {"text": "for ceramic & PPF last month.", "size": 66}]},
+ {"clip": "../broll/03-water-beading.mp4", "ss": 0, "dur": 3.0, "y": 0.58, "lines": [
+   {"text": "Completely free.", "size": 96, "color": "0x82FF1F"}]},
+ {"clip": "../broll/04-ppf-squeegee.mp4", "ss": 0, "dur": 4.0, "y": 0.58, "lines": [
+   {"text": "If you like what you see,", "size": 64},
+   {"text": "we build the whole system.", "size": 64},
+   {"text": "Ads. Website. Content. Reviews.", "size": 64, "color": "0x82FF1F", "gap": 8}]},
+ {"clip": "../broll/06-shop-wide.mp4", "ss": 0, "dur": 3.5, "y": 0.58, "lines": [
+   {"text": "If not, you keep the snapshot", "size": 64},
+   {"text": "and owe us nothing.", "size": 64}]},
+ {"end": true, "dur": 3.5, "y": 0.47, "by": 0.60, "button": "Book your free 30-min call", "lines": [
+   {"text": "Built only for", "size": 60, "font": "m", "box": false},
+   {"text": "premium detailers.", "size": 60, "font": "m", "box": false},
+   {"text": "You keep the city snapshot", "size": 44, "font": "m", "color": "0xBBBBBB", "box": false, "gap": 30},
+   {"text": "either way.", "size": 44, "font": "m", "color": "0xBBBBBB", "box": false}]}
+]}
