@@ -18,10 +18,10 @@ Tudo roda no Apps Script da planilha "Leads · Detailing LP". A página `/leads`
 5. Propriedades do script → `TELEGRAM_CHAT_ID` = esse número. Rode `testNotification` de novo.
 
 ## 3. Métricas da Meta (aba Tráfego)
-1. Meta Business Suite → Configurações → Usuários → Usuários do sistema → criar → gerar token
-   com a permissão `ads_read` e acesso à conta de anúncios 289604998523411. Escolha "nunca expira".
-2. Propriedades do script → `META_ACCESS_TOKEN` = o token. Nova versão da implantação.
-A campanha lida é a `120253090717080551` (DET | Leads | US Cities). Para trocar, edite `META_CAMPAIGN_ID` no script.
+Já configurado: uma tarefa agendada lê a campanha `120253090717080551` pelo conector da Meta a cada hora
+e grava na aba "Meta" da planilha. O Apps Script entrega isso ao painel. Nada a fazer.
+Se um dia quiser dados em tempo real, adicione `META_ACCESS_TOKEN` (token de usuário do sistema com `ads_read`)
+nas Propriedades do script e o painel passa a consultar a Meta direto.
 
 ## 4. No celular
 1. Abra https://infoproductsdesigns.com/leads e cole a `DASH_KEY`.

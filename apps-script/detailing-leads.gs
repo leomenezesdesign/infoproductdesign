@@ -12,7 +12,8 @@
  *       NOTIFY_EMAIL        where lead e-mails go (defaults to the script owner)
  *       TELEGRAM_BOT_TOKEN  from @BotFather (optional, but it is what gives instant push)
  *       TELEGRAM_CHAT_ID    run telegramChatId() below after sending /start to your bot
- *       META_ACCESS_TOKEN   a long-lived token with ads_read (optional, for the traffic tab)
+ *       META_ACCESS_TOKEN   optional. Without it the traffic tab reads the "Meta" tab, which a
+ *                           scheduled task fills every hour from the Meta Ads connector.
  *  3. Deploy → Manage deployments → edit (pencil) → Version: New version → Deploy.
  *     The /exec URL stays the same.
  */
@@ -159,7 +160,7 @@ function readLeads(limit) {
 /** Meta Ads insights for the detailing campaign, cached for 10 minutes. */
 function metaInsights(range, force) {
   var token = prop('META_ACCESS_TOKEN');
-  if (!token) return { configured: false };
+  if (!token) return metaFromSheet(range);
   var cache = CacheService.getScriptCache();
   var ck = 'meta_' + range;
   if (!force) { var hit = cache.get(ck); if (hit) return JSON.parse(hit); }
@@ -181,6 +182,23 @@ function metaInsights(range, force) {
   };
   cache.put(ck, JSON.stringify(out), 600);
   return out;
+}
+
+/**
+ * Without a Meta token, the "Meta" tab is filled every hour by a scheduled task
+ * (Claude + Meta Ads connector). B1 = timestamp, B2 = JSON with the metrics per range.
+ */
+function metaFromSheet(range) {
+  try {
+    var sh = SpreadsheetApp.openById(SHEET_ID).getSheetByName('Meta');
+    if (!sh) return { configured: false };
+    var raw = sh.getRange('B2').getValue();
+    if (!raw) return { configured: false };
+    var all = JSON.parse(raw);
+    var r = (all.ranges && all.ranges[range]) || {};
+    return { configured: true, range: range, fetched_at: all.fetched_at || sh.getRange('B1').getValue(), campaign: all.campaign || null,
+             total: r.total || null, adsets: r.adsets || [], daily: r.daily || [], via: 'sheet' };
+  } catch (e) { return { configured: true, total: { error: 'Meta tab: ' + e } }; }
 }
 
 function shape(d) {
