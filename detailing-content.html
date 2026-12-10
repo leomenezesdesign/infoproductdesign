@@ -278,19 +278,15 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .faq-dark .acc-item.open .acc-icon { background: var(--accent); color: var(--ink); }
 .faq-dark .acc-panel p { color: var(--muted); }
 
-/* ===== CAROUSELS ===== */
-.carousel { position: relative; margin-top: 44px; }
-.car-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 2px 10px; -webkit-overflow-scrolling: touch; }
-.car-track::-webkit-scrollbar { display: none; }
-.car-track > * { flex: 0 0 auto; scroll-snap-align: start; }
-.reel-track .reel { width: calc((100% - 64px) / 5); }
+/* ===== MARQUEES (continuous loop) ===== */
+.marquee { position: relative; margin-top: 44px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.mq-track { display: flex; gap: 16px; width: max-content; padding: 6px 0 10px; animation: mqScroll var(--dur, 30s) linear infinite; will-change: transform; }
+.marquee:hover .mq-track { animation-play-state: paused; }
+.mq-track > * { flex: 0 0 auto; }
+.reel-track .reel { width: 228px; }
 .post-track .post { width: 400px; }
-.car-btn { position: absolute; top: 50%; z-index: 3; width: 46px; height: 46px; margin-top: -34px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); background: rgba(13,13,13,.75); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; display: grid; place-items: center; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background .2s, border-color .2s; }
-.car-btn:hover { background: var(--accent); color: var(--ink); border-color: var(--accent); }
-.car-btn.prev { left: -22px; } .car-btn.next { right: -22px; }
-.car-dots { display: flex; justify-content: center; gap: 8px; margin-top: 20px; }
-.car-dots i { width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,.18); transition: width .3s, background .3s; }
-.car-dots i.on { width: 28px; background: var(--accent); }
+@keyframes mqScroll { to { transform: translateX(calc(-50% - 8px)); } }
+@media (prefers-reduced-motion: reduce) { .mq-track { animation: none; } .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; } }
 
 /* ===== STATIC POSTS ===== */
 .post { position: relative; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; padding: 26px; display: flex; flex-direction: column; color: #fff; background: #111; border: 1px solid rgba(255,255,255,.06); }
@@ -358,7 +354,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .steps { grid-template-columns: 1fr 1fr; }
-  .car-btn.prev { left: -8px; } .car-btn.next { right: -8px; }
 }
 @media (max-width: 1300px) {
   .fan { height: 560px; }
@@ -383,17 +378,17 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .display .aw, .hero-title .aw { line-height: 1.22; }
   .big-heading { font-size: clamp(26px, 6.8vw, 40px); }
   .lp-hero .hero-title { font-size: clamp(28px, 7.2vw, 40px); }
-  .reel-track .reel { width: 38%; }
-  .post-track .post { width: 78vw; max-width: 400px; }
-  .car-btn { display: none; }
+  .reel-track .reel { width: 170px; }
+  .post-track .post { width: 330px; }
+  .mq-track { gap: 12px; }
   .mock-grid, .proof-grid, .about, .speak { grid-template-columns: 1fr; }
   .about .photo { min-height: 300px; }
   .section { padding: 70px 0; }
 }
 @media (max-width: 560px) {
   .steps { grid-template-columns: 1fr; }
-  .reel-track .reel { width: 62%; }
-  .post-track .post { width: 84vw; padding: 20px; }
+  .reel-track .reel { width: 150px; }
+  .post-track .post { width: 290px; padding: 20px; }
   .post h4, .post.p1 h4, .post.p3 h4, .post.p4 h4, .post.p6 h4, .post.p8 h4 { font-size: 24px; }
   .mock { padding: 22px 18px; }
   .phone { width: 250px; }
@@ -503,9 +498,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       </h2>
       <p class="lead" data-anim style="--d:200ms">Short, satisfying videos are what travel in this niche. We study what's already going viral, then hand you the hooks, scripts and formats that fit your positioning, so every week you know exactly what to record. Editing, captions and posting are on us.</p>
     </div>
-    <div class="carousel" data-carousel>
-      <button class="car-btn prev" type="button" aria-label="Previous">&#8249;</button>
-      <div class="car-track reel-track">
+    <div class="marquee" data-marquee style="--dur: 26s">
+      <div class="mq-track reel-track">
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c1.webp" type="image/webp" /><img src="assets/detailing/short-c1.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>PPF install</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c2.webp" type="image/webp" /><img src="assets/detailing/short-c2.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Product &amp; process</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c3.webp" type="image/webp" /><img src="assets/detailing/short-c3.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Wheel detail ASMR</span></div>
@@ -517,8 +511,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c9.webp" type="image/webp" /><img src="assets/detailing/short-c9.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Deep clean</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c10.webp" type="image/webp" /><img src="assets/detailing/short-c10.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Interior detail</span></div>
       </div>
-      <button class="car-btn next" type="button" aria-label="Next">&#8250;</button>
-      <div class="car-dots" aria-hidden="true"></div>
     </div>
     <div class="sec-cta" data-anim>
       <a href="#book" class="btn btn-accent">Book a 30-minute call <span class="arrow" aria-hidden="true"></span></a>
@@ -537,9 +529,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       </h2>
       <p class="lead" data-anim style="--d:200ms">Educational posts that build authority between videos. Each one is designed in your shop’s own identity, with a hook that stops the scroll and a caption that pre-sells the job.</p>
     </div>
-    <div class="carousel" data-carousel>
-      <button class="car-btn prev" type="button" aria-label="Previous">&#8249;</button>
-      <div class="car-track post-track">
+    <div class="marquee" data-marquee style="--dur: 34s">
+      <div class="mq-track post-track">
         <article class="post p1" data-anim>
           <div class="ph"><img src="assets/detailing/post-porsche.jpg" alt="" loading="lazy" /></div>
           <span class="handle">@noirdetail</span>
@@ -621,8 +612,6 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
           </div>
         </article>
       </div>
-      <button class="car-btn next" type="button" aria-label="Next">&#8250;</button>
-      <div class="car-dots" aria-hidden="true"></div>
     </div>
     <div class="sec-cta" data-anim>
       <a href="#book" class="btn btn-accent">Book a 30-minute call <span class="arrow" aria-hidden="true"></span></a>
@@ -891,50 +880,13 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     });
   });
 
-  /* carousels */
-  document.querySelectorAll('[data-carousel]').forEach(function (root) {
-    var track = root.querySelector('.car-track'), dots = root.querySelector('.car-dots');
-    var items = Array.prototype.slice.call(track.children);
-    if (!items.length) return;
-    function step() { return items[0].getBoundingClientRect().width + 16; }
-    function perView() { return Math.max(1, Math.round(track.clientWidth / step())); }
-    function pages() { return Math.max(1, items.length - perView() + 1); }
-    function build() {
-      dots.innerHTML = '';
-      for (var i = 0; i < pages(); i++) { var d = document.createElement('i'); d.setAttribute('data-i', i); dots.appendChild(d); }
-      update();
-    }
-    function update() {
-      var i = Math.round(track.scrollLeft / step());
-      if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 2) i = pages() - 1;
-      Array.prototype.forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === Math.min(i, pages() - 1)); });
-    }
-    root.querySelector('.car-btn.prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    root.querySelector('.car-btn.next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
-    dots.addEventListener('click', function (e) { var d = e.target.closest('i'); if (d) track.scrollTo({ left: step() * +d.getAttribute('data-i'), behavior: 'smooth' }); });
-    track.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', build);
-    build();
-    /* autoplay: one card every few seconds, pauses while the user is interacting or the carousel is off-screen */
-    var timer = null, paused = false, visible = false, resumeAt = 0;
-    function advance() {
-      if (paused || !visible || Date.now() < resumeAt) return;
-      var max = track.scrollWidth - track.clientWidth;
-      if (track.scrollLeft >= max - 2) track.scrollTo({ left: 0, behavior: 'smooth' });
-      else track.scrollBy({ left: step(), behavior: 'smooth' });
-    }
-    function start() { if (!timer && !reduced) timer = setInterval(advance, 3800); }
-    function hold(ms) { resumeAt = Date.now() + (ms || 8000); }
-    root.addEventListener('mouseenter', function () { paused = true; });
-    root.addEventListener('mouseleave', function () { paused = false; });
-    root.addEventListener('touchstart', function () { hold(9000); }, { passive: true });
-    root.addEventListener('pointerdown', function () { hold(9000); }, { passive: true });
-    root.querySelectorAll('.car-btn').forEach(function (b) { b.addEventListener('click', function () { hold(9000); }); });
-    dots.addEventListener('click', function () { hold(9000); });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: .35 }).observe(root);
-    } else { visible = true; }
-    start();
+  /* marquees: clone the items once so the track loops seamlessly */
+  document.querySelectorAll('[data-marquee]').forEach(function (root) {
+    var track = root.querySelector('.mq-track');
+    if (!track || track.children.length === 0) return;
+    Array.prototype.slice.call(track.children).forEach(function (c) {
+      var d = c.cloneNode(true); d.setAttribute('aria-hidden', 'true'); d.removeAttribute('data-anim'); track.appendChild(d);
+    });
   });
   if (reduced) {
     document.querySelectorAll('[data-anim], .line').forEach(function (el) { el.classList.add('in'); });
