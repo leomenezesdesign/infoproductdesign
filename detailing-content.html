@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Social Media for Premium Detailing Shops · Infoproduct Design</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Oswald:wght@500;600&display=swap" />
 <meta name="description" content="Done-for-you social media, content, ads, website and Google reviews for premium detailing shops. Book a free 30-minute call." />
 <meta name="robots" content="noindex" />
 <meta property="og:title" content="We Manage Your Entire Social Media to Build Authority and Book More Ceramic & PPF Jobs" />
@@ -276,10 +277,87 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 .faq-dark .acc-item.open .acc-icon { background: var(--accent); color: var(--ink); }
 .faq-dark .acc-panel p { color: var(--muted); }
 
+/* ===== CAROUSELS ===== */
+.carousel { position: relative; margin-top: 44px; }
+.car-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 2px 10px; -webkit-overflow-scrolling: touch; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-track > * { flex: 0 0 auto; scroll-snap-align: start; }
+.reel-track .reel { width: calc((100% - 64px) / 5); }
+.post-track .post { width: 400px; }
+.car-btn { position: absolute; top: 50%; z-index: 3; width: 46px; height: 46px; margin-top: -34px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); background: rgba(13,13,13,.75); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; display: grid; place-items: center; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background .2s, border-color .2s; }
+.car-btn:hover { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+.car-btn.prev { left: -22px; } .car-btn.next { right: -22px; }
+.car-dots { display: flex; justify-content: center; gap: 8px; margin-top: 20px; }
+.car-dots i { width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,.18); transition: width .3s, background .3s; }
+.car-dots i.on { width: 28px; background: var(--accent); }
+
+/* ===== STATIC POSTS ===== */
+.post { position: relative; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; padding: 26px; display: flex; flex-direction: column; color: #fff; background: #111; border: 1px solid rgba(255,255,255,.06); }
+.post .ph { position: absolute; inset: 0; }
+.post .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.post .ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 25%, rgba(0,0,0,.82) 100%); }
+.post .handle { position: relative; z-index: 1; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+.post .body { position: relative; z-index: 1; margin-top: auto; }
+.post h4 { font-size: 29px; line-height: 1.1; font-weight: 600; letter-spacing: -.02em; }
+.post p { margin-top: 12px; font-size: 14.5px; line-height: 1.45; opacity: .85; }
+.post .pill { display: inline-block; margin-top: 16px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.5); font-size: 12px; }
+.post .brand { margin-top: 20px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.14); display: flex; justify-content: space-between; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; opacity: .7; }
+/* 1 · black & gold serif */
+.post.p1 { font-family: 'Playfair Display', Georgia, serif; }
+.post.p1 h4 { font-weight: 500; font-size: 31px; color: #f5ead0; }
+.post.p1 h4 em { font-style: italic; color: #d4b36a; }
+.post.p1 .pill { color: #d4b36a; border-color: rgba(212,179,106,.6); }
+.post.p1 .handle, .post.p1 .brand { color: #d4b36a; font-family: 'Manrope', sans-serif; }
+/* 2 · bronze gradient with framed photo */
+.post.p2 { background: linear-gradient(165deg, #7a5540 0%, #3a271d 55%, #1d130e 100%); }
+.post.p2 .ph { position: relative; inset: auto; border-radius: 14px; overflow: hidden; aspect-ratio: 1.35; margin: 14px 0 20px; }
+.post.p2 .ph::after { display: none; }
+.post.p2 h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.post.p2 .pill { background: #f3e7c6; color: #2a1c15; border: 0; font-weight: 600; }
+.post.p2 .body { margin-top: 0; }
+/* 3 · clean white sans over full photo */
+.post.p3 .ph::after { background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.88) 100%); }
+.post.p3 h4 { font-size: 32px; font-weight: 700; }
+/* 4 · deep navy editorial */
+.post.p4 { background: #0b1630; }
+.post.p4 .ph::after { background: linear-gradient(180deg, rgba(11,22,48,.15) 10%, rgba(11,22,48,.96) 75%); }
+.post.p4 h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 30px; }
+.post.p4 h4 em { font-style: italic; color: #9fc3ff; }
+.post.p4 .pill { color: #9fc3ff; border-color: rgba(159,195,255,.5); }
+/* 5 · cream minimal */
+.post.p5 { background: #f1ece2; color: #171717; }
+.post.p5 .ph { position: relative; inset: auto; width: 56%; aspect-ratio: 1; border-radius: 12px; overflow: hidden; margin: 14px 0 18px; }
+.post.p5 .ph::after { display: none; }
+.post.p5 .handle { color: #6b6253; }
+.post.p5 h4 { font-size: 28px; font-weight: 700; }
+.post.p5 p { color: #4a443b; opacity: 1; }
+.post.p5 .pill { border-color: #171717; color: #171717; }
+.post.p5 .brand { border-top-color: rgba(0,0,0,.15); color: #6b6253; opacity: 1; }
+.post.p5 .body { margin-top: 0; }
+/* 6 · charcoal, red accent, condensed uppercase */
+.post.p6 h4 { font-family: 'Oswald', 'Arial Narrow', sans-serif; font-weight: 600; text-transform: uppercase; font-size: 33px; letter-spacing: .01em; line-height: 1.02; }
+.post.p6 h4::before { content: ""; display: block; width: 44px; height: 3px; background: #e4322b; margin-bottom: 14px; }
+.post.p6 .pill { background: #e4322b; border: 0; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
+/* 7 · forest green with photo band */
+.post.p7 { background: #16302a; }
+.post.p7 .ph { position: relative; inset: auto; border-radius: 120px 120px 14px 14px; overflow: hidden; aspect-ratio: 1.15; margin: 14px 0 20px; }
+.post.p7 .ph::after { display: none; }
+.post.p7 h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; color: #e9f1ea; font-size: 28px; }
+.post.p7 .pill { color: #cfe3d3; border-color: rgba(207,227,211,.5); }
+.post.p7 .body { margin-top: 0; }
+/* 8 · black split with top photo */
+.post.p8 { background: #000; padding-top: 0; }
+.post.p8 .ph { position: relative; inset: auto; margin: 0 -26px 18px; aspect-ratio: 1.25; }
+.post.p8 .ph::after { background: linear-gradient(180deg, transparent 60%, #000 100%); }
+.post.p8 .handle { position: absolute; top: 20px; left: 26px; font-family: ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: .06em; text-transform: none; z-index: 2; }
+.post.p8 h4 { font-weight: 800; font-size: 30px; }
+.post.p8 .pill { background: #fff; color: #000; border: 0; font-weight: 700; }
+.post.p8 .body { margin-top: 0; }
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .steps { grid-template-columns: 1fr 1fr; }
-  .reel-row { grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .car-btn.prev { left: -8px; } .car-btn.next { right: -8px; }
 }
 @media (max-width: 980px) {
   .lp-hero { padding-top: 96px; }
@@ -297,16 +375,18 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   .display .aw, .hero-title .aw { line-height: 1.22; }
   .big-heading { font-size: clamp(26px, 6.8vw, 40px); }
   .lp-hero .hero-title { font-size: clamp(28px, 7.2vw, 40px); }
-  .reel-row { grid-template-columns: repeat(3, 1fr); }
-  .reel-row .reel:nth-child(n+4) { display: none; }
+  .reel-track .reel { width: 38%; }
+  .post-track .post { width: 78vw; max-width: 400px; }
+  .car-btn { display: none; }
   .mock-grid, .proof-grid, .about, .speak { grid-template-columns: 1fr; }
   .about .photo { min-height: 300px; }
   .section { padding: 70px 0; }
 }
 @media (max-width: 560px) {
   .steps { grid-template-columns: 1fr; }
-  .reel-row { grid-template-columns: 1fr 1fr; }
-  .reel-row .reel:nth-child(n+3) { display: none; }
+  .reel-track .reel { width: 62%; }
+  .post-track .post { width: 84vw; padding: 20px; }
+  .post h4, .post.p1 h4, .post.p3 h4, .post.p4 h4, .post.p6 h4, .post.p8 h4 { font-size: 24px; }
   .mock { padding: 22px 18px; }
   .phone { width: 250px; }
   .call-card, .focus-card, .book-card { padding: 28px 22px; }
@@ -393,10 +473,10 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
       </h2>
     </div>
     <div class="steps">
-      <div class="step" data-anim><img src="assets/detailing/feed-6.jpg" alt="" loading="lazy" /><span class="num">Step 01</span><div class="txt"><h3>Content Strategy</h3><p>We plan your content and messaging for the clients you want: ceramic, PPF and high-ticket work.</p></div></div>
-      <div class="step" data-anim><img src="assets/detailing/feed-2.jpg" alt="" loading="lazy" /><span class="num">Step 02</span><div class="txt"><h3>Video &amp; Image Production</h3><p>Scripts, cuts and edits from the work you already do in the shop. No camera skills needed.</p></div></div>
-      <div class="step" data-anim><img src="assets/detailing/feed-8.jpg" alt="" loading="lazy" /><span class="num">Step 03</span><div class="txt"><h3>Social Media Management</h3><p>We post and manage everything for you, consistently, with a feed that sells to buyers.</p></div></div>
-      <div class="step" data-anim><img src="assets/detailing/feed-9.jpg" alt="" loading="lazy" /><span class="num">Step 04</span><div class="txt"><h3>Client Funnel</h3><p>Ads, a website that converts and a Google reviews system, built to turn attention into booked jobs.</p></div></div>
+      <div class="step" data-anim><picture><source srcset="assets/detailing/step-1.webp" type="image/webp" /><img src="assets/detailing/step-1.jpg" alt="Content calendar, notebook with video ideas and a phone with an Instagram profile on a desk inside a detailing studio" loading="lazy" /></picture><span class="num">Step 01</span><div class="txt"><h3>Content Strategy</h3><p>We plan your content and messaging for the clients you want: ceramic, PPF and high-ticket work.</p></div></div>
+      <div class="step" data-anim><picture><source srcset="assets/detailing/step-2.webp" type="image/webp" /><img src="assets/detailing/step-2.jpg" alt="Videographer filming a detailer applying ceramic coating to a black sports car in a studio" loading="lazy" /></picture><span class="num">Step 02</span><div class="txt"><h3>Video &amp; Image Production</h3><p>Scripts, cuts and edits from the work you already do in the shop. No camera skills needed.</p></div></div>
+      <div class="step" data-anim><picture><source srcset="assets/detailing/step-3.webp" type="image/webp" /><img src="assets/detailing/step-3.jpg" alt="Social media manager holding a phone with a reels grid, with a scheduling dashboard on a laptop behind" loading="lazy" /></picture><span class="num">Step 03</span><div class="txt"><h3>Social Media Management</h3><p>We post and manage everything for you, consistently, with a feed that sells to buyers.</p></div></div>
+      <div class="step" data-anim><picture><source srcset="assets/detailing/step-4.webp" type="image/webp" /><img src="assets/detailing/step-4.jpg" alt="Shop owner with a tablet showing a full booking calendar while a client hands over car keys" loading="lazy" /></picture><span class="num">Step 04</span><div class="txt"><h3>Client Funnel</h3><p>Ads, a website that converts and a Google reviews system, built to turn attention into booked jobs.</p></div></div>
     </div>
     <div class="sec-cta" data-anim>
       <a href="#book" class="btn btn-accent">Book a 30-minute call <span class="arrow" aria-hidden="true"></span></a>
@@ -408,26 +488,133 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <section class="section" id="content" style="padding-top:0">
   <div class="container">
     <div class="center-head">
-      <p class="section-tag center" data-anim><span class="dot"></span> Video content</p>
+      <p class="section-tag center" data-anim><span class="dot"></span> Content strategy</p>
       <h2 class="display center big-heading">
-        <span class="line" data-anim><span>The kind of content that</span></span>
-        <span class="line" data-anim><span>wins <em>Premium Detailers</em> clients</span></span>
+        <span class="line" data-anim><span>The formats that win</span></span>
+        <span class="line" data-anim><span><em>Premium Detailers</em> clients</span></span>
       </h2>
-      <p class="lead" data-anim style="--d:200ms">Short, satisfying, high-production videos are what travel in this niche. This is the format we produce for your shop, every week.</p>
+      <p class="lead" data-anim style="--d:200ms">Short, satisfying videos are what travel in this niche. We study what's already going viral, then hand you the hooks, scripts and formats that fit your positioning, so every week you know exactly what to record. Editing, captions and posting are on us.</p>
     </div>
-    <div class="reel-row">
+    <div class="carousel" data-carousel>
+      <button class="car-btn prev" type="button" aria-label="Previous">&#8249;</button>
+      <div class="car-track reel-track">
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c1.webp" type="image/webp" /><img src="assets/detailing/short-c1.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>PPF install</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c2.webp" type="image/webp" /><img src="assets/detailing/short-c2.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Product &amp; process</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c3.webp" type="image/webp" /><img src="assets/detailing/short-c3.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Wheel detail ASMR</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c4.webp" type="image/webp" /><img src="assets/detailing/short-c4.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Foam wash</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c5.webp" type="image/webp" /><img src="assets/detailing/short-c5.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Before &amp; after</span></div>
-    </div>
-    <div class="reel-row second">
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c6.webp" type="image/webp" /><img src="assets/detailing/short-c6.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Ceramic coating</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c7.webp" type="image/webp" /><img src="assets/detailing/short-c7.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Satisfying clean</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c8.webp" type="image/webp" /><img src="assets/detailing/short-c8.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Transformation</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c9.webp" type="image/webp" /><img src="assets/detailing/short-c9.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Deep clean</span></div>
       <div class="reel" data-anim><picture><source srcset="assets/detailing/short-c10.webp" type="image/webp" /><img src="assets/detailing/short-c10.jpg" alt="" loading="lazy" /></picture><span class="play">▶</span><span class="cap"><b>Format</b>Interior detail</span></div>
+      </div>
+      <button class="car-btn next" type="button" aria-label="Next">&#8250;</button>
+      <div class="car-dots" aria-hidden="true"></div>
+    </div>
+    <div class="sec-cta" data-anim>
+      <a href="#book" class="btn btn-accent">Book a 30-minute call <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- STATIC POSTS -->
+<section class="section" id="posts" style="padding-top:0">
+  <div class="container">
+    <div class="center-head">
+      <p class="section-tag center" data-anim><span class="dot"></span> Static content</p>
+      <h2 class="display center big-heading">
+        <span class="line" data-anim><span>Additional <em>Image Content</em></span></span>
+        <span class="line" data-anim><span>We Produce</span></span>
+      </h2>
+      <p class="lead" data-anim style="--d:200ms">Educational posts that build authority between videos. Each one is designed in your shop’s own identity, with a hook that stops the scroll and a caption that pre-sells the job.</p>
+    </div>
+    <div class="carousel" data-carousel>
+      <button class="car-btn prev" type="button" aria-label="Previous">&#8249;</button>
+      <div class="car-track post-track">
+        <article class="post p1" data-anim>
+          <div class="ph"><img src="assets/detailing/post-porsche.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@noirdetail</span>
+          <div class="body">
+            <h4>A ceramic coating isn’t a <em>shield.</em></h4>
+            <p>It’s a sacrifice layer. That’s why the application matters more than the brand on the bottle.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Noir Detail Studio</span><span>@noirdetail</span></div>
+          </div>
+        </article>
+        <article class="post p2" data-anim>
+          <div class="ph"><img src="assets/detailing/post-ppf2.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@apexpaintprotection</span>
+          <div class="body">
+            <h4>PPF isn’t for people who baby their cars.</h4>
+            <p>It’s for people who actually drive them.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Apex Paint Protection</span><span>@apexpaintprotection</span></div>
+          </div>
+        </article>
+        <article class="post p3" data-anim>
+          <div class="ph"><img src="assets/detailing/feed-5.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@glosslab</span>
+          <div class="body">
+            <h4>Shiny isn’t the same as protected.</h4>
+            <p>A wax hides. A coating protects. Here’s how to tell which one you’re paying for.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Gloss Lab</span><span>@glosslab</span></div>
+          </div>
+        </article>
+        <article class="post p4" data-anim>
+          <div class="ph"><img src="assets/detailing/post-swirl.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@meridianautospa</span>
+          <div class="body">
+            <h4>Your paint was scratched <em>before</em> you left the dealership.</h4>
+            <p>Swirl marks from the prep wash are the rule, not the exception.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Meridian Auto Spa</span><span>@meridianautospa</span></div>
+          </div>
+        </article>
+        <article class="post p5" data-anim>
+          <div class="ph"><img src="assets/detailing/post-coat.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@studiofortyone</span>
+          <div class="body">
+            <h4>The most expensive detail is the one done twice.</h4>
+            <p>Why paint correction before coating is non-negotiable.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Studio Forty-One</span><span>@studiofortyone</span></div>
+          </div>
+        </article>
+        <article class="post p6" data-anim>
+          <div class="ph"><img src="assets/detailing/post-chips.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@velocityfilms</span>
+          <div class="body">
+            <h4>Not every car needs full-body PPF.</h4>
+            <p>Front end, rockers, mirrors. Where the rock chips actually happen.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Velocity Films</span><span>@velocityfilms</span></div>
+          </div>
+        </article>
+        <article class="post p7" data-anim>
+          <div class="ph"><img src="assets/detailing/post-bead.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@everwooddetailing</span>
+          <div class="body">
+            <h4>Water beading means nothing after six months.</h4>
+            <p>What actually tells you a coating is still working.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Everwood Detailing</span><span>@everwooddetailing</span></div>
+          </div>
+        </article>
+        <article class="post p8" data-anim>
+          <div class="ph"><img src="assets/detailing/feed-3.jpg" alt="" loading="lazy" /></div>
+          <span class="handle">@haloceramic</span>
+          <div class="body">
+            <h4>A $150 wash can cost you $1,500 in paint.</h4>
+            <p>What gas station brushes leave behind, and how to undo it.</p>
+            <span class="pill">Read the caption</span>
+            <div class="brand"><span>Halo Ceramic Co.</span><span>@haloceramic</span></div>
+          </div>
+        </article>
+      </div>
+      <button class="car-btn next" type="button" aria-label="Next">&#8250;</button>
+      <div class="car-dots" aria-hidden="true"></div>
     </div>
     <div class="sec-cta" data-anim>
       <a href="#book" class="btn btn-accent">Book a 30-minute call <span class="arrow" aria-hidden="true"></span></a>
@@ -690,10 +877,36 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     var c = { i: 0 };
     h.querySelectorAll('.line').forEach(function (line) { line.removeAttribute('data-anim'); wrapWords(line, c); });
   });
-  ['.steps', '.reel-row', '.mock-grid .col'].forEach(function (sel) {
+  ['.steps', '.reel-track', '.post-track', '.mock-grid .col'].forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (p) {
       Array.prototype.forEach.call(p.children, function (c, i) { if (c.hasAttribute('data-anim')) c.style.setProperty('--d', (i * 80) + 'ms'); });
     });
+  });
+
+  /* carousels */
+  document.querySelectorAll('[data-carousel]').forEach(function (root) {
+    var track = root.querySelector('.car-track'), dots = root.querySelector('.car-dots');
+    var items = Array.prototype.slice.call(track.children);
+    if (!items.length) return;
+    function step() { return items[0].getBoundingClientRect().width + 16; }
+    function perView() { return Math.max(1, Math.round(track.clientWidth / step())); }
+    function pages() { return Math.max(1, items.length - perView() + 1); }
+    function build() {
+      dots.innerHTML = '';
+      for (var i = 0; i < pages(); i++) { var d = document.createElement('i'); d.setAttribute('data-i', i); dots.appendChild(d); }
+      update();
+    }
+    function update() {
+      var i = Math.round(track.scrollLeft / step());
+      if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 2) i = pages() - 1;
+      Array.prototype.forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === Math.min(i, pages() - 1)); });
+    }
+    root.querySelector('.car-btn.prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    root.querySelector('.car-btn.next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    dots.addEventListener('click', function (e) { var d = e.target.closest('i'); if (d) track.scrollTo({ left: step() * +d.getAttribute('data-i'), behavior: 'smooth' }); });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', build);
+    build();
   });
   if (reduced) {
     document.querySelectorAll('[data-anim], .line').forEach(function (el) { el.classList.add('in'); });
