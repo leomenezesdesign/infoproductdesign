@@ -239,12 +239,13 @@ Headline: Pay Only If The Leads Are Good
 Description: 30 days free. You cover ad spend.
 CTA: Learn More
 
-**Video script (20–30s, 9:16 and 4:5)**
-0–2s  TEXT ON SCREEN: "Premium detailing shops 👇" over a slow push-in on a black Porsche being coated.
-2–8s  VO: "Let us show you how many people in your city searched for ceramic coating and PPF last month. Completely free."
-8–16s VO: "On one 30-minute call you'll see the real numbers, which competitors are paying for ads, and where your Google profile is losing those clients." B-roll: PPF squeegee, water beading, shop interior. On-screen: the three bullets.
-16–24s VO: "If you like what you see, we build the whole system: ads, website, content, reviews. If not, you keep the snapshot and owe us nothing."
-24–30s END CARD: "Free 30-min call. You keep the snapshot either way." + button.
+**Video (15–20s, 9:16 and 4:5, no voice: b-roll + text on screen, optional low music)**
+Card 1 (0–3s)   "PREMIUM DETAILING SHOPS 👇"           over: slow push-in on black Porsche, green light
+Card 2 (3–7s)   "Let us show you how many people in your city searched for ceramic & PPF last month."   over: coating close-up
+Card 3 (7–10s)  "Completely free."                      over: water beading
+Card 4 (10–14s) "If you like what you see, we build the whole system. Ads. Website. Content. Reviews."   over: PPF squeegee
+Card 5 (14–17s) "If not, you keep the snapshot and owe us nothing."   over: shop wide
+Card 6 (17–20s) "Book your free 30-min call ↓"          end card, dark bg, green accent
 
 ---
 
@@ -282,12 +283,17 @@ Headline: For Premium Detailing Shop Owners
 Description: Ads, website, content & reviews.
 CTA: Learn More
 
-**Video script (30–45s, founder to camera or VO over b-roll)**
-0–2s  TEXT: "Premium detailing shop owners 👇" + VO: "If you own a premium detailing shop, watch this."
-2–12s VO reads the 4 ❌ lines, fast, one on-screen caption each. B-roll: polishing, PPF install, a phone with Instagram likes, Google search bar typing "ceramic coating near me".
-12–26s VO reads the 4 ✅ lines. B-roll: ad mockup on a phone, website on mobile, Reels being filmed, Google reviews stacking.
-26–38s VO: "UTM on every link. Monthly report in two minutes. The founder on your calls. Month-to-month after ninety days."
-38–45s END CARD: "Free 30-min call. You keep the city snapshot either way." + button.
+**Video (25–35s, 9:16 and 4:5, no voice: b-roll + text on screen)**
+Card 1 (0–3s)   "PREMIUM DETAILING SHOP OWNER 👇"      over: polisher on black paint
+Card 2 (3–6s)   "You're the best in your city at the work."   over: coating close-up
+Card 3 (6–9s)   "❌ And still watch worse shops win the $3K–$8K jobs with ads"   over: phone showing a competitor's ad
+Card 4 (9–12s)  "❌ Tried an agency. Got a dentist's template with your logo on it."   over: generic website on a laptop
+Card 5 (12–15s) "❌ Post your installs. Get likes from detailers. Zero calls from Porsche owners."   over: phone with Instagram likes
+Card 6 (15–18s) "We only work with premium detailing shops."   over: shop wide
+Card 7 (18–22s) "✅ Ads for high-ticket jobs  ✅ Website that books  ✅ Content that sells  ✅ Reviews on autopilot"   over: PPF squeegee
+Card 8 (22–26s) "UTM on every link. Founder on every call. Month-to-month after 90 days."   over: water beading
+Card 9 (26–30s) "You are one system away from bays full of the jobs you want."   over: Porsche push-in
+Card 10 (30–34s) "Book your free 30-min call. Keep the city snapshot either way ↓"   end card
 
 ---
 
@@ -336,13 +342,19 @@ CTA: Learn More
 
 ---
 
-## Video production plan (no cases)
+## Video production plan (no cases, no voice)
+
+The reference videos have no narration: footage + text on screen. Ours is the same: AI b-roll from Magnific, the copy cut into cards, optional low music, end card. Nobody on camera.
 
 Don't fake proof. No AI "clients", no invented results, no fabricated before/after presented as our work. Meta flags it and the page already says we have no public cases.
 
-What converts in R1 and R2 is not proof: it's the niche callout in the first 2 seconds, the free low-risk offer, and the ❌/✅ structure. We can reproduce that with:
-1. **Founder to camera** (phone, shop-style dark background, captions) for the VO lines. Strongest trust, zero cost. Or VO only (Magnific audio_tts) if the founder is not on camera yet.
-2. **AI b-roll via Magnific** (video_generate, 9:16 and 4:5): ceramic coating application close-up, PPF squeegee on a hood, water beading, polishing, premium shop interior, phone typing "ceramic coating near me". Illustrative footage, same look as the page's photos (black car, green light).
-3. **Captions + end card** in edit.
+B-roll to generate (9:16, 5s each, dark premium shop, black car, green LED strip, same look as the page photos):
+1. porsche-pushin: slow push-in on a glossy black Porsche in a dark shop
+2. coating-closeup: gloved hand applying ceramic coating with an applicator block, macro
+3. water-beading: water beading and rolling off glossy black paint, macro
+4. ppf-squeegee: detailer squeegeeing clear PPF onto a hood
+5. polisher: dual-action polisher on black paint, sparks of light
+6. shop-wide: wide shot of a premium detailing bay, two cars, green light strip
+Extras for M2: phone-ad (hand holding a phone scrolling an Instagram feed), laptop-website (generic business website on a laptop), phone-likes (Instagram post with likes). These three can be stock (Magnific stock_search) instead of generated.
 
-Shots to generate first (6 clips, 5s each, 9:16): coating-closeup, ppf-squeegee, water-beading, polisher, shop-wide, phone-search.
+Edit: cards in Manrope, white on dark, green accent for ✅ and the CTA. Export 9:16 (Reels/Stories) and 4:5 (feed).
