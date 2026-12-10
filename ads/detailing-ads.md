@@ -197,3 +197,152 @@ Ad set 3 (later) — Retargeting: 180d site visitors of /detailing who didn't re
 Launch: angles 1, 2 and 3 first (3 ads per ad set), one image each. Add 4–6 after 7 days against the winner.
 Placements: Advantage+ with feeds, Reels and Stories. Supply 1:1 and 4:5 for feed, 9:16 for Reels/Stories.
 Budget: owner's call. Minimum for a readable test is ~$30–50/day per ad set.
+
+---
+---
+
+# Round 2 — Modeled from the 4 reference ads (Ad Library)
+
+Reference structures, in one line each:
+- **R1 The Ives Company (video, best converter):** "[Niche]: let us [do the work] for 2 weeks, completely free. We [do X, Y, Z]. If you like it, you become a client. If not, you owe nothing. Click to learn more." Headline: "Pay Only If You Love It". Risk reversal + niche callout. 4 sentences.
+- **R2 Danilo Burnett (video, best converter):** "[Niche]: You know [X] is essential, but you: ❌ ❌ ❌. After serving dozens of businesses, our agency offers: ✅ ✅ ✅ ✅. [How it works in 3 lines]. You are one [thing] away from changing your business. Schedule a call now!" Headline: "For Attorneys & Law Firm Owners".
+- **R3 Leadways short (image):** "[Niche person] struggling with [specific problem]: Learn how we are helping [niche] [outcome]. I will share our strategy and how to apply it to your [business] today. Click this ad and book a free Strategy Session." Headline: "For Supplement Founders". CTA: See Details.
+- **R4 Leadways long (image, proof-heavy):** numbers + client names + ✅ list + "this is what 6 years of specialization looks like" + "if your current agency only does X, click and book a free audit". Headline: "Google Ads For Supplement Brands". Long description repeating the offer.
+
+What all four share: the first line names the buyer by job title, the offer is free and low-risk, the headline is "For [niche]" or the risk reversal, and the CTA is a call. Only R4 relies on cases. We have none, so our proof is **demonstration** (the city snapshot) and **terms in writing** (founder, UTM, month-to-month).
+
+---
+
+## M1 — Modeled on The Ives Company (video)
+
+**Version A — true to the current offer (free call + city snapshot)**
+
+Premium Detailing Shops: let us show you exactly how many people in your city are searching for ceramic coating and PPF, completely free.
+
+On a 30-minute call we pull the real search volume for your city, the competitors already paying for ads, and where your Google profile and website are losing those clients. If you like what you see, we build the whole system for you: ads, website, content and reviews. If not, you keep the snapshot and owe us nothing.
+
+Click to learn more
+
+Headline: You Keep The Snapshot Either Way
+Description: Free 30-min call. No commitment.
+CTA: Learn More
+
+**Version B — full risk reversal, like the original (needs the offer on the page to change)**
+
+Premium Detailing Shops: let us run your ceramic & PPF ads for 30 days, completely free.
+
+We build the campaign, the landing page and the offer for the cars you actually want in your bays. You only pay for the ad spend. If the leads are good, you become a client and start paying. If not, you owe us nothing.
+
+Click to learn more
+
+Headline: Pay Only If The Leads Are Good
+Description: 30 days free. You cover ad spend.
+CTA: Learn More
+
+**Video script (20–30s, 9:16 and 4:5)**
+0–2s  TEXT ON SCREEN: "Premium detailing shops 👇" over a slow push-in on a black Porsche being coated.
+2–8s  VO: "Let us show you how many people in your city searched for ceramic coating and PPF last month. Completely free."
+8–16s VO: "On one 30-minute call you'll see the real numbers, which competitors are paying for ads, and where your Google profile is losing those clients." B-roll: PPF squeegee, water beading, shop interior. On-screen: the three bullets.
+16–24s VO: "If you like what you see, we build the whole system: ads, website, content, reviews. If not, you keep the snapshot and owe us nothing."
+24–30s END CARD: "Free 30-min call. You keep the snapshot either way." + button.
+
+---
+
+## M2 — Modeled on Danilo Burnett (video)
+
+Premium Detailing Shop Owner:
+
+You know you should be booking more ceramic coating and PPF jobs, but you:
+
+❌ Are the best in your city at the work, and still watch worse shops win the $3K–$8K jobs with ads
+
+❌ Have tried an agency before, and got a dentist's template with your logo on it
+
+❌ Post your installs, get likes from other detailers, and zero calls from BMW and Porsche owners
+
+❌ Have no idea how many people in your city are searching for ceramic and PPF right now
+
+We only work with premium detailing shops. Nothing else. So here's what we do:
+
+✅ Run Meta and Google ads built for high-ticket jobs, not $150 washes
+
+✅ Rebuild your website to turn a search into a booked appointment
+
+✅ Create content from the work you already do, scripted to sell the job to buyers
+
+✅ Ask every happy client for a Google review at the right moment
+
+Every link carries a UTM, so you trace every ceramic and PPF job back to the system. You get a monthly report you can read in 2 minutes and a strategy call with the founder, not an account manager. Month-to-month after the 90-day build.
+
+You are one system away from bays full of the jobs you actually want.
+
+Book your free 30-min call now. You'll leave with your city snapshot either way.
+
+Headline: For Premium Detailing Shop Owners
+Description: Ads, website, content & reviews.
+CTA: Learn More
+
+**Video script (30–45s, founder to camera or VO over b-roll)**
+0–2s  TEXT: "Premium detailing shop owners 👇" + VO: "If you own a premium detailing shop, watch this."
+2–12s VO reads the 4 ❌ lines, fast, one on-screen caption each. B-roll: polishing, PPF install, a phone with Instagram likes, Google search bar typing "ceramic coating near me".
+12–26s VO reads the 4 ✅ lines. B-roll: ad mockup on a phone, website on mobile, Reels being filmed, Google reviews stacking.
+26–38s VO: "UTM on every link. Monthly report in two minutes. The founder on your calls. Month-to-month after ninety days."
+38–45s END CARD: "Free 30-min call. You keep the city snapshot either way." + button.
+
+---
+
+## M3 — Modeled on Leadways short (image)
+
+Premium detailing shop owner tired of $150 washes filling your calendar:
+
+Learn how we are helping premium detailing shops in the US book more ceramic coating and PPF jobs with ads, a website, content and reviews built only for high-ticket work.
+
+I will show you the real search volume for ceramic and PPF in your city and how to put your shop in front of those car owners before your competitor does. Click this ad and book a free 30-min call.
+
+Headline: For Premium Detailing Shops
+Description: Free city snapshot on the call.
+CTA: Learn More
+
+**Image:** 4:5 and 1:1. Dark photo (hero Porsche or PPF install), big line top: "Premium detailing shops", bottom: "More ceramic & PPF. Fewer $150 washes." Small: "Free 30-min call".
+
+---
+
+## M4 — Modeled on Leadways long (image, proof-heavy) — proof by demonstration, no cases
+
+We don't have detailing case studies to show you yet. We'd rather earn yours.
+
+What we can show you today, on a free 30-minute call, is the real data for your city:
+
+✅ How many people searched for "ceramic coating" and "PPF" near you last month
+✅ Which detailing shops in your area are paying for ads right now, and what their ads get wrong
+✅ Where your Google profile and website are losing those clients today
+
+And what we put in writing if you hire us:
+
+✅ We only work with premium detailing shops. No restaurants, dentists or roofers.
+✅ The founder is on every strategy call. No account manager in between.
+✅ Every link carries a UTM, so every ceramic and PPF job is traceable to the system.
+✅ Month-to-month after the 90-day build. If we don't deliver, you leave.
+
+This is what a system built for one niche looks like: ads, website, content and reviews, run as one thing, for one shop per city.
+
+If your current marketing is a guy for ads, a guy for the site and nobody asking for reviews, click the ad and book the call. You keep the city snapshot whether you hire us or not.
+
+Headline: Marketing Built Only For Premium Detailers
+Description: Get your free city snapshot on a 30-min call with the founder. Real search volume, competitors running ads, where your profile leaks clients. No slides, no pitch. Keep it either way.
+CTA: Learn More
+
+**Image:** "report card" mock of the city snapshot (3 rows: searches/month, competitors running ads, profile score), dark bg, green accent, page's typography.
+
+---
+
+## Video production plan (no cases)
+
+Don't fake proof. No AI "clients", no invented results, no fabricated before/after presented as our work. Meta flags it and the page already says we have no public cases.
+
+What converts in R1 and R2 is not proof: it's the niche callout in the first 2 seconds, the free low-risk offer, and the ❌/✅ structure. We can reproduce that with:
+1. **Founder to camera** (phone, shop-style dark background, captions) for the VO lines. Strongest trust, zero cost. Or VO only (Magnific audio_tts) if the founder is not on camera yet.
+2. **AI b-roll via Magnific** (video_generate, 9:16 and 4:5): ceramic coating application close-up, PPF squeegee on a hood, water beading, polishing, premium shop interior, phone typing "ceramic coating near me". Illustrative footage, same look as the page's photos (black car, green light).
+3. **Captions + end card** in edit.
+
+Shots to generate first (6 clips, 5s each, 9:16): coating-closeup, ppf-squeegee, water-beading, polisher, shop-wide, phone-search.
