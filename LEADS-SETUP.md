@@ -26,11 +26,16 @@ A notificação chega como push normal do sistema, mesmo com tudo fechado, e toc
 Observação: o CallMeBot é um serviço gratuito e não oficial. Funciona bem para avisos pessoais, mas pode
 atrasar em horário de pico. O e-mail continua chegando sempre, como garantia.
 
-### Alternativa oficial (WhatsApp Cloud API)
-Para usar a API oficial da Meta, crie um app no developers.facebook.com com o produto WhatsApp, pegue
-`WA_TOKEN` (token permanente), `WA_PHONE_ID` (id do número remetente) e crie um template com 3 variáveis
-(nome, telefone, página). Preencha `WA_TOKEN`, `WA_PHONE_ID`, `WA_TO` (seu número) e `WA_TEMPLATE` (nome do
-template) nas Propriedades do script. Mais trabalho, mas sem depender de terceiros.
+### WhatsApp oficial (Cloud API) — já configurado na Meta
+App "Leads Detailing" (2631200877360977), conta de teste 1154876680852639, número +1 555-635-7295.
+Template `lead_detailing` (pt_BR, utilidade, 3 variáveis: nome, telefone, página).
+Propriedades do script:
+- `WA_TOKEN` = token permanente do usuário do sistema "Leads" (guarde no Apps Script, não no repositório)
+- `WA_PHONE_ID` = `1423711884166672`
+- `WA_TO` = `5561999025095`
+- `WA_TEMPLATE` = `lead_detailing`
+- `WA_TEMPLATE_LANG` = `pt_BR`
+O número de teste envia só para números cadastrados no campo "Para" do app (até 5), sem custo.
 
 ### Telegram (opcional)
 `@BotFather` → `/newbot` → token em `TELEGRAM_BOT_TOKEN`; mande `/start` ao bot; rode `telegramChatId` e
