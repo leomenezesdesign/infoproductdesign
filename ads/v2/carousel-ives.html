@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(Inter-ExtraBold.otf);font-weight:800}
+@font-face{font-family:Inter;src:url(Inter-Bold.otf);font-weight:700}
+@font-face{font-family:Inter;src:url(Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Inter;src:url(Inter-Medium.otf);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:var(--H,1920px);background:#F4EFE6;font-family:Inter,"Noto Color Emoji",sans-serif;overflow:hidden}
+.stage{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);height:1460px}
+.label{position:absolute;top:0;left:0;right:0;text-align:center;font-size:30px;font-weight:600;letter-spacing:6px;color:#8C7A3E}
+.label:after{content:"";display:block;width:70px;height:3px;background:#8C7A3E;margin:16px auto 0}
+.car{position:absolute;top:110px;left:0;right:0;height:760px;overflow:hidden}
+.ph{position:absolute;top:50%;left:50%;width:380px;height:676px;border-radius:40px;overflow:hidden;background:#111;box-shadow:0 20px 50px rgba(0,0,0,.25);transform:translate(-50%,-50%)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .chip{position:absolute;top:22px;left:22px;background:rgba(0,0,0,.55);color:#fff;font-size:22px;font-weight:600;padding:8px 16px;border-radius:999px;}
+.ph .cap{position:absolute;left:0;right:0;bottom:60px;text-align:center;color:#fff;font-size:30px;font-weight:700;line-height:1.25;padding:0 24px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.dots{position:absolute;top:900px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.dots i{width:12px;height:12px;border-radius:50%;background:#C9C2B4;display:block}
+.dots i.on{background:#2b2b2b}
+.copy{position:absolute;top:990px;left:0;right:0;text-align:center}
+.h1{font-size:54px;font-weight:800;color:#141414;letter-spacing:-1px;line-height:1.15}
+.h2{display:inline-block;margin-top:14px;font-size:54px;font-weight:800;color:#8C7A3E;letter-spacing:-1px;line-height:1.15;padding:4px 18px;position:relative}
+.h2:before,.h2:after{content:"";position:absolute;top:0;bottom:0;width:3px;background:#8C7A3E}
+.h2:before{left:0}.h2:after{right:0}
+.h2 b{position:absolute;width:11px;height:11px;border-radius:50%;background:#8C7A3E}
+.sub{margin-top:28px;font-size:34px;font-weight:500;color:#444;line-height:1.3}
+.btn{display:inline-block;margin-top:56px;background:#141414;color:#fff;font-size:40px;font-weight:700;padding:26px 60px;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+</style></head><body>
+<div class="stage">
+  <div class="label">PREMIUM DETAILING SHOPS IN THE US</div>
+  <div class="car" id="car"></div>
+  <div class="dots" id="dots"></div>
+  <div class="copy">
+    <div class="h1">We Show You Your City's<br>Ceramic &amp; PPF Demand</div><br>
+    <div class="h2">on a 30-min Call, Completely Free</div>
+    <div class="sub">If you like what you see, we build the whole system:<br>ads, website, content and reviews.</div><br>
+    <div class="btn">Click to Learn More</div>
+  </div>
+</div>
+<script>
+const SL=[
+ {dir:'04-ppf-squeegee',chip:'Content',cap:'Full-front PPF install'},
+ {dir:'02-coating-closeup',chip:'Ads',cap:'Ceramic coating offer'},
+ {dir:'01-porsche-pushin',chip:'Website',cap:'From search to booking'},
+ {dir:'03-water-beading',chip:'Reviews',cap:'Every client asked'},
+ {dir:'06-shop-wide',chip:'Content',cap:'Your shop, buyer\'s view'}];
+const N=SL.length, STEP=380+40, HOLD=2.4, MOVE=0.6, FPS=30;
+const car=document.getElementById('car'), dots=document.getElementById('dots');
+const els=SL.map((s,i)=>{const d=document.createElement('div');d.className='ph';
+ d.innerHTML=`<img id="im${i}" src="frames/${s.dir}/001.jpg"><div class="chip">${s.chip}</div><div class="cap">${s.cap}</div>`;car.appendChild(d);
+ const o=document.createElement('i');dots.appendChild(o);return d;});
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+window.setT=function(t){
+ const cyc=HOLD+MOVE, k=Math.floor(t/cyc), ph=t-k*cyc;
+ const pos=k+(ph>HOLD?ease((ph-HOLD)/MOVE):0); // continuous slide index
+ const fr=Math.floor(t*FPS)%150+1;
+ els.forEach((d,i)=>{let rel=i-pos; // -2..2 visible
+  rel=((rel%N)+N)%N; if(rel>N/2) rel-=N;
+  const s=Math.abs(rel)<0.5?1-0.15*Math.abs(rel)*2:0.85, x=rel*STEP;
+  d.style.transform=`translate(calc(-50% + ${x}px),-50%) scale(${s.toFixed(3)})`;
+  d.style.opacity=Math.abs(rel)>1.6?0:1; d.style.zIndex=Math.abs(rel)<0.5?2:1;
+  d.querySelector('img').src=`frames/${SL[i].dir}/${String(fr).padStart(3,'0')}.jpg`;});
+ const cur=((Math.round(pos)%N)+N)%N;[...dots.children].forEach((o,i)=>o.className=i===cur?'on':'');
+};
+setT(0);
+</script></body></html>

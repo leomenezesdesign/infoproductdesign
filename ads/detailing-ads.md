@@ -369,3 +369,22 @@ Outputs in `ads/out/`:
 - M1-ives-9x16.mp4 (19.5s, Reels/Stories) and M1-ives-4x5.mp4 (feed)
 - M2-burnett-9x16.mp4 (32.8s) and M2-burnett-4x5.mp4
 Known v1 notes: the PPF clip shows an AI-invented logo on the detailer's shirt (regenerate or crop before launch); the 3 "negative" cards in M2 reuse detailing b-roll instead of phone/laptop stock; no music yet.
+
+---
+
+## v2 — Modeled on the actual reference videos (after watching them)
+
+What the references really are:
+- **Burnett (video):** raw behind-the-scenes phone footage of the crew setting up lights at a client's office, with a **static text block** on top for the whole clip: emoji, "What LAWYERS get" black pill, "From our $1,500/mo package" black pill, white box with 4 ✅, green "👇 Click learn more 👇" button. Looks like a feed post, not a cinematic edit.
+- **Ives (video):** cream "website-like" layout: gold spaced-caps label "PLASTIC SURGEONS IN CONNECTICUT", a **carousel of 3 phone frames** playing client Reels, dot indicator, offer text with the free line highlighted in gold between brackets, black "Click to Learn More" button.
+- **Leadways (image):** white background, "Supplement Founder or Marketing Manager:" in black pills, lead sentence with purple highlights, 4 ✅, purple button.
+
+Common pattern: a static UI-style card with the whole message visible at once (niche callout pill, offer, ✅ list, button). Footage is just "proof of work" behind or inside the card.
+
+Outputs in `ads/out/` (sources in `ads/v2/`, rendered with Playwright + ffmpeg):
+- `V2-M2-burnett-1080x1920.mp4` / `-1080x1350.mp4` (15s): shop b-roll loop + static overlay "What PREMIUM DETAILERS get / From our Detailing Growth System / ✅ ×4 / 👇 Click learn more to book your free call 👇". Overlay: `ads/v2/overlay-burnett.html`.
+- `V2-M1-ives-1080x1920.mp4` / `-1080x1350.mp4` (15s): cream layout, label "PREMIUM DETAILING SHOPS IN THE US", carousel of 5 phones (Content / Ads / Website / Reviews / Content) playing the b-roll with Reels-style captions, "We Show You Your City's Ceramic & PPF Demand / on a 30-min Call, Completely Free / If you like what you see, we build the whole system" + black button. Page: `ads/v2/carousel-ives.html`, frames via `capture.js`.
+- `M3-leadways-4x5.png` / `-1x1.png` / `-9x16.png`: "Premium Detailing Shop Owner: Do these 4 things before spring, or the shop across town books the ceramic & PPF jobs instead of you" + 4 ✅ + green "Get your free city snapshot" button. Page: `ads/v2/static-leadways.html`.
+
+Re-render: `node ads/v2/shot.js <html> <out.png> 1080 1920 [1=transparent]` for stills/overlays; `node ads/v2/capture.js ads/v2/carousel-ives.html <dir> 1080 1920 15` then ffmpeg `-framerate 30 -i <dir>/f%04d.png`.
+Note: the Burnett reference uses real behind-the-scenes footage. When you have a real shoot at a shop, swap the b-roll loop for that: it is the strongest version.
