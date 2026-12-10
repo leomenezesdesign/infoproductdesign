@@ -482,7 +482,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     </div>
     <div class="steps">
       <div class="step" data-anim><picture><source srcset="assets/detailing/step-1.webp" type="image/webp" /><img src="assets/detailing/step-1.jpg" alt="Content calendar, notebook with video ideas and a phone with an Instagram profile on a desk inside a detailing studio" loading="lazy" /></picture><span class="num">Step 01</span><div class="txt"><h3>Content Strategy</h3><p>We plan your content and messaging for the clients you want: ceramic, PPF and high-ticket work.</p></div></div>
-      <div class="step" data-anim><picture><source srcset="assets/detailing/step-2.webp" type="image/webp" /><img src="assets/detailing/step-2.jpg" alt="Videographer filming a detailer applying ceramic coating to a black sports car in a studio" loading="lazy" /></picture><span class="num">Step 02</span><div class="txt"><h3>Video &amp; Image Production</h3><p>Scripts, cuts and edits from the work you already do in the shop. No camera skills needed.</p></div></div>
+      <div class="step" data-anim><picture><source srcset="assets/detailing/step-2.webp" type="image/webp" /><img src="assets/detailing/step-2.jpg" alt="Detailer applying ceramic coating while a phone on a small tripod records the process in his shop" loading="lazy" /></picture><span class="num">Step 02</span><div class="txt"><h3>Video &amp; Image Production</h3><p>Scripts, cuts and edits from the work you already do in the shop. No camera skills needed.</p></div></div>
       <div class="step" data-anim><picture><source srcset="assets/detailing/step-3.webp" type="image/webp" /><img src="assets/detailing/step-3.jpg" alt="Social media manager holding a phone with a reels grid, with a scheduling dashboard on a laptop behind" loading="lazy" /></picture><span class="num">Step 03</span><div class="txt"><h3>Social Media Management</h3><p>We post and manage everything for you, consistently, with a feed that sells to buyers.</p></div></div>
       <div class="step" data-anim><picture><source srcset="assets/detailing/step-4.webp" type="image/webp" /><img src="assets/detailing/step-4.jpg" alt="Shop owner with a tablet showing a full booking calendar while a client hands over car keys" loading="lazy" /></picture><span class="num">Step 04</span><div class="txt"><h3>Client Funnel</h3><p>Ads, a website that converts and a Google reviews system, built to turn attention into booked jobs.</p></div></div>
     </div>
@@ -915,6 +915,26 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
     track.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', build);
     build();
+    /* autoplay: one card every few seconds, pauses while the user is interacting or the carousel is off-screen */
+    var timer = null, paused = false, visible = false, resumeAt = 0;
+    function advance() {
+      if (paused || !visible || Date.now() < resumeAt) return;
+      var max = track.scrollWidth - track.clientWidth;
+      if (track.scrollLeft >= max - 2) track.scrollTo({ left: 0, behavior: 'smooth' });
+      else track.scrollBy({ left: step(), behavior: 'smooth' });
+    }
+    function start() { if (!timer && !reduced) timer = setInterval(advance, 3800); }
+    function hold(ms) { resumeAt = Date.now() + (ms || 8000); }
+    root.addEventListener('mouseenter', function () { paused = true; });
+    root.addEventListener('mouseleave', function () { paused = false; });
+    root.addEventListener('touchstart', function () { hold(9000); }, { passive: true });
+    root.addEventListener('pointerdown', function () { hold(9000); }, { passive: true });
+    root.querySelectorAll('.car-btn').forEach(function (b) { b.addEventListener('click', function () { hold(9000); }); });
+    dots.addEventListener('click', function () { hold(9000); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: .35 }).observe(root);
+    } else { visible = true; }
+    start();
   });
   if (reduced) {
     document.querySelectorAll('[data-anim], .line').forEach(function (el) { el.classList.add('in'); });
