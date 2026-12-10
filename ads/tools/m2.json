@@ -1,0 +1,43 @@
+{"cards": [
+ {"clip": "../broll/05-polisher.mp4", "ss": 0, "dur": 3.0, "y": 0.58, "lines": [
+   {"text": "PREMIUM DETAILING", "size": 84, "color": "0x82FF1F"},
+   {"text": "SHOP OWNER", "size": 84, "color": "0x82FF1F"},
+   {"text": "↓", "size": 110, "color": "0x82FF1F", "font": "sym", "box": false, "gap": 10}]},
+ {"clip": "../broll/02-coating-closeup.mp4", "ss": 0, "dur": 3.0, "y": 0.58, "lines": [
+   {"text": "You're the best in your city", "size": 66},
+   {"text": "at the work.", "size": 66}]},
+ {"clip": "../broll/01-porsche-pushin.mp4", "ss": 0, "dur": 3.5, "y": 0.58, "lines": [
+   {"text": "✕", "size": 84, "color": "0xFF5A5A", "font": "sym", "box": false, "gap": 12},
+   {"text": "And still watch worse shops", "size": 60},
+   {"text": "win the $3K–$8K jobs with ads.", "size": 60}]},
+ {"clip": "../broll/06-shop-wide.mp4", "ss": 0, "dur": 3.5, "y": 0.58, "lines": [
+   {"text": "✕", "size": 84, "color": "0xFF5A5A", "font": "sym", "box": false, "gap": 12},
+   {"text": "Tried an agency. Got a dentist's", "size": 58},
+   {"text": "template with your logo on it.", "size": 58}]},
+ {"clip": "../broll/03-water-beading.mp4", "ss": 0, "dur": 4.0, "y": 0.58, "lines": [
+   {"text": "✕", "size": 84, "color": "0xFF5A5A", "font": "sym", "box": false, "gap": 12},
+   {"text": "Post your installs. Get likes", "size": 58},
+   {"text": "from detailers. Zero calls", "size": 58},
+   {"text": "from Porsche owners.", "size": 58}]},
+ {"clip": "../broll/06-shop-wide.mp4", "ss": 1.5, "dur": 3.0, "y": 0.58, "lines": [
+   {"text": "We only work with", "size": 70},
+   {"text": "premium detailing shops.", "size": 70, "color": "0x82FF1F"}]},
+ {"clip": "../broll/04-ppf-squeegee.mp4", "ss": 0, "dur": 4.5, "y": 0.58, "lines": [
+   {"text": "✓  Ads for high-ticket jobs", "size": 56, "font": "x"},
+   {"text": "✓  Website that books", "size": 56},
+   {"text": "✓  Content that sells the job", "size": 56},
+   {"text": "✓  Reviews on autopilot", "size": 56}]},
+ {"clip": "../broll/03-water-beading.mp4", "ss": 1.0, "dur": 4.0, "y": 0.58, "lines": [
+   {"text": "UTM on every link.", "size": 60},
+   {"text": "Founder on every call.", "size": 60},
+   {"text": "Month-to-month after 90 days.", "size": 60}]},
+ {"clip": "../broll/01-porsche-pushin.mp4", "ss": 1.0, "dur": 3.5, "y": 0.58, "lines": [
+   {"text": "You are one system away", "size": 62},
+   {"text": "from bays full of the jobs", "size": 62},
+   {"text": "you actually want.", "size": 62, "color": "0x82FF1F"}]},
+ {"end": true, "dur": 3.5, "y": 0.47, "by": 0.60, "button": "Book your free 30-min call", "lines": [
+   {"text": "Built only for", "size": 60, "font": "m", "box": false},
+   {"text": "premium detailers.", "size": 60, "font": "m", "box": false},
+   {"text": "You keep the city snapshot", "size": 44, "font": "m", "color": "0xBBBBBB", "box": false, "gap": 30},
+   {"text": "either way.", "size": 44, "font": "m", "color": "0xBBBBBB", "box": false}]}
+]}
