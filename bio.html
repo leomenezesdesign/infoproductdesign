@@ -157,7 +157,7 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
       <div class="row"><div><b data-i18n="o1_t">Social media para estéticas automotivas</b><span data-i18n="o1_s">Conteúdo, anúncios e site, tudo feito por nós.</span></div><span class="btn"><span data-i18n="cta">Acessar</span> →</span></div>
     </a>
     <a class="offer" data-anim style="--d:60ms" href="/v2" data-region="br">
-      <div class="img"><picture><source srcset="assets/bio/banner-infoproduct.webp" type="image/webp" /><img src="assets/bio/banner-infoproduct.jpg" alt="Landing pages and design for digital products" /></picture></div>
+      <div class="img"><picture><source id="ip-webp" srcset="assets/bio/banner-infoproduct.webp" type="image/webp" /><img id="ip-img" src="assets/bio/banner-infoproduct.jpg" alt="Landing pages and design for digital products" /></picture></div>
       <div class="row"><div><b data-i18n="o2_t">Infoproduct Design</b><span data-i18n="o2_s">Landing pages e design para infoprodutos, do zero à entrega.</span></div><span class="btn"><span data-i18n="cta">Acessar</span> →</span></div>
     </a>
   </section>
@@ -211,6 +211,9 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
     var d = T[l] || T.pt;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
     document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+    /* the PT banner has no USD price badge */
+    var ipw = document.getElementById('ip-webp'), ipi = document.getElementById('ip-img');
+    if (ipw && ipi) { var v = l === 'en' ? '' : '-pt'; ipw.srcset = 'assets/bio/banner-infoproduct' + v + '.webp'; ipi.src = 'assets/bio/banner-infoproduct' + v + '.jpg'; }
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === l); });
     document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
       var isQuote = a.classList.contains('primary');
