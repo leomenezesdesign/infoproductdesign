@@ -203,7 +203,7 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
     pt: { hi: 'Ol%C3%A1%2C%20Leo!%20Vim%20pelo%20seu%20link%20da%20bio.', quote: 'Ol%C3%A1%2C%20Leo!%20Gostaria%20de%20um%20or%C3%A7amento.' },
     en: { hi: 'Hi%20Leo!%20I%20found%20you%20through%20your%20bio%20link.', quote: 'Hi%20Leo!%20I%27d%20like%20a%20quote.' }
   };
-  function setLang(l) {
+  function setLang(l, persist) {
     var d = T[l] || T.pt;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
     document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
@@ -212,9 +212,9 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
       var isQuote = a.classList.contains('primary');
       a.href = 'https://wa.me/5561999025095?text=' + (isQuote ? WA[l].quote : WA[l].hi);
     });
-    try { localStorage.setItem('bio-lang', l); } catch (x) {}
+    if (persist) { try { localStorage.setItem('bio-lang', l); } catch (x) {} }
   }
-  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); }); });
+  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); }); });
   var saved = null; try { saved = localStorage.getItem('bio-lang'); } catch (x) {}
   var initial = saved || ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
   setLang(initial);
@@ -222,7 +222,12 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
 
   /* region: BR sees the Infoproduct offer and portfolio, everyone else sees the detailing offer and services.
      Order: ?region= override, then Vercel geo (/api/geo), then browser language as a fallback. */
-  function setRegion(r) { document.documentElement.setAttribute('data-region', r === 'br' ? 'br' : 'us'); }
+  function setRegion(r) {
+    r = r === 'br' ? 'br' : 'us';
+    document.documentElement.setAttribute('data-region', r);
+    /* language follows the country unless the visitor picked one with the toggle */
+    if (!saved) setLang(r === 'br' ? 'pt' : 'en');
+  }
   var q = null; try { q = new URLSearchParams(location.search).get('region'); } catch (x) {}
   var langGuess = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'br' : 'us';
   if (q === 'br' || q === 'us') { setRegion(q); }
