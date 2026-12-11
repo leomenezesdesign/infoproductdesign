@@ -212,10 +212,10 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
       var isQuote = a.classList.contains('primary');
       a.href = 'https://wa.me/5561999025095?text=' + (isQuote ? WA[l].quote : WA[l].hi);
     });
-    if (persist) { try { localStorage.setItem('bio-lang', l); } catch (x) {} }
+    if (persist) { try { sessionStorage.setItem('bio-lang', l); } catch (x) {} }
   }
   document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); }); });
-  var saved = null; try { saved = localStorage.getItem('bio-lang'); } catch (x) {}
+  var saved = null; try { localStorage.removeItem('bio-lang'); saved = sessionStorage.getItem('bio-lang'); } catch (x) {}
   var initial = saved || ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
   setLang(initial);
 
@@ -230,7 +230,7 @@ html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="
   }
   var q = null; try { q = new URLSearchParams(location.search).get('region'); } catch (x) {}
   var langGuess = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'br' : 'us';
-  if (q === 'br' || q === 'us') { setRegion(q); }
+  if (q === 'br' || q === 'us') { saved = null; setRegion(q); }
   else {
     var decided = false;
     var fallback = setTimeout(function () { if (!decided) { decided = true; setRegion(langGuess); } }, 1500);
