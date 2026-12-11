@@ -72,7 +72,7 @@ h1 .sep { color: var(--muted); font-weight: 300; margin: 0 8px; }
 
 /* offer cards */
 .offers { margin-top: 22px; display: grid; gap: 16px; }
-.offer { display: block; border-radius: 24px; overflow: hidden; background: var(--card); border: 1px solid var(--line); transition: transform .3s var(--ease), border-color .2s; }
+.offer { border-radius: 24px; overflow: hidden; background: var(--card); border: 1px solid var(--line); transition: transform .3s var(--ease), border-color .2s; }
 .offer:hover { transform: translateY(-3px); border-color: var(--line-2); }
 .offer .img { aspect-ratio: 1180 / 540; overflow: hidden; }
 .offer .img img { width: 100%; height: 100%; object-fit: cover; }
@@ -102,7 +102,6 @@ h1 .sep { color: var(--muted); font-weight: 300; margin: 0 8px; }
 
 html:not([data-region]) [data-region] { display: none; }
 html[data-region="br"] [data-region="us"], html[data-region="us"] [data-region="br"] { display: none !important; }
-html[data-region="br"].lang-en [data-en-show] { display: block !important; }
 [data-anim] { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: var(--d, 0ms); }
 [data-anim].in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { [data-anim] { opacity: 1; transform: none; transition: none; } .badge i { animation: none; } }
@@ -153,7 +152,7 @@ html[data-region="br"].lang-en [data-en-show] { display: block !important; }
   </section>
 
   <section class="offers">
-    <a class="offer" data-anim style="--d:60ms" href="/detailing-content" data-region="us" data-en-show>
+    <a class="offer" data-anim style="--d:60ms" href="/detailing-content" data-region="us">
       <div class="img"><picture><source srcset="assets/bio/banner-detailing.webp" type="image/webp" /><img src="assets/bio/banner-detailing.jpg" alt="Social media for premium detailing shops" /></picture></div>
       <div class="row"><div><b data-i18n="o1_t">Social media para estéticas automotivas</b><span data-i18n="o1_s">Conteúdo, anúncios e site, tudo feito por nós.</span></div><span class="btn"><span data-i18n="cta">Acessar</span> →</span></div>
     </a>
@@ -208,7 +207,6 @@ html[data-region="br"].lang-en [data-en-show] { display: block !important; }
     var d = T[l] || T.pt;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
     document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-    document.documentElement.classList.toggle('lang-en', l === 'en');
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === l); });
     document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
       var isQuote = a.classList.contains('primary');
