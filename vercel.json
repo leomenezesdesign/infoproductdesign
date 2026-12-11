@@ -1,11 +1,6 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "git": {
-    "deploymentEnabled": {
-      "claude/landing-page-animations-6zA4Q": false
-    }
-  },
   "headers": [
     {
       "source": "/sw.js",
