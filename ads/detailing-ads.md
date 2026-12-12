@@ -419,7 +419,7 @@ Card copy (on-screen):
 
 Outputs: `ads/out/december/december-{std,xmas}-1080x{1920,1350}.mp4`
 
-Caption (final, for these ads only — the recording-day offer applies to whoever comes from them):
+Caption (final, for these ads only — LP: https://infoproductsdesigns.com/detailing-december):
 
 > Premium Detailing Shop Owner: December offer, 50% off for new clients.
 >
@@ -427,12 +427,12 @@ Caption (final, for these ads only — the recording-day offer applies to whoeve
 >
 > We script, edit and post everything for you: 3 videos per week on Instagram, TikTok, Facebook and YouTube, plus a website built to book ceramic & PPF jobs and Instagram & Facebook ads that bring high-ticket work to your bays.
 >
-> 50% off your first month if you start in December.
+> Regular price $3,000/mo. For new clients who start in December: just $1,500/mo, everything included.
 >
 > Click to learn more
 
-Headline: "December: 50% off for new clients" · Description: "One recording day = 2 months of content"
+Headline: "From $3,000 to $1,500/mo in December" · Description: "One recording day = 2 months of content"
 
-Christmas version: same caption, first line "Premium Detailing Shop Owner: Christmas offer, 50% off for new clients." and last offer line "50% off your first month if you start before Christmas."
+Christmas version: same caption, first line "Premium Detailing Shop Owner: Christmas offer, 50% off for new clients." and offer line "For new clients who start before Christmas: just $1,500/mo, everything included."
 
-Note: the landing pages still say "you send us the raw footage". Whoever comes from these ads is promised the recording day, so the LP (or a dedicated variant) must say the same.
+LP: `detailing-december.html` (clone of `detailing-content.html`): red offer pill + recording-day hero, step 02 "Recording Day", offer section "$3,000 → $1,500/mo" with the 5 inclusions, FAQ 02/03 rewritten, lead source `/detailing-december`. Deploys from main (cleanUrls).
