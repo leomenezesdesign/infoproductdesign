@@ -54,6 +54,14 @@ Creatives (PAC: 9:16 on Stories/Reels, 4:5 elsewhere; LP /detailing-december; Ad
 | Miami | Christmas | 1213851711606358 | 120253091197210551 |
 | Los Angeles | Christmas | 1629713661753599 | 120253091197110551 |
 
-Ads: NOT created. ads_create_ad and ads_update_entity return Meta permission error 10/5258008
-("This app is not authorized to access the Graph API. It is restricted to MCP server access only") since 2026-12-12.
-Draft copies made by duplication carried the old Ives creatives and were discarded. Retry scheduled (trig_01EfWJtfJar1KKLVZzk9C3ma).
+Ads (published 2026-12-12 ~22:30 UTC, after the user asked for US-wide delivery instead of per-city):
+
+| Object | Name | ID |
+|---|---|---|
+| Ad set | DET \| US \| December offer (US, 25-60, A+ audience, A+ placements, Lead on pixel 913102285202939, R$40/day) | 120253137123690551 |
+| Ad | DET \| US \| December offer \| Ives card (creative 2152642498949204, inline PAC) | 120253137130070551 |
+| Ad | DET \| US \| Christmas offer \| Ives card (creative 1419354380031407, inline PAC) | 120253137132550551 |
+
+Notes: ads_create_ad with creative_id and ads_update_entity fail with Meta permission error 10/5258008 since 2026-12-12;
+creating the ad with an inline asset_feed_spec (object_story_spec page/IG + videos + PAC rules) works. The 4 city-scoped
+creatives above are unused. Draft duplicates of the Ives ads were discarded.
