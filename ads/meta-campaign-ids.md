@@ -56,5 +56,4 @@ Creatives (PAC: 9:16 on Stories/Reels, 4:5 elsewhere; LP /detailing-december; Ad
 
 Ads: NOT created. ads_create_ad and ads_update_entity return Meta permission error 10/5258008
 ("This app is not authorized to access the Graph API. It is restricted to MCP server access only") since 2026-12-12.
-Draft copies 120253136453870551 / 120253136457820551 / 120253136457890551 / 120253136457930551 were created by
-duplication but still carry the OLD Ives creatives; do not publish them.
+Draft copies made by duplication carried the old Ives creatives and were discarded. Retry scheduled (trig_01EfWJtfJar1KKLVZzk9C3ma).
