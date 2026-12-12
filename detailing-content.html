@@ -36,6 +36,8 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <style>
+/* no reveal animations: everything visible on load */
+[data-anim], .aw { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
 /* ===== DETAILING LP (Ives-style structure) ===== */
 .glass {
   background: linear-gradient(165deg, rgba(130,255,31,.04) 0%, rgba(20,26,14,.55) 50%, rgba(13,16,10,.62) 100%);
@@ -714,7 +716,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <script>
 (function () {
   'use strict';
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduced = true; /* reveal animations disabled */
 
   /* word-by-word heading reveal */
   function wrapWords(node, counter) {
