@@ -401,3 +401,29 @@ Cities (10): Houston, Dallas, Austin, San Diego, Los Angeles, Miami, Orlando, Ta
 
 Outputs: `ads/out/cities/` (40 files, not committed: 264 MB) and `ads/out/detailing-ads-cities.zip`. Naming: `burnett-<city>-1080x1920.mp4`, `burnett-<city>-1080x1350.mp4`, `ives-<city>-1080x1920.mp4`, `ives-<city>-1080x1350.mp4`.
 Regenerate: bases are `ads/v2/base-burnett-<H>.mp4` (b-roll loop) and `ads/v2/base-ives-<H>.mp4` (carousel without label); per city render `overlay-burnett.html?city=X` / `label-ives.html?city=X` with shot.js (transparent) and overlay with ffmpeg. Any city works, including ones not in the list.
+
+---
+
+## December offer ad (2026-12-12) — fan carousel, modeled on the "Plastic Surgeon / One recording day" reference
+
+Source: `ads/v2/carousel-december.html` (`?xmas=1` for the Christmas version, `?owner=<frames dir>` picks the center card). Render with `capture.js` 15s at 1080x1920 and 1080x1350, then ffmpeg.
+
+Card copy (on-screen):
+- Label: PREMIUM DETAILING SHOP (Christmas: MERRY CHRISTMAS, DETAILERS)
+- Red pill: December offer: 50% off for new clients (Christmas: 🎄 Christmas offer: 50% off for new clients)
+- Fan of 5 phones: PPF squeegee, ceramic close-up, **shop owner talking with Porsche behind (Magnific, `broll/07-owner-talking.mp4`; Christmas: `broll/08-owner-xmas.mp4`, Santa hat + fairy lights)**, water beading, Porsche push-in
+- H1: One recording day gives you 2 months of content
+- Sub: Nothing to memorize, just read from a teleprompter
+- ✅ We edit and post everything for you
+- Button: Click to Learn More
+
+Outputs: `ads/out/december/december-{std,xmas}-1080x{1920,1350}.mp4`
+
+Suggested caption (short, Ives style):
+> Premium Detailing Shops: December offer, 50% off for new clients.
+>
+> One recording day gives you 2 months of content. Nothing to memorize, just read from a teleprompter. We edit and post everything for you.
+>
+> Click to learn more
+
+Note: this promise (recording day + teleprompter) differs from the current landing pages and long caption ("you send us the raw footage"). Align the LP before running it.
