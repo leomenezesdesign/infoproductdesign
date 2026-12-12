@@ -21,3 +21,15 @@ LP-B = https://infoproductsdesigns.com/detailing-content
 | Phoenix | B | 120253091197510551 | 1469055495213292 | 1202355852475796 | 120253091263010551 | 120253091263040551 |
 
 Video IDs: see meta-video-ids.txt
+
+## Round 2 (2026-12-11): Ives video + Burnett copy
+
+Burnett ads in the 4 active cities paused (live pause, 2026-12-11 ~12:40 UTC).
+New ads: Ives PAC videos (9:16 story/reels, 4:5 fallback) with the long Burnett caption, headline "For Premium Detailers in {City}".
+
+| City | Creative | Ad |
+|---|---|---|
+| Houston | 1822995422317926 | 120253117503410551 |
+| Dallas | 2195594858011033 | 120253117503560551 |
+| Miami | 1163167786479210 | 120253117503660551 |
+| Los Angeles | 1484026256419313 | 120253117503820551 |

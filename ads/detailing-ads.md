@@ -401,3 +401,38 @@ Cities (10): Houston, Dallas, Austin, San Diego, Los Angeles, Miami, Orlando, Ta
 
 Outputs: `ads/out/cities/` (40 files, not committed: 264 MB) and `ads/out/detailing-ads-cities.zip`. Naming: `burnett-<city>-1080x1920.mp4`, `burnett-<city>-1080x1350.mp4`, `ives-<city>-1080x1920.mp4`, `ives-<city>-1080x1350.mp4`.
 Regenerate: bases are `ads/v2/base-burnett-<H>.mp4` (b-roll loop) and `ads/v2/base-ives-<H>.mp4` (carousel without label); per city render `overlay-burnett.html?city=X` / `label-ives.html?city=X` with shot.js (transparent) and overlay with ffmpeg. Any city works, including ones not in the list.
+
+---
+
+## December offer ad (2026-12-12) — fan carousel, modeled on the "Plastic Surgeon / One recording day" reference
+
+Source: `ads/v2/carousel-december.html` (`?xmas=1` for the Christmas version, `?owner=<frames dir>` picks the center card). Render with `capture.js` 15s at 1080x1920 and 1080x1350, then ffmpeg.
+
+Card copy (on-screen):
+- Label: PREMIUM DETAILING SHOP (Christmas: MERRY CHRISTMAS, DETAILERS)
+- Red pill: December offer: 50% off for new clients (Christmas: 🎄 Christmas offer: 50% off for new clients)
+- Fan of 5 phones: PPF squeegee, ceramic close-up, **shop owner talking with Porsche behind (Magnific, `broll/07-owner-talking.mp4`; Christmas: `broll/08-owner-xmas.mp4`, Santa hat + fairy lights)**, water beading, Porsche push-in
+- H1: One recording day gives you 2 months of content
+- Sub: Nothing to memorize, just read from a teleprompter
+- ✅ We edit and post everything for you
+- Button: Click to Learn More
+
+Outputs: `ads/out/december/december-{std,xmas}-1080x{1920,1350}.mp4`
+
+Caption (final, for these ads only — LP: https://infoproductsdesigns.com/detailing-december):
+
+> Premium Detailing Shop Owner: December offer, 50% off for new clients.
+>
+> One recording day gives you 2 months of content. We come to your shop with cinema-quality gear, you read from a teleprompter, nothing to memorize.
+>
+> We script, edit and post everything for you: 3 videos per week on Instagram, TikTok, Facebook and YouTube, plus a website built to book ceramic & PPF jobs and Instagram & Facebook ads that bring high-ticket work to your bays.
+>
+> Regular price $3,000/mo. For new clients who start in December: just $1,500/mo, everything included.
+>
+> Click to learn more
+
+Headline: "From $3,000 to $1,500/mo in December" · Description: "One recording day = 2 months of content"
+
+Christmas version: same caption, first line "Premium Detailing Shop Owner: Christmas offer, 50% off for new clients." and offer line "For new clients who start before Christmas: just $1,500/mo, everything included."
+
+LP: `detailing-december.html` (clone of `detailing-content.html`): red offer pill + recording-day hero, step 02 "Recording Day", offer section "$3,000 → $1,500/mo" with the 5 inclusions, FAQ 02/03 rewritten, lead source `/detailing-december`. Deploys from main (cleanUrls).
