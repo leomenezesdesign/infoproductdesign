@@ -33,3 +33,28 @@ New ads: Ives PAC videos (9:16 story/reels, 4:5 fallback) with the long Burnett 
 | Dallas | 2195594858011033 | 120253117503560551 |
 | Miami | 1163167786479210 | 120253117503660551 |
 | Los Angeles | 1484026256419313 | 120253117503820551 |
+
+## December offer (2026-12-12)
+
+Videos (account library, status ready):
+
+| Video | ID |
+|---|---|
+| december-std-1080x1920 | 2179151379402221 |
+| december-std-1080x1350 | 2284185535485489 |
+| december-xmas-1080x1920 | 4811365252417136 |
+| december-xmas-1080x1350 | 1168368705578078 |
+
+Creatives (PAC: 9:16 on Stories/Reels, 4:5 elsewhere; LP /detailing-december; Advantage+ creative on):
+
+| City | Version | Creative ID | Ad set |
+|---|---|---|---|
+| Houston | December | 1461072706014012 | 120253091176110551 |
+| Dallas | December | 1767698828412309 | 120253091196960551 |
+| Miami | Christmas | 1213851711606358 | 120253091197210551 |
+| Los Angeles | Christmas | 1629713661753599 | 120253091197110551 |
+
+Ads: NOT created. ads_create_ad and ads_update_entity return Meta permission error 10/5258008
+("This app is not authorized to access the Graph API. It is restricted to MCP server access only") since 2026-12-12.
+Draft copies 120253136453870551 / 120253136457820551 / 120253136457890551 / 120253136457930551 were created by
+duplication but still carry the OLD Ives creatives; do not publish them.
