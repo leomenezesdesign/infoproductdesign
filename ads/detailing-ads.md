@@ -419,11 +419,20 @@ Card copy (on-screen):
 
 Outputs: `ads/out/december/december-{std,xmas}-1080x{1920,1350}.mp4`
 
-Suggested caption (short, Ives style):
-> Premium Detailing Shops: December offer, 50% off for new clients.
+Caption (final, for these ads only — the recording-day offer applies to whoever comes from them):
+
+> Premium Detailing Shop Owner: December offer, 50% off for new clients.
 >
-> One recording day gives you 2 months of content. Nothing to memorize, just read from a teleprompter. We edit and post everything for you.
+> One recording day gives you 2 months of content. We come to your shop with cinema-quality gear, you read from a teleprompter, nothing to memorize.
+>
+> We script, edit and post everything for you: 3 videos per week on Instagram, TikTok, Facebook and YouTube, plus a website built to book ceramic & PPF jobs and Instagram & Facebook ads that bring high-ticket work to your bays.
+>
+> 50% off your first month if you start in December.
 >
 > Click to learn more
 
-Note: this promise (recording day + teleprompter) differs from the current landing pages and long caption ("you send us the raw footage"). Align the LP before running it.
+Headline: "December: 50% off for new clients" · Description: "One recording day = 2 months of content"
+
+Christmas version: same caption, first line "Premium Detailing Shop Owner: Christmas offer, 50% off for new clients." and last offer line "50% off your first month if you start before Christmas."
+
+Note: the landing pages still say "you send us the raw footage". Whoever comes from these ads is promised the recording day, so the LP (or a dedicated variant) must say the same.
