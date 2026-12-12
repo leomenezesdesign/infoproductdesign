@@ -77,6 +77,7 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   transform: translateX(calc(-50% + var(--x))) translateY(var(--y)) rotate(var(--r)) scale(var(--s));
   transition: transform .5s var(--ease);
 }
+.fan .card video.pic { width: 100%; height: 100%; object-fit: cover; display: block; }
 .fan .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(13,13,13,.45) 100%); }
 .fan .card:nth-child(1) { --x: -520px; --y: 150px; --r: -12deg; --s: .9;  z-index: 1; }
 .fan .card:nth-child(2) { --x: -262px; --y: 62px;  --r: -6deg;  --s: .96; z-index: 2; }
@@ -380,11 +381,12 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
   </div>
   <div class="container">
     <div class="fan" data-anim>
-      <div class="card"><picture><source srcset="assets/detailing/short-1.webp" type="image/webp" /><img class="pic" src="assets/detailing/short-1.jpg" alt="Wheel wash, viral short" fetchpriority="high" /></picture><span class="play">▶</span></div>
-      <div class="card"><picture><source srcset="assets/detailing/short-2.webp" type="image/webp" /><img class="pic" src="assets/detailing/short-2.jpg" alt="PPF install on a Range Rover" fetchpriority="high" /></picture><span class="play">▶</span></div>
-      <div class="card"><picture><source srcset="assets/detailing/short-3.webp" type="image/webp" /><img class="pic" src="assets/detailing/short-3.jpg" alt="Foam wash on a Ferrari" fetchpriority="high" /></picture><span class="play">▶</span></div>
-      <div class="card"><picture><source srcset="assets/detailing/short-4.webp" type="image/webp" /><img class="pic" src="assets/detailing/short-4.jpg" alt="Foam cannon detail" fetchpriority="high" /></picture><span class="play">▶</span></div>
-      <div class="card"><picture><source srcset="assets/detailing/short-5.webp" type="image/webp" /><img class="pic" src="assets/detailing/short-5.jpg" alt="Land Cruiser in a detailing studio" fetchpriority="high" /></picture><span class="play">▶</span></div>
+      <div class="card"><video class="pic" src="assets/detailing/hero/clip-1.mp4" poster="assets/detailing/hero/clip-1.jpg" autoplay muted loop playsinline preload="auto" aria-label="PPF being squeegeed onto a dark hood"></video></div>
+      <div class="card"><video class="pic" src="assets/detailing/hero/clip-2.mp4" poster="assets/detailing/hero/clip-2.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ceramic coating applied by hand, close-up"></video></div>
+      <div class="card"><video class="pic" src="assets/detailing/hero/clip-3.mp4" poster="assets/detailing/hero/clip-3.jpg" autoplay muted loop playsinline preload="auto" aria-label="Detailing shop owner talking to camera in front of a black Porsche"></video></div>
+      <div class="card"><video class="pic" src="assets/detailing/hero/clip-4.mp4" poster="assets/detailing/hero/clip-4.jpg" autoplay muted loop playsinline preload="auto" aria-label="Water beading on freshly coated black paint"></video></div>
+      <div class="card"><video class="pic" src="assets/detailing/hero/clip-5.mp4" poster="assets/detailing/hero/clip-5.jpg" autoplay muted loop playsinline preload="auto" aria-label="Black Porsche in a premium detailing bay"></video></div>
+    </div>
     </div>
 
     <p class="hero-niche" data-anim>Premium Detailing Shop:</p>
