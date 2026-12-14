@@ -3,16 +3,15 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Infoproduct Design (v2 backup)</title>
+<title>Portfolio — Infoproduct Design</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
 <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<meta name="robots" content="noindex" />
-<meta name="description" content="For all things funnel-related to your Coaching Program. Endless high-converting landing pages & Design completely done for you." />
-<meta property="og:title" content="Infoproduct Design — Endless high-converting landing pages" />
-<meta property="og:description" content="For all things funnel-related to your Coaching Program. Design completely done for you." />
-<meta property="og:image" content="assets/work-nextia.png" />
+<meta name="description" content="Brand identities, landing pages, DTC email design and social creatives by Infoproduct Design. Selected work 2023–2026." />
+<meta property="og:title" content="Portfolio — Infoproduct Design" />
+<meta property="og:description" content="Brand identities, landing pages, DTC email design and social creatives. Selected work 2023–2026." />
+<meta property="og:image" content="assets/portfolio/banner.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
@@ -34,6 +33,171 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+
+<style>
+/* ===== PORTFOLIO ===== */
+
+/* glass recipe shared with the site cards */
+.glass {
+  background: linear-gradient(165deg, rgba(130,255,31,.04) 0%, rgba(20,26,14,.55) 50%, rgba(13,16,10,.62) 100%);
+  -webkit-backdrop-filter: blur(13px); backdrop-filter: blur(13px);
+  border: 1px solid rgba(130,255,31,.12);
+  border-radius: 22px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), inset 0 -30px 50px -30px rgba(130,255,31,.1), 0 12px 36px rgba(0,0,0,.4);
+}
+
+.filters-spacer { height: 118px; }
+@media (max-width: 980px) { .filters-spacer { height: 96px; } }
+/* filters */
+.filters {
+  position: sticky; top: 84px; z-index: 40;
+  margin-top: 0; padding: 12px 0;
+  background: linear-gradient(180deg, rgba(13,13,13,.92) 70%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.filters .container { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.chip {
+  padding: 9px 16px; border-radius: 999px;
+  border: 1px solid var(--card-line); background: rgba(255,255,255,.04);
+  color: var(--text); font-family: inherit; font-size: 13.5px; font-weight: 500;
+  cursor: pointer; transition: all .2s var(--ease);
+}
+.chip:hover { background: rgba(255,255,255,.08); }
+.chip.on { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 600; }
+.chip small { opacity: .6; margin-left: 4px; font-weight: 400; }
+
+/* project grid */
+.pf-section { padding: 48px 0 20px; }
+.pf-section .section-tag { margin-bottom: 14px; }
+.proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.proj {
+  display: block; overflow: hidden; cursor: pointer;
+  transition: transform .35s var(--ease), border-color .3s, box-shadow .3s;
+  text-align: left; padding: 0; font: inherit; color: inherit;
+}
+.proj:hover { transform: translateY(-5px); border-color: rgba(130,255,31,.3); }
+.proj.hidden { display: none; }
+.proj .thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0a0a0a; }
+.proj .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s var(--ease); }
+.proj:hover .thumb img { transform: scale(1.04); }
+.proj .thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(13,13,13,.55) 100%); }
+.proj .tag {
+  position: absolute; left: 16px; top: 16px; z-index: 2;
+  font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  padding: 6px 10px; border-radius: 999px;
+  background: rgba(13,13,13,.72); border: 1px solid rgba(255,255,255,.12); color: var(--text);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.proj .tag.id { color: var(--accent); }
+.proj .open {
+  position: absolute; right: 16px; bottom: 16px; z-index: 2;
+  width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent); color: var(--ink); font-size: 15px; font-weight: 600;
+  opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s var(--ease);
+}
+.proj:hover .open { opacity: 1; transform: translateY(0); }
+.proj .info { padding: 16px 18px 18px; display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.proj h3 { font-size: 17px; font-weight: 600; }
+.proj p { margin-top: 4px; font-size: 13px; color: var(--muted); }
+.proj .yr { font-size: 12px; color: var(--muted-dark); white-space: nowrap; padding-top: 4px; }
+
+/* emails */
+.email-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.email {
+  display: block; overflow: hidden; cursor: pointer; padding: 0; font: inherit; color: inherit; text-align: left;
+  transition: transform .35s var(--ease), border-color .3s;
+}
+.email:hover { transform: translateY(-5px); border-color: rgba(130,255,31,.3); }
+.email .shot { aspect-ratio: 3 / 4; overflow: hidden; background: #fff; position: relative; }
+.email .shot img { width: 100%; height: auto; display: block; }
+.email .shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(13,13,13,.85) 100%); }
+.email .info { padding: 14px 16px 16px; }
+.email h4 { font-size: 14px; font-weight: 600; }
+.email span { font-size: 12px; color: var(--muted); }
+.email.hidden { display: none; }
+.show-more { margin-top: 24px; display: flex; justify-content: center; }
+
+/* social carousels */
+.social-stack { display: flex; flex-direction: column; gap: 18px; }
+.social {
+  overflow: hidden; position: relative; cursor: pointer; padding: 0; font: inherit; color: inherit; text-align: left;
+}
+.social .strip-wrap { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.social .strip-wrap::-webkit-scrollbar { display: none; }
+.social img { height: 240px; width: auto; display: block; max-width: none; }
+.social .cap {
+  position: absolute; left: 16px; bottom: 14px;
+  font-size: 12.5px; padding: 7px 12px; border-radius: 999px;
+  background: rgba(13,13,13,.72); border: 1px solid rgba(255,255,255,.12);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.social .cap b { color: var(--accent); }
+.social .drag { position: absolute; right: 16px; bottom: 14px; font-size: 12px; color: var(--muted); padding: 7px 12px; border-radius: 999px; background: rgba(13,13,13,.6); }
+
+/* viewer */
+.viewer {
+  position: fixed; inset: 0; z-index: 200;
+  background: #ffffff;
+  display: none; flex-direction: column;
+}
+.viewer.show { display: flex; }
+.viewer-bar {
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  background: #ffffff;
+  color: var(--ink);
+}
+.viewer-bar .t { font-size: 15px; font-weight: 600; }
+.viewer-bar .t span { color: #777; font-weight: 400; margin-left: 10px; font-size: 13px; }
+.viewer-bar .acts { display: flex; gap: 8px; }
+.vbtn {
+  padding: 9px 14px; border-radius: 999px;
+  border: 1px solid rgba(0,0,0,.12); background: #f4f4f2; color: var(--ink);
+  font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  transition: all .2s;
+}
+.vbtn:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.vbtn.x { width: 38px; padding: 0; display: grid; place-items: center; font-size: 18px; }
+.viewer-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 28px 20px 60px; }
+.viewer-body.embed { padding: 0; overflow: hidden; position: relative; background: #f4f4f2; }
+.viewer-body.embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.viewer-body.embed .vloading { position: absolute; inset: 0; display: grid; place-items: center; color: #777; font-size: 14px; pointer-events: none; }
+.viewer-body.embed .vloading span { padding: 10px 16px; border-radius: 999px; background: #fff; border: 1px solid rgba(0,0,0,.08); }
+.viewer-body img { display: block; margin: 0 auto 24px; max-width: 1000px; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(0,0,0,.08); }
+.viewer-body img.email-img { max-width: 600px; }
+.viewer-body img.wide-img { max-width: none; width: auto; max-height: 70vh; }
+.viewer-body .wide-scroll { overflow-x: auto; padding-bottom: 10px; }
+.viewer-body .wide-scroll img { margin: 0; }
+.viewer-body .vnote { text-align: center; color: #999; font-size: 13px; margin-top: 8px; }
+body.locked { overflow: hidden; }
+
+/* cta */
+.pf-cta { text-align: center; padding: 100px 0 110px; position: relative; overflow: hidden; }
+.pf-cta > .container { position: relative; z-index: 1; }
+.pf-cta .big-heading { font-size: clamp(40px, 6vw, 84px); }
+.pf-cta .lead { margin: 20px auto 0; text-align: center; }
+.pf-cta .btn { margin-top: 34px; }
+
+@media (max-width: 980px) {
+  .proj-grid { grid-template-columns: 1fr 1fr; }
+  .email-grid { grid-template-columns: 1fr 1fr; }
+  .filters { top: 74px; }
+  .viewer-bar .t span { display: none; }
+}
+@media (max-width: 560px) {
+  .email-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .email .info { padding: 10px 12px 12px; }
+  .email h4 { font-size: 12.5px; }
+  .social img { height: 180px; }
+  .social .drag { display: none; }
+  .social .cap { right: 16px; white-space: normal; line-height: 1.3; }
+  .proj-grid { grid-template-columns: 1fr; }
+  .proj .info { padding: 16px 18px 18px; }
+}
+</style>
 </head>
 
 <body>
@@ -41,870 +205,220 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 <!-- HEADER -->
 <header class="site-header" id="siteHeader">
   <div class="header-inner">
-    <a href="#" class="logo">
+    <a href="/" class="logo">
       <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
     </a>
     <nav class="nav">
-      <a href="#work">Projects</a>
-      <a href="#experience">Lets Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#emails">Email design</a>
+      <a href="#social">Social</a>
+      <a href="assets/Leonardo-Menezes-Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
     </nav>
-    <a href="#contact" class="btn btn-light">Contact me</a>
+    <a href="/#contact" class="btn btn-light">Contact me</a>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-gradient" aria-hidden="true">
-    <span class="aurora aurora-1"></span>
-    <span class="aurora aurora-2"></span>
-    <span class="aurora aurora-3"></span>
-    <span class="aurora aurora-4"></span>
-  </div>
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" data-anim>For all things funnel-related to your <mark class="hl">Coaching Program</mark></p>
-      <h1 class="hero-title">
-        <span class="line" data-anim><span><em>High-converting</em></span></span>
-        <span class="line" data-anim><span>landing pages &amp; Design</span></span>
-        <span class="line" data-anim><span>completely done for you.</span></span>
-        <span class="line" data-anim><span><strong>Fast, flexible, and</strong></span></span>
-        <span class="line" data-anim><span><strong>always on your terms!</strong></span></span>
-      </h1>
-      <h2 class="hero-sub" data-anim style="--d:500ms">Built by a team that has powered the infrastructure behind more than <strong>100 successful coaching programs.</strong></h2>
-      <form class="lead-form" data-anim style="--d:720ms">
-        <input type="text" placeholder="First Name" aria-label="First Name" required minlength="2" />
-        <input type="email" placeholder="Email" aria-label="Email" required />
-        <div class="phone-field">
-          <div class="ddi-wrap">
-            <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
-            <select class="ddi" aria-label="Country code"></select>
-          </div>
-          <input type="tel" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
-        </div>
-        <button type="submit" class="btn btn-accent">
-          Book a 15min demo-call
-          <span class="arrow" aria-hidden="true"></span>
-        </button>
-      </form>
-    </div>
-    <div class="hero-media" data-anim style="--d:420ms">
-      <div class="v-marquee">
-        <div class="v-col v-col-up">
-          <a href="projects/carol-cantelli.html" class="v-card"><img src="assets/work-carol-cantelli.png" alt="Community Carol Cantelli: vibrant launch identity" fetchpriority="high" /></a>
-          <a href="projects/orayon.html" class="v-card"><img src="assets/gallery/orayon-2.png" alt="Orayon: visual identity detail" /></a>
-          <a href="projects/stella-saderio.html" class="v-card"><img src="assets/work-stella-saderio.png" alt="Community deSSign: launch identity" fetchpriority="high" /></a>
-          <a href="projects/nextia.html" class="v-card"><img src="assets/gallery/nextia-1.png" alt="Next.ia: brand application" /></a>
-          <a href="projects/carol-cantelli.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/work-carol-cantelli.png" alt="" /></a>
-          <a href="projects/orayon.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/gallery/orayon-2.png" alt="" /></a>
-          <a href="projects/stella-saderio.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/work-stella-saderio.png" alt="" /></a>
-          <a href="projects/nextia.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/gallery/nextia-1.png" alt="" /></a>
-        </div>
-        <div class="v-col v-col-down">
-          <a href="projects/nextia.html" class="v-card"><img src="assets/work-nextia.png" alt="Next.ia: identity across laptop and mobile" fetchpriority="high" /></a>
-          <a href="projects/carol-cantelli.html" class="v-card"><img src="assets/gallery/carol-4.png" alt="Community Carol Cantelli: social media creative" /></a>
-          <a href="projects/orayon.html" class="v-card"><img src="assets/work-orayon.png" alt="Orayon: glass 3D logotype" /></a>
-          <a href="projects/stella-saderio.html" class="v-card"><img src="assets/gallery/stella-2.png" alt="Community deSSign: identity detail" /></a>
-          <a href="projects/nextia.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/work-nextia.png" alt="" /></a>
-          <a href="projects/carol-cantelli.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/gallery/carol-4.png" alt="" /></a>
-          <a href="projects/orayon.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/work-orayon.png" alt="" /></a>
-          <a href="projects/stella-saderio.html" class="v-card" aria-hidden="true" tabindex="-1"><img src="assets/gallery/stella-2.png" alt="" /></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CLIENTS INSTAGRAM MARQUEE -->
-<div class="marquee ig-marquee">
-  <div class="marquee-track">
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/ruyter.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Ruyter Poubel <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@ruyter · <b>20.2M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/guilherme_moscat_oficial.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Guilherme Moscat <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@guilherme_moscat_oficial · <b>3.9M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/gutogalamba.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Guto Galamba <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@gutogalamba · <b>3.6M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/gabriellaranjr.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Gabriel Laranjeira <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@gabriellaranjr · <b>2.7M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/reals.bet.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Reals Bet <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@reals.bet · <b>2.7M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/heymubrasil.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Hey!Mu</span>
-        <span class="ig-sub">@heymubrasil · <b>1.3M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/carolcantelli.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Carol Cantelli <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@carolcantelli · <b>936K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/aalfredoneto.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Alfredo Neto <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@aalfredoneto · <b>697K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/onovomercado.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">O Novo Mercado</span>
-        <span class="ig-sub">@onovomercado · <b>674K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/phdnoseua.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">PHDNOSEUA <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@phdnoseua · <b>568K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/superbet_br.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Superbet Brasil <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@superbet_br · <b>458K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/caroldoscilios.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Caroline Nicoletti</span>
-        <span class="ig-sub">@caroldoscilios · <b>384K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/stellasaderio.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Stella Sadério <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@stellasaderio · <b>161K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/ironbergbrasilia.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Ironberg Brasília <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@ironbergbrasilia · <b>68K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/brunoguerrab.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Bruno Guerra <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@brunoguerrab · <b>55.1K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/cayocosta.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Cayo Costa <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@cayocosta · <b>15.9K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/copydani.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Daniel Silveira <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@copydani · <b>3,845</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/ruyter.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Ruyter Poubel <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@ruyter · <b>20.2M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/guilherme_moscat_oficial.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Guilherme Moscat <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@guilherme_moscat_oficial · <b>3.9M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/gutogalamba.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Guto Galamba <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@gutogalamba · <b>3.6M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/gabriellaranjr.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Gabriel Laranjeira <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@gabriellaranjr · <b>2.7M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/reals.bet.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Reals Bet <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@reals.bet · <b>2.7M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/heymubrasil.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Hey!Mu</span>
-        <span class="ig-sub">@heymubrasil · <b>1.3M</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/carolcantelli.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Carol Cantelli <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@carolcantelli · <b>936K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/aalfredoneto.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Alfredo Neto <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@aalfredoneto · <b>697K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/onovomercado.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">O Novo Mercado</span>
-        <span class="ig-sub">@onovomercado · <b>674K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/phdnoseua.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">PHDNOSEUA <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@phdnoseua · <b>568K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/superbet_br.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Superbet Brasil <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@superbet_br · <b>458K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/caroldoscilios.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Caroline Nicoletti</span>
-        <span class="ig-sub">@caroldoscilios · <b>384K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/stellasaderio.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Stella Sadério <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@stellasaderio · <b>161K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/ironbergbrasilia.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Ironberg Brasília <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@ironbergbrasilia · <b>68K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/brunoguerrab.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Bruno Guerra <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@brunoguerrab · <b>55.1K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/cayocosta.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Cayo Costa <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@cayocosta · <b>15.9K</b> followers</span>
-      </div>
-    </div>
-    <div class="ig-card">
-      <img class="ig-photo" src="assets/clients/copydani.png" alt="" loading="lazy" />
-      <div class="ig-info">
-        <span class="ig-name">Daniel Silveira <span class="ig-verified" aria-hidden="true"></span></span>
-        <span class="ig-sub">@copydani · <b>3,845</b> followers</span>
-      </div>
-    </div>
+<!-- FILTERS -->
+<div class="filters-spacer" aria-hidden="true"></div>
+<div class="filters" id="projects">
+  <div class="container" role="group" aria-label="Filter projects">
+    <button class="chip on" data-f="all">All <small>18</small></button>
+    <button class="chip" data-f="id">Brand identity <small>9</small></button>
+    <button class="chip" data-f="lp">Landing page <small>10</small></button>
+    <button class="chip" data-f="web">Website <small>3</small></button>
   </div>
 </div>
 
-<!-- STRATEGY SESSION -->
-<section class="section strategy" id="experience">
-  <div class="container strategy-grid">
-    <div class="strategy-copy">
-      <p class="section-tag" data-anim><span class="dot"></span> What We'll Cover Together</p>
-      <h2 class="display">
-        <span class="line" data-anim><span>Your Free</span></span>
-        <span class="line" data-anim><span>Strategy Session</span></span>
-      </h2>
-      <p class="lead" data-anim>In 30 minutes, we'll map exactly what your program needs to grow — and show you how design can be your biggest conversion lever.</p>
-      <a href="#contact" class="btn btn-accent" data-anim>
-        Book a 15min demo-call
-        <span class="arrow" aria-hidden="true"></span>
-      </a>
-    </div>
-    <div class="strategy-cards">
-      <article class="cover-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <span class="cover-num">/01</span>
-          <svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMin slice">
-            <defs>
-              <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#82FF1F" stop-opacity="0" />
-                <stop offset="1" stop-color="#82FF1F" stop-opacity=".28" />
-              </linearGradient>
-            </defs>
-            <rect class="s-line" x="84" y="16" width="192" height="130" rx="7" />
-            <line class="s-dimline" x1="84" y1="34" x2="276" y2="34" />
-            <circle class="s-dim" cx="96" cy="25" r="2" /><circle class="s-dim" cx="104" cy="25" r="2" /><circle class="s-dim" cx="112" cy="25" r="2" />
-            <rect class="s-dim" x="98" y="48" width="78" height="7" rx="3.5" />
-            <rect class="s-dim" x="98" y="60" width="56" height="7" rx="3.5" />
-            <rect class="s-green-line" x="98" y="76" width="46" height="13" rx="6.5" />
-            <rect class="s-line" x="196" y="48" width="66" height="41" rx="5" />
-            <line class="s-dimline" x1="196" y1="48" x2="262" y2="89" />
-            <line class="s-dimline" x1="262" y1="48" x2="196" y2="89" />
-            <rect class="s-dim" x="98" y="102" width="164" height="7" rx="3.5" />
-            <rect class="s-dim" x="98" y="114" width="118" height="7" rx="3.5" />
-            <g class="s-scan">
-              <rect x="-20" y="17" width="20" height="128" fill="url(#scanGrad)" />
-              <line class="s-green" x1="0" y1="17" x2="0" y2="145" stroke-width="1.4" />
-            </g>
-            <g class="s-issue">
-              <circle class="s-green-line" cx="167" cy="82" r="8" />
-              <line class="s-green" x1="167" y1="77.5" x2="167" y2="83.5" />
-              <circle class="s-greenfill" cx="167" cy="86.5" r="1" />
-            </g>
-            <g class="s-issue" style="--bd:1.4s">
-              <circle class="s-green-line" cx="229" cy="63" r="8" />
-              <line class="s-green" x1="229" y1="58.5" x2="229" y2="64.5" />
-              <circle class="s-greenfill" cx="229" cy="67.5" r="1" />
-            </g>
-          </svg>
-        </div>
-        <h3>Funnel Audit</h3>
-        <p>We'll do a full diagnosis of your current funnel assets — landing pages, creatives, and visual identity — identifying the gaps that are costing you conversions and what needs to be built or fixed first.</p>
-      </article>
-      <article class="cover-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <span class="cover-num">/02</span>
-          <svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMin slice">
-            <defs>
-              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#82FF1F" stop-opacity=".22" />
-                <stop offset="1" stop-color="#82FF1F" stop-opacity="0" />
-              </linearGradient>
-            </defs>
-            <rect class="s-line" x="70" y="14" width="220" height="132" rx="8" />
-            <rect class="s-line" x="84" y="26" width="52" height="14" rx="7" />
-            <circle class="s-greenfill" cx="94" cy="33" r="2.2" />
-            <rect class="s-dim" x="101" y="30.5" width="26" height="5" rx="2.5" />
-            <rect class="s-line" x="142" y="26" width="52" height="14" rx="7" />
-            <circle class="s-greenfill" cx="152" cy="33" r="2.2" />
-            <rect class="s-dim" x="159" y="30.5" width="26" height="5" rx="2.5" />
-            <line class="s-dimline" x1="84" y1="66" x2="276" y2="66" />
-            <line class="s-dimline" x1="84" y1="86" x2="276" y2="86" />
-            <line class="s-dimline" x1="84" y1="106" x2="276" y2="106" />
-            <path class="area-fill" d="M84 106 L120 96 L146 100 L180 78 L212 84 L262 54 L262 106 Z" fill="url(#areaGrad)" />
-            <path class="s-green viz-draw" d="M84 106 L120 96 L146 100 L180 78 L212 84 L262 54" />
-            <circle class="s-greenfill viz-pulse" cx="262" cy="54" r="3.5" />
-          </svg>
-        </div>
-        <h3>What's Working at the Top</h3>
-        <p>We'll walk you through the design strategies and funnel structures we're using for leading coaching and infoproduct brands right now — from high-converting page layouts to static ads and member area experiences that drive retention and upsells.</p>
-      </article>
-      <article class="cover-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <span class="cover-num">/03</span>
-          <svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMin slice">
-            <line class="s-dimline" x1="46" y1="80" x2="314" y2="80" />
-            <g class="road-step">
-              <rect class="s-dim" x="64" y="48" width="28" height="5" rx="2.5" />
-              <rect class="s-dim" x="68" y="57" width="20" height="5" rx="2.5" />
-              <circle class="s-line" cx="78" cy="80" r="7" />
-              <circle class="s-greenfill" cx="78" cy="80" r="3" />
-            </g>
-            <line class="s-green road-step" style="--rd:.8s" x1="85" y1="80" x2="139" y2="80" />
-            <g class="road-step" style="--rd:1.6s">
-              <rect class="s-dim" x="132" y="48" width="28" height="5" rx="2.5" />
-              <rect class="s-dim" x="136" y="57" width="20" height="5" rx="2.5" />
-              <circle class="s-line" cx="146" cy="80" r="7" />
-              <circle class="s-greenfill" cx="146" cy="80" r="3" />
-            </g>
-            <line class="s-green road-step" style="--rd:2.4s" x1="153" y1="80" x2="207" y2="80" />
-            <g class="road-step" style="--rd:3.2s">
-              <rect class="s-dim" x="200" y="48" width="28" height="5" rx="2.5" />
-              <rect class="s-dim" x="204" y="57" width="20" height="5" rx="2.5" />
-              <circle class="s-line" cx="214" cy="80" r="7" />
-              <circle class="s-greenfill" cx="214" cy="80" r="3" />
-            </g>
-            <line class="s-green road-step" style="--rd:4s" x1="221" y1="80" x2="275" y2="80" />
-            <g class="road-step" style="--rd:4.8s">
-              <rect class="s-dim" x="268" y="48" width="28" height="5" rx="2.5" />
-              <rect class="s-dim" x="272" y="57" width="20" height="5" rx="2.5" />
-              <circle class="s-line" cx="282" cy="80" r="7" />
-              <circle class="s-greenfill viz-pulse" cx="282" cy="80" r="3" />
-            </g>
-          </svg>
-        </div>
-        <h3>Your Custom Roadmap</h3>
-        <p>You'll leave with a clear, actionable plan: what to build, in what order, and how our team will handle the execution — so you can focus on coaching while we handle everything visual.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- STATS MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="m-stat"><b>&gt;95% /</b> client retention rate</span><span class="m-sep"></span>
-    <span class="m-stat"><b>5+ /</b> years of experience</span><span class="m-sep"></span>
-    <span class="m-stat"><b>50+ /</b> satisfied clients</span><span class="m-sep"></span>
-    <span class="m-stat"><b>2200 /</b> projects finished</span><span class="m-sep"></span>
-    <span class="m-stat"><b>&gt;95% /</b> client retention rate</span><span class="m-sep"></span>
-    <span class="m-stat"><b>5+ /</b> years of experience</span><span class="m-sep"></span>
-    <span class="m-stat"><b>50+ /</b> satisfied clients</span><span class="m-sep"></span>
-    <span class="m-stat"><b>2200 /</b> projects finished</span><span class="m-sep"></span>
-  </div>
-</div>
-
-<!-- WHY DESIGN -->
-<section class="section why">
+<!-- PROJECTS -->
+<section class="pf-section">
   <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> Why Design Moves the Needle</p>
-    <h2 class="display center big-heading">
-      <span class="line" data-anim><span><em>The Real Reason</em> Great</span></span>
-      <span class="line" data-anim><span>Programs Don't Always Sell</span></span>
-    </h2>
-    <div class="why-grid">
-      <article class="why-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMin slice">
-            <rect class="s-line" x="70" y="18" width="220" height="130" rx="7" />
-            <line class="s-dimline" x1="70" y1="36" x2="290" y2="36" />
-            <circle class="s-dim" cx="82" cy="27" r="2" /><circle class="s-dim" cx="90" cy="27" r="2" /><circle class="s-dim" cx="98" cy="27" r="2" />
-            <g class="ba-before">
-              <rect class="s-dim" x="86" y="52" width="94" height="8" rx="4" transform="rotate(-2 86 52)" />
-              <rect class="s-dim" x="104" y="68" width="118" height="8" rx="4" />
-              <rect class="s-dim" x="86" y="84" width="52" height="8" rx="4" transform="rotate(2 86 84)" />
-              <rect class="s-line" x="206" y="52" width="70" height="44" rx="5" transform="rotate(3 206 52)" />
-              <line class="s-dimline" x1="206" y1="52" x2="276" y2="96" transform="rotate(3 206 52)" />
-              <rect class="s-dim" x="96" y="106" width="150" height="8" rx="4" transform="rotate(-1 96 106)" />
-              <rect class="s-line" x="86" y="122" width="52" height="14" rx="7" />
-            </g>
-            <g class="ba-after">
-              <rect class="s-dim" x="86" y="52" width="94" height="8" rx="4" />
-              <rect class="s-dim" x="86" y="66" width="70" height="8" rx="4" />
-              <rect class="s-greenfill" x="86" y="84" width="46" height="8" rx="4" opacity=".85" />
-              <rect class="s-line" x="200" y="52" width="76" height="44" rx="5" />
-              <circle class="s-green-line" cx="222" cy="68" r="7" />
-              <line class="s-green" x1="204" y1="90" x2="272" y2="72" />
-              <rect class="s-dim" x="86" y="106" width="150" height="8" rx="4" />
-              <rect class="s-green-line" x="86" y="122" width="52" height="14" rx="7" />
-            </g>
-            <circle class="s-dimline" cx="322" cy="34" r="11" fill="none" />
-            <circle class="s-green timer-arc" cx="322" cy="34" r="11" />
-          </svg>
-        </div>
-        <h3>Your Funnel's First Impression Is Losing You Sales</h3>
-        <p>Your audience decides whether to trust you in under 3 seconds. If your landing page looks outdated, cluttered, or inconsistent with your brand, they leave — regardless of how good your offer is. A professionally designed funnel signals authority, builds instant credibility, and keeps prospects moving forward. We build landing pages that make coaches look like the category leaders they are.</p>
-      </article>
-      <article class="why-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMin slice">
-            <defs>
-              <clipPath id="phoneClip"><rect x="142" y="16" width="76" height="136" rx="9" /></clipPath>
-            </defs>
-            <rect class="s-line" x="140" y="14" width="80" height="140" rx="10" />
-            <line class="s-dimline" x1="164" y1="22" x2="196" y2="22" />
-            <g class="feed-scroll" clip-path="url(#phoneClip)">
-              <rect class="s-dim" x="148" y="30" width="64" height="34" rx="5" />
-              <rect class="s-line ad-hot" x="148" y="72" width="64" height="34" rx="5" />
-              <rect class="s-greenfill" x="154" y="92" width="30" height="5" rx="2.5" opacity=".8" />
-              <rect class="s-dim" x="148" y="114" width="64" height="34" rx="5" />
-              <rect class="s-dim" x="148" y="156" width="64" height="34" rx="5" />
-              <rect class="s-line ad-hot" x="148" y="198" width="64" height="34" rx="5" />
-              <rect class="s-greenfill" x="154" y="218" width="30" height="5" rx="2.5" opacity=".8" />
-              <rect class="s-dim" x="148" y="240" width="64" height="34" rx="5" />
-            </g>
-            <rect class="s-scrn" x="141" y="15" width="78" height="138" rx="9" />
-            <circle class="s-green-line viz-pulse" cx="200" cy="89" r="9" />
-            <circle class="s-greenfill" cx="200" cy="89" r="2.5" />
-            <line class="s-dimline" x1="240" y1="50" x2="300" y2="50" />
-            <rect class="s-dim" x="240" y="58" width="42" height="6" rx="3" />
-            <line class="s-dimline" x1="60" y1="106" x2="120" y2="106" />
-            <rect class="s-dim" x="78" y="114" width="42" height="6" rx="3" />
-          </svg>
-        </div>
-        <h3>Weak Creatives Are Draining Your Ad Budget</h3>
-        <p>Static ads are the first touchpoint between your program and a cold audience. Generic, template-looking visuals get scrolled past. High-converting ad creatives — built around your offer, your audience, and your visual identity — stop the scroll and drive qualified clicks. We design ads that don't just look good; they're engineered to convert.</p>
-      </article>
-      <article class="why-card" data-anim>
-        <div class="cover-scene" aria-hidden="true">
-          <svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMin slice">
-            <g class="ba-before">
-              <rect class="s-line" x="76" y="44" width="40" height="40" rx="8" transform="rotate(-7 96 64)" opacity=".55" />
-              <rect class="s-line" x="140" y="54" width="40" height="40" rx="3" opacity=".85" />
-              <rect class="s-line" x="204" y="38" width="40" height="40" rx="14" opacity=".35" />
-              <rect class="s-line" x="268" y="50" width="40" height="40" rx="6" transform="rotate(6 288 70)" opacity=".7" />
-            </g>
-            <g class="ba-after">
-              <rect class="s-green-line" x="76" y="46" width="40" height="40" rx="8" />
-              <circle class="s-greenfill" cx="96" cy="66" r="3" />
-              <rect class="s-green-line" x="140" y="46" width="40" height="40" rx="8" />
-              <circle class="s-greenfill" cx="160" cy="66" r="3" />
-              <rect class="s-green-line" x="204" y="46" width="40" height="40" rx="8" />
-              <circle class="s-greenfill" cx="224" cy="66" r="3" />
-              <rect class="s-green-line" x="268" y="46" width="40" height="40" rx="8" />
-              <circle class="s-greenfill" cx="288" cy="66" r="3" />
-              <line class="s-green" x1="76" y1="104" x2="308" y2="104" opacity=".6" />
-            </g>
-            <line class="s-dimline" x1="76" y1="104" x2="308" y2="104" />
-            <rect class="s-dim" x="76" y="114" width="64" height="6" rx="3" />
-            <rect class="s-dim" x="150" y="114" width="44" height="6" rx="3" />
-          </svg>
-        </div>
-        <h3>Inconsistent Branding Kills Trust at Scale</h3>
-        <p>When your sales page looks different from your ads, your member area, and your checkout — trust breaks down. Buyers notice. A cohesive visual identity across every touchpoint reinforces professionalism, reduces hesitation, and increases the perceived value of your program. We build and manage a visual identity that scales with you.</p>
-      </article>
+    <div class="proj-grid" id="projGrid">
+
+      <button class="glass proj" data-cat="id web" data-anim data-title="Lisix" data-page="176:6708" data-node="176:6726" data-sub="Brand identity · Website · Landing page · Blog" data-imgs="board-lisix-desk,board-lisix-lpmax,board-lisix-blog" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-lisix-desk.jpg" alt="Lisix website hero" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Lisix</h3><p>Identity, website, product landing page and blog for a public-bidding tech platform.</p></div><span class="yr">2026</span></div>
+      </button>
+      <button class="glass proj" data-cat="id" data-anim data-title="Orayon" data-page="347:3279" data-node="347:3280" data-sub="Brand identity" data-imgs="" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-orayon.jpg" alt="Orayon identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Orayon</h3><p>Glass 3D logotype and gradient system for an AI education brand.</p></div><span class="yr">2025</span></div>
+      </button>
+
+
+      <button class="glass proj" data-cat="id web" data-anim data-title="Chequei" data-page="242:434" data-node="242:478" data-sub="Brand identity · Website" data-imgs="board-chequei" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-chequei.jpg" alt="Chequei identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Chequei</h3><p>Identity and website for a digital checklist app for restaurants and hotels.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Naturals" data-page="0:1" data-node="16:241" data-sub="Brand identity · Landing page" data-imgs="board-naturals,board-naturals-lp" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-naturals.jpg" alt="Naturals identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Naturals</h3><p>Performance apparel brand: identity, merch and a 60-day program sales page.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Hannover Fondue" data-page="3:14120" data-node="3:14121" data-sub="Brand identity" data-imgs="board-hannover" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-hannover.jpg" alt="Hannover Fondue identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hannover Fondue</h3><p>Heritage identity for the most famous fondue house in São Paulo.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Renexa" data-page="4:15548" data-node="4:16994" data-sub="Brand identity · Packaging" data-imgs="board-renexa" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-renexa.jpg" alt="Renexa identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Renexa</h3><p>Hair care brand: symbol, packaging line and campaign visuals.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Hickok Tools" data-page="7:21855" data-node="7:44553" data-sub="Brand identity · Rebrand" data-imgs="board-hickok" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-hickok.jpg" alt="Hickok Tools identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hickok Tools</h3><p>Rebrand of a 1928 American tool maker: monogram, slab serif system, Hickok Blue.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="AI2B Business School" data-page="89:748" data-node="89:749" data-sub="Brand identity · Social" data-imgs="board-ai2b" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-ai2b.jpg" alt="AI2B identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>AI2B Business School</h3><p>Identity for an AI business school: asterisk mark, Degular type, static posts.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id" data-anim data-title="Bruno Aranda" data-page="4:15549" data-node="4:15550" data-sub="Personal brand identity" data-imgs="board-bruno" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity</span><img src="assets/portfolio/hero-bruno.jpg" alt="Bruno Aranda identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Bruno Aranda</h3><p>Personal brand for a business consultant: monogram, gold and black, stationery.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Faculdade Digital" data-page="257:938" data-node="257:14885" data-sub="Brand identity · Landing page" data-imgs="board-digitalschool-id,board-digitalschool-lp" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-digitalschool-id.jpg" alt="Faculdade Digital identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Faculdade Digital</h3><p>Crest-based identity and a long-form sales page for an online school.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id web" data-anim data-title="Amazon Guardian" data-page="4:14761" data-node="4:14766" data-sub="Brand identity · Website · App" data-imgs="board-amazon" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Website</span><img src="assets/portfolio/hero-amazon.jpg" alt="Amazon Guardian identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Amazon Guardian</h3><p>Identity, website and app concept for a rainforest protection initiative.</p></div><span class="yr">2023</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="id lp" data-anim data-title="Carol Cantelli" data-page="4:18036" data-node="4:18723" data-sub="Brand identity · Landing page" data-imgs="board-carol" data-cover="">
+        <div class="thumb"><span class="tag id">Brand identity · Landing page</span><img src="assets/portfolio/hero-carol.jpg" alt="Carol Cantelli identity" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Carol Cantelli</h3><p>Launch identity for a community: custom lettering, gradients, social and page.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Arenna" data-page="43:18883" data-node="44:765" data-sub="Landing page · Event" data-imgs="board-arenna" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-arenna.jpg" alt="Arenna landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Arenna</h3><p>Sales page for a 3-day in-person transformation event.</p></div><span class="yr">2025</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Mentoring League Society" data-page="3:1341" data-node="3:1351" data-sub="Landing page · Community" data-imgs="board-mentoring" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-mentoring.jpg" alt="Mentoring League Society landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Mentoring League Society</h3><p>Dark editorial page for an invite-only business mentoring league.</p></div><span class="yr">2024</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Salto para o Dólar" data-page="5:21676" data-node="5:21689" data-sub="Landing page · Workshop" data-imgs="board-salto-lp" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-salto-lp.jpg" alt="Salto landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Salto para o Dólar</h3><p>Light, illustrated sales page for a live workshop on freelancing in USD.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Pivot" data-page="5:21676" data-node="7:21881" data-sub="Landing page · Program" data-imgs="board-salto-pivot" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-salto-pivot.jpg" alt="Pivot landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Pivot</h3><p>Sales page for a program that takes designers from profile to first $2k contract.</p></div><span class="yr">2026</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp web" data-anim data-title="Hey!Mu" data-page="1:1264" data-node="1:1366" data-sub="E-commerce landing page" data-imgs="board-heymu" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-heymu.jpg" alt="Hey!Mu landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Hey!Mu</h3><p>Playful DTC product page for a low-calorie dulce de leche.</p></div><span class="yr">2023</span></div>
+      </button>
+
+      <button class="glass proj" data-cat="lp" data-anim data-title="Max Licitações" data-page="176:6708" data-node="176:15572" data-sub="Landing page · SaaS" data-imgs="board-lisix-lpmax" data-cover="">
+        <div class="thumb"><span class="tag">Landing page</span><img src="assets/portfolio/hero-lisix-lpmax.jpg" alt="Max landing page" /><span class="open">↗</span></div>
+        <div class="info"><div><h3>Max Licitações</h3><p>Demo-request page for a data intelligence product, with device mockups and FAQ.</p></div><span class="yr">2026</span></div>
+      </button>
+
     </div>
   </div>
 </section>
 
-<!-- RECENT WORK -->
-<section class="section work" id="work">
+<!-- EMAILS -->
+<section class="pf-section" id="emails" style="padding-top:80px">
   <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> Recent Work</p>
-    <h2 class="display center big-heading">
-      <span class="line" data-anim><span>Funnels Built. <em>Programs Launched.</em></span></span>
+    <p class="section-tag" data-anim><span class="dot"></span> Email design &middot; DTC</p>
+    <h2 class="display big-heading" style="margin-top:12px">
+      <span class="line" data-anim><span>Flows and campaigns</span></span>
+      <span class="line" data-anim><span>that <em>get opened.</em></span></span>
     </h2>
-    <div class="work-grid">
-      <article class="work-item" data-anim>
-        <a href="projects/carol-cantelli.html" class="work-card-link">
-          <div class="work-meta">
-            <span class="work-cat">{ Launch }</span>
-            <span class="work-date">05/2024</span>
-          </div>
-          <h3>Community Carol Cantelli</h3>
-          <span class="work-type">Visual identity &amp; Landing page</span>
-          <div class="work-thumb"><img src="assets/work-carol-cantelli.png" alt="Community Carol Cantelli launch: gradient key visual with custom lettering" loading="lazy" /></div>
-        </a>
-      </article>
-      <article class="work-item" data-anim>
-        <a href="projects/stella-saderio.html" class="work-card-link">
-          <div class="work-meta">
-            <span class="work-cat">{ Launch }</span>
-            <span class="work-date">08/2024</span>
-          </div>
-          <h3>Community deSSign</h3>
-          <span class="work-type">Visual identity &amp; Landing page</span>
-          <div class="work-thumb"><img src="assets/work-stella-saderio.png" alt="Community deSSign launch: teal identity with custom wordmark" loading="lazy" /></div>
-        </a>
-      </article>
-      <article class="work-item" data-anim>
-        <a href="projects/orayon.html" class="work-card-link">
-          <div class="work-meta">
-            <span class="work-cat">{ Visual Identity }</span>
-            <span class="work-date">11/2025</span>
-          </div>
-          <h3>Orayon</h3>
-          <span class="work-type">Brand identity &amp; Design system</span>
-          <div class="work-thumb"><img src="assets/work-orayon.png" alt="Orayon: glass 3D logotype for an AI brand" loading="lazy" /></div>
-        </a>
-      </article>
-      <article class="work-item" data-anim>
-        <a href="projects/nextia.html" class="work-card-link">
-          <div class="work-meta">
-            <span class="work-cat">{ Visual Identity }</span>
-            <span class="work-date">12/2025</span>
-          </div>
-          <h3>Next.ia</h3>
-          <span class="work-type">Brand identity &amp; Web design</span>
-          <div class="work-thumb"><img src="assets/work-nextia.png" alt="Next.ia: brand identity applied across laptop and mobile" loading="lazy" /></div>
-        </a>
-      </article>
+    <p class="lead" data-anim style="--d:200ms;margin-top:18px">Welcome series, abandonment flows, launches and brand stories for Hickok Tools, its family brands and Formless Beauty. Built for Klaviyo, 600px wide.</p>
+
+    <div class="email-grid" id="emailGrid" style="margin-top:40px">
+      <button class="glass email" data-anim data-img="email-hickok-discount" data-title="Welcome · Discount code" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-discount.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Discount code</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-welcome" data-title="Welcome to Hickok Tools" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-welcome.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Rebrand announcement</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-hp1" data-title="HP-1 Launch Kickoff" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-hp1.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Kickoff</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-teaser" data-title="HP-1 Launch Preview" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-teaser.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Preview</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-story" data-title="Brand Story" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-story.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Brand Story · Since 1928</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-hp1-pro" data-title="HP-1 Follow Up" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-hp1-pro.jpg" alt="" loading="lazy" /></div><div class="info"><h4>HP-1 Launch Follow Up</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-loppers" data-title="Lopper Features" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-loppers.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Lopper Features · 70 ksi</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email" data-anim data-img="email-hickok-cart" data-title="Checkout Abandonment" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-cart.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Checkout Abandonment</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-cart2" data-title="Checkout Abandonment · Standard" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-cart2.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Checkout Abandonment · Standard</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-girdle" data-title="Seasonal Education · Girdling" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-girdle.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Seasonal Education · Girdling</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-hickok-balance" data-title="Technical Education · Maintenance" data-sub="Hickok Tools"><div class="shot"><img src="assets/portfolio/email-hickok-balance.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Technical Education · Maintenance</h4><span>Hickok Tools</span></div></button>
+      <button class="glass email hidden" data-img="email-vaca" data-title="Welcome · Vaca Shears" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-vaca.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Vaca Shears</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-wellswade" data-title="Welcome · Wells & Wade" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-wellswade.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Wells &amp; Wade</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-fanno" data-title="Welcome · Fanno Saws" data-sub="Hickok family brand"><div class="shot"><img src="assets/portfolio/email-fanno.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · Fanno Saws</h4><span>Hickok family brand</span></div></button>
+      <button class="glass email hidden" data-img="email-ars" data-title="Welcome · ARS" data-sub="Hickok partner brand"><div class="shot"><img src="assets/portfolio/email-ars.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Welcome · ARS</h4><span>Hickok partner brand</span></div></button>
+      <button class="glass email hidden" data-img="email-formless" data-title="Pop-up event · Nashville" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Pop-up event · Nashville</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-story" data-title="Founder Story" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-story.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Founder Story</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-serum" data-title="Hyaluronic Serum" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-serum.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Hyaluronic Serum</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-rhythm" data-title="Everyday Rhythm · Routine" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-rhythm.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Everyday Rhythm · Routine</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-accessories" data-title="Makeup Accessories" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-accessories.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Makeup Accessories</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-retail" data-title="Cart Reminder · Retail Therapy" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-retail.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Cart Reminder · Retail Therapy</h4><span>Formless Beauty</span></div></button>
+      <button class="glass email hidden" data-img="email-formless-fall" data-title="Dewy Duo · Fall Transition" data-sub="Formless Beauty"><div class="shot"><img src="assets/portfolio/email-formless-fall.jpg" alt="" loading="lazy" /></div><div class="info"><h4>Dewy Duo · Fall Transition</h4><span>Formless Beauty</span></div></button>
     </div>
-    <div class="work-cta" data-anim>
-      <a href="#" class="btn btn-accent">View all projects <span class="arrow" aria-hidden="true"></span></a>
-    </div>
+    <div class="show-more"><button class="btn btn-ghost" id="moreEmails">Show all 22 emails</button></div>
   </div>
 </section>
 
-<!-- FULL EXPERIENCE -->
-<section class="section full">
+<!-- SOCIAL -->
+<section class="pf-section" id="social" style="padding-top:80px">
   <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> The Full Experience</p>
-    <h2 class="display center big-heading">
-      <span class="line" data-anim><span>Everything Your Program</span></span>
-      <span class="line" data-anim><span>Needs <em>to Look Premium</em></span></span>
+    <p class="section-tag" data-anim><span class="dot"></span> Social &middot; Carousels &amp; static posts</p>
+    <h2 class="display big-heading" style="margin-top:12px">
+      <span class="line" data-anim><span>Case carousels</span></span>
+      <span class="line" data-anim><span>for <em>Instagram.</em></span></span>
     </h2>
-    <p class="lead center" data-anim>One partner. Every visual asset. No bottlenecks.</p>
-    <div class="service-list">
-      <div class="service-row" data-anim>
-        <span class="service-num">/01</span>
-        <div class="service-text">
-          <h3>Landing Page Redesign</h3>
-          <p>We take your existing pages and rebuild them for conversion — better hierarchy, stronger copy flow, visual credibility, and mobile-first execution.</p>
-        </div>
-      </div>
-      <div class="service-row" data-anim>
-        <span class="service-num">/02</span>
-        <div class="service-text">
-          <h3>Full Funnel Build</h3>
-          <p>From opt-in to checkout to thank-you page — we design and build every step of your funnel with a consistent visual language that guides your audience toward the sale.</p>
-        </div>
-      </div>
-      <div class="service-row" data-anim>
-        <span class="service-num">/03</span>
-        <div class="service-text">
-          <h3>Visual Identity Creation &amp; Management</h3>
-          <p>Logo, color palette, typography, graphic system — we create and maintain a visual identity that makes your coaching brand instantly recognizable and premium.</p>
-        </div>
-      </div>
-      <div class="service-row" data-anim>
-        <span class="service-num">/04</span>
-        <div class="service-text">
-          <h3>Speed &amp; Conversion Optimization</h3>
-          <p>Fast-loading pages aren't a bonus — they're a requirement. We optimize every page for speed, performance, and conversion rate, so you don't lose buyers to slow load times.</p>
-        </div>
-      </div>
-      <div class="service-row" data-anim>
-        <span class="service-num">/05</span>
-        <div class="service-text">
-          <h3>Static Ads That Convert</h3>
-          <p>On-brand, scroll-stopping creatives designed for cold audiences. We produce static ad sets built around your offer, your messaging, and your target market.</p>
-        </div>
-      </div>
-      <div class="service-row" data-anim>
-        <span class="service-num">/06</span>
-        <div class="service-text">
-          <h3>Member Area Design</h3>
-          <p>Your students' first experience inside your program shapes retention and referrals. We design member areas that feel premium, organized, and worth every dollar they paid.</p>
-        </div>
-      </div>
+    <p class="lead" data-anim style="--d:200ms;margin-top:18px">Each project turned into a 10-slide carousel. Drag sideways to read them.</p>
+
+    <div class="social-stack" style="margin-top:40px">
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-bave.jpg" alt="BAVE landing page carousel" loading="lazy" /></div><span class="cap"><b>BAVE</b> · Landing page for a Russell Brunson event</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-naturals.jpg" alt="Naturals carousel" loading="lazy" /></div><span class="cap"><b>Naturals</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-ai2b.jpg" alt="AI2B carousel" loading="lazy" /></div><span class="cap"><b>AI2B</b> · Visual identity &amp; static posts</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-vumpe.jpg" alt="Vumpe carousel" loading="lazy" /></div><span class="cap"><b>Vumpe</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-medmaster.jpg" alt="MedMaster Plan carousel" loading="lazy" /></div><span class="cap"><b>MedMaster Plan</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
+      <div class="glass social" data-anim><div class="strip-wrap"><img src="assets/portfolio/post-digitalschool.jpg" alt="Faculdade Digital carousel" loading="lazy" /></div><span class="cap"><b>Faculdade Digital</b> · Visual identity &amp; landing page</span><span class="drag">drag →</span></div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="section process">
-  <div class="container">
-    <p class="section-tag center" data-anim><span class="dot"></span> The Process</p>
-    <h2 class="display center big-heading">
-      <span class="line" data-anim><span>From first call to assets live.</span></span>
-    </h2>
-    <div class="process-grid">
-      <article class="process-card" data-anim>
-        <span class="process-icon" aria-hidden="true">✳</span>
-        <h3>Discovery</h3>
-        <p>We deep-dive into your program, your audience, your offer, and your funnel. We audit what exists, identify what's missing, and align on priorities before a single pixel is touched.</p>
-      </article>
-      <article class="process-card" data-anim>
-        <span class="process-icon" aria-hidden="true">✳</span>
-        <h3>Design</h3>
-        <p>With a clear strategy in place, we move into design — landing pages, creatives, identity system, and all supporting assets. You get to review and approve at every stage. No surprises.</p>
-      </article>
-      <article class="process-card" data-anim>
-        <span class="process-icon" aria-hidden="true">✳</span>
-        <h3>Build</h3>
-        <p>Design approved? We build. Pages go live on your platform, ads are delivered ready-to-run, and member areas are structured for retention. Everything is tested, optimized, and ready for traffic.</p>
-      </article>
-      <article class="process-card" data-anim>
-        <span class="process-icon" aria-hidden="true">✳</span>
-        <h3>Launch</h3>
-        <p>Your funnel is live, your brand looks the part, and your ads are running. We stay close during launch to support, iterate, and ensure everything is converting as expected.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- STATS MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="m-stat"><b>&gt;95% /</b> client retention rate</span><span class="m-sep"></span>
-    <span class="m-stat"><b>5+ /</b> years of experience</span><span class="m-sep"></span>
-    <span class="m-stat"><b>50+ /</b> satisfied clients</span><span class="m-sep"></span>
-    <span class="m-stat"><b>2200 /</b> projects finished</span><span class="m-sep"></span>
-    <span class="m-stat"><b>&gt;95% /</b> client retention rate</span><span class="m-sep"></span>
-    <span class="m-stat"><b>5+ /</b> years of experience</span><span class="m-sep"></span>
-    <span class="m-stat"><b>50+ /</b> satisfied clients</span><span class="m-sep"></span>
-    <span class="m-stat"><b>2200 /</b> projects finished</span><span class="m-sep"></span>
-  </div>
-</div>
-
-<!-- FINAL CTA -->
-<section class="section contact" id="contact">
+<!-- CTA -->
+<section class="pf-cta">
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="container">
-    <div class="contact-topline" data-anim>
-      <p><span class="dot"></span> One free call. A complete diagnosis. A clear plan to move forward.</p>
-      <a href="#siteHeader" class="back-top">Back to top <span class="arrow" aria-hidden="true">↑</span></a>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-copy">
-        <h2 class="display big-heading">
-          <span class="line" data-anim><span>Stop <em>Losing</em></span></span>
-          <span class="line" data-anim><span><em>Sales</em> to Bad</span></span>
-          <span class="line" data-anim><span>Design</span></span>
-        </h2>
-        <p class="lead" data-anim>Your coaching program is too good to be undermined by weak visuals. If you're running ads, launching offers, or scaling your program — design is the lever most coaches underestimate until it's too late. Let's fix that.</p>
-      </div>
-      <div class="contact-form-wrap" data-anim>
-        <div class="contact-brand">
-          <div class="brand-mark" aria-hidden="true">
-            <span class="echo echo-3"></span>
-            <span class="echo echo-2"></span>
-            <span class="echo echo-1"></span>
-            <span class="brand-disc"><img src="assets/icon.svg" alt="" /></span>
-          </div>
-          <div class="brand-text">
-            <strong>Infoproduct Design</strong>
-            <span>Webdesign and branding design team</span>
-          </div>
-        </div>
-        <form class="lead-form dark">
-          <input type="text" placeholder="First Name" aria-label="First Name" required minlength="2" />
-          <input type="email" placeholder="Email" aria-label="Email" required />
-          <div class="phone-field">
-            <div class="ddi-wrap">
-              <span class="ddi-flag" aria-hidden="true">🇺🇸</span>
-              <select class="ddi" aria-label="Country code"></select>
-            </div>
-            <input type="tel" placeholder="Phone Number" aria-label="Phone Number" required minlength="8" />
-          </div>
-          <button type="submit" class="btn btn-accent">
-            Book a 15min demo-call
-            <span class="arrow" aria-hidden="true"></span>
-          </button>
-        </form>
-      </div>
-    </div>
+    <p class="section-tag center" data-anim><span class="dot"></span> Let's work</p>
+    <h2 class="display center big-heading">
+      <span class="line" data-anim><span>Your offer deserves</span></span>
+      <span class="line" data-anim><span>design <em>that converts.</em></span></span>
+    </h2>
+    <p class="lead" data-anim style="--d:200ms">One free call. A complete diagnosis of your funnel, brand and pages. A clear plan to move forward.</p>
+    <a href="/#contact" class="btn btn-accent" data-anim style="--d:300ms">Book a free demo call <span class="arrow" aria-hidden="true"></span></a>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="section faq">
-  <div class="container faq-body">
-    <p class="section-tag center dark-tag" data-anim><span class="dot"></span> {05} — FAQ</p>
-    <h2 class="faq-title" data-anim>Got Questions?</h2>
-    <div class="accordion">
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">01/</span>
-          <span class="acc-q">Who do you work with?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>We work exclusively with infoproduct creators — coaches, course creators, mentors, and communities. Most of our clients are already selling and want their funnel, ads, and brand to finally match the level of their offer. If you're pre-launch but have a validated offer and budget to invest in design that converts, we can work with you too.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">02/</span>
-          <span class="acc-q">What's included in the monthly retainer?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>Everything visual your business needs to sell: landing pages and sales page design, static ad creatives for cold traffic, funnel assets (upsell, checkout, thank-you pages), member area design, and brand consistency across all of it. You submit requests, we deliver them one by one — no hourly billing, no surprise invoices, one flat fee.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">03/</span>
-          <span class="acc-q">How is this different from hiring a freelancer or a generalist agency?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>Three things. First, we only design for infoproducts — we know what a VSL page, an order bump, and a cold-traffic creative need to do, because it's all we do. Second, we design for conversion, not for awards: every decision is tied to how the page or ad performs. Third, you get a team's consistency without a team's payroll — no chasing freelancers, no quality lottery.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">04/</span>
-          <span class="acc-q">Who actually works on my designs?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>A senior team led by our founder. Your brand isn't handed to a junior or outsourced to whoever is available. The same people who design your first landing page design your ads, so everything looks like one brand — not five different vendors.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">05/</span>
-          <span class="acc-q">Do you require long-term contracts?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>No. The retainer is month-to-month. Pause or cancel anytime with 30 days' notice — most clients stay because the work keeps converting, not because a contract forces them to (our client retention is above 95%).</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">06/</span>
-          <span class="acc-q">Is "unlimited requests" really unlimited?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>Yes — you can add as many requests as you want to your queue, and we work through them one at a time (or two, depending on your plan). There's no cap on how much you can request per month. What keeps quality high is focus: each request gets full senior attention before we move to the next.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">07/</span>
-          <span class="acc-q">I've paid designers before and my pages still didn't convert. Why would this be different?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>Because pretty and persuasive are different skills. When a page doesn't convert, it's almost never the colors — it's hierarchy, message clarity, and how the design guides someone to the CTA. We start from your offer and your traffic source, then design backwards from the sale. That's why we redesign a lot of pages that "looked good."</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">08/</span>
-          <span class="acc-q">How fast will I get my designs?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>Most individual requests (an ad set, a page section, a creative batch) are delivered within 2–3 business days. Landing page redesigns take 1–2 weeks; full funnel builds take 3–5 weeks depending on scope. You'll always know what's in progress and what's next.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">09/</span>
-          <span class="acc-q">What if I don't like a design?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>We revise until it's right — revisions are included, not billed. And because we start with a discovery phase (your brand, your audience, your references), most deliveries land close to the mark on the first version.</p></div>
-      </div>
-      <div class="acc-item" data-anim>
-        <button class="acc-head" aria-expanded="false">
-          <span class="acc-num">10/</span>
-          <span class="acc-q">What if it doesn't work?</span>
-          <span class="acc-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="acc-panel"><p>You can cancel anytime with 30 days' notice — no long-term commitment, no exit fees. We also don't take on brands we don't believe we can help: the audit happens before any retainer starts, and if we look at your funnel and don't see clear room for design to move the needle, we'll tell you straight before you sign anything.</p></div>
-      </div>
+<!-- VIEWER -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Project viewer">
+  <div class="viewer-bar">
+    <div class="t" id="vTitle"></div>
+    <div class="acts">
+      <a class="vbtn" id="vOpen" href="#" target="_blank" rel="noopener" style="display:none;text-decoration:none">Open in Figma ↗</a>
+      <button class="vbtn" id="vPrev">← Prev</button>
+      <button class="vbtn" id="vNext">Next →</button>
+      <button class="vbtn x" id="vClose" aria-label="Close">×</button>
     </div>
   </div>
-</section>
+  <div class="viewer-body" id="vBody"></div>
+</div>
 
 <!-- FOOTER -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <a href="#" class="logo">
+    <a href="/" class="logo">
       <img src="assets/logo.svg" alt="Infoproduct Design" class="logo-img" />
     </a>
     <div class="copyright">
@@ -915,5 +429,105 @@ src="https://www.facebook.com/tr?id=913102285202939&ev=PageView&noscript=1"
 </footer>
 
 <script src="script.js?v=v17-16d13e1"></script>
+<script>
+(function () {
+  'use strict';
+  var A = 'assets/portfolio/';
+
+  /* stagger reveal for the grids */
+  ['#projGrid', '#emailGrid', '.social-stack'].forEach(function (sel) {
+    var p = document.querySelector(sel); if (!p) return;
+    Array.prototype.forEach.call(p.children, function (c, i) { if (c.hasAttribute('data-anim')) c.style.setProperty('--d', (i * 60) + 'ms'); });
+  });
+
+  /* filters */
+  var chips = document.querySelectorAll('.chip');
+  var projs = Array.prototype.slice.call(document.querySelectorAll('.proj'));
+  chips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('on'); }); ch.classList.add('on');
+      var f = ch.getAttribute('data-f');
+      projs.forEach(function (p) {
+        var show = f === 'all' || (p.getAttribute('data-cat') || '').split(' ').indexOf(f) !== -1;
+        p.classList.toggle('hidden', !show);
+        if (show) p.classList.add('in');
+      });
+    });
+  });
+
+  /* show more emails */
+  var more = document.getElementById('moreEmails');
+  if (more) more.addEventListener('click', function () {
+    document.querySelectorAll('.email.hidden').forEach(function (e) { e.classList.remove('hidden'); e.classList.add('in'); });
+    more.parentNode.style.display = 'none';
+  });
+
+  /* viewer */
+  var viewer = document.getElementById('viewer'), vBody = document.getElementById('vBody'), vTitle = document.getElementById('vTitle');
+  var items = [], idx = 0;
+  function render() {
+    var it = items[idx]; if (!it) return;
+    vTitle.innerHTML = it.title + (it.sub ? '<span>' + it.sub + '</span>' : '');
+    var html = '';
+    if (it.node) {
+      vBody.className = 'viewer-body embed';
+      var fig = 'https://www.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&starting-point-node-id=' + it.node.replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1';
+      vBody.innerHTML = '<div class="vloading"><span>Loading Figma preview…</span></div><iframe src="https://embed.figma.com/proto/DKFT9h8sXFmJJqHe76CTfR/Leo-Menezes---Portfolio?node-id=' + it.node.replace(':', '-') + '&page-id=' + (it.page || '').replace(':', '-') + '&starting-point-node-id=' + it.node.replace(':', '-') + '&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&hotspot-hints=0&embed-host=infoproductsdesigns" allowfullscreen loading="eager"></iframe>';
+      document.getElementById('vOpen').href = fig; document.getElementById('vOpen').style.display = '';
+      document.getElementById('vPrev').style.visibility = idx > 0 ? 'visible' : 'hidden';
+      document.getElementById('vNext').style.visibility = idx < items.length - 1 ? 'visible' : 'hidden';
+      return;
+    }
+    vBody.className = 'viewer-body';
+    document.getElementById('vOpen').style.display = 'none';
+    if (it.cover) html += '<img src="' + A + it.cover + '.jpg" alt="" style="max-width:540px">';
+    it.imgs.forEach(function (n) {
+      if (n.indexOf('email-') === 0) html += '<img class="email-img" src="' + A + n + '.jpg" alt="">';
+      else html += '<img src="' + A + n + '.jpg" alt="">';
+    });
+    html += '<p class="vnote">' + (idx + 1) + ' / ' + items.length + ' &middot; Press Esc to close</p>';
+    vBody.innerHTML = html; vBody.scrollTop = 0;
+    document.getElementById('vPrev').style.visibility = idx > 0 ? 'visible' : 'hidden';
+    document.getElementById('vNext').style.visibility = idx < items.length - 1 ? 'visible' : 'hidden';
+  }
+  function open(list, i) { items = list; idx = i; render(); viewer.classList.add('show'); document.body.classList.add('locked'); }
+  function close() { viewer.classList.remove('show'); document.body.classList.remove('locked'); vBody.innerHTML = ''; vBody.className = 'viewer-body'; }
+  document.getElementById('vClose').addEventListener('click', close);
+  document.getElementById('vPrev').addEventListener('click', function () { if (idx > 0) { idx--; render(); } });
+  document.getElementById('vNext').addEventListener('click', function () { if (idx < items.length - 1) { idx++; render(); } });
+  viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target === vBody) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!viewer.classList.contains('show')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight' && idx < items.length - 1) { idx++; render(); }
+    if (e.key === 'ArrowLeft' && idx > 0) { idx--; render(); }
+  });
+
+  function projList() {
+    return projs.filter(function (p) { return !p.classList.contains('hidden'); }).map(function (p) {
+      return { title: p.getAttribute('data-title'), sub: p.getAttribute('data-sub'), node: p.getAttribute('data-node') || '', page: p.getAttribute('data-page') || '', cover: p.getAttribute('data-cover') || '', imgs: (p.getAttribute('data-imgs') || '').split(',').filter(Boolean) };
+    });
+  }
+  projs.forEach(function (p) { p.addEventListener('click', function () { var l = projList(); open(l, l.findIndex(function (x) { return x.title === p.getAttribute('data-title'); })); }); });
+
+  var emails = Array.prototype.slice.call(document.querySelectorAll('.email'));
+  emails.forEach(function (el, i) {
+    el.addEventListener('click', function () {
+      var vis = emails.filter(function (e) { return !e.classList.contains('hidden'); });
+      var list = vis.map(function (e) { return { title: e.getAttribute('data-title'), sub: e.getAttribute('data-sub'), cover: '', imgs: [e.getAttribute('data-img')] }; });
+      open(list, vis.indexOf(el));
+    });
+  });
+
+  /* carousels: open full strip too */
+  document.querySelectorAll('.social').forEach(function (s) {
+    var img = s.querySelector('img');
+    s.querySelector('.cap').addEventListener('click', function () {
+      open([{ title: s.querySelector('.cap').textContent, sub: '', cover: '', imgs: [] }], 0);
+      vBody.innerHTML = '<div class="wide-scroll"><img class="wide-img" src="' + img.src + '" alt=""></div><p class="vnote">Scroll sideways &middot; Press Esc to close</p>';
+    });
+  });
+})();
+</script>
 </body>
 </html>
